@@ -1,6 +1,183 @@
 {
   "items": [
     {
+      "id": "usa-coreweave-launches-4-3bn-meta-backed-6yr-gpu-loan-sofr-325-oid-98-5-99-ig-expected-2026-11-30",
+      "date": "2026-11-30",
+      "title": "US: Morgan Stanley and MUFG launch $4.3 billion six-year CoreWeave loan backed by GPUs serving Meta, at SOFR plus 325 bp",
+      "summary": "Bloomberg reported on 30 November that Morgan Stanley and MUFG began syndicating a $4.3 billion six-year secured term loan for CoreWeave, collateralised by AI chips deployed under its take-or-pay contract with Meta and expected to receive investment-grade ratings. Initial price talk is 325 bp over SOFR at an issue price of 98.50 to 99.00 cents. Per the Bloomberg terms carried by Investing.com: a lender call on 30 November at 11 a.m. New York time, commitments due 3 December, full funding at close into escrow drawable through 30 September 2027 at up to 90% loan-to-cost, a three-month liquidity reserve, a 1.20x DSCR test for the final draw and a 1.15x DSCR covenant, fully amortising by maturity. The size is down from the $4.5 billion reported on 26 November. TipRanks, citing Bloomberg, put CoreWeave's 2032 bonds below 75 cents, yielding about 16.7%. Caveat: terms are price talk and can change before allocation. Country conversion: US neocloud build-out is being financed against the hyperscaler customer's credit, not the operator's.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
+      "source": "Bloomberg, 30 Nov 2026; Investing.com (Reuters), 30 Nov 2026; Seeking Alpha, 30 Nov 2026",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Neocloud",
+        "Finance",
+        "Capital"
+      ],
+      "score": 36
+    },
+    {
+      "id": "korea-gs-donghae-2-4gw-ai-data-centre-groundbreaking-lee-jae-myung-1-2gw-2029-anthropic-anchor-talks-2026-11-28",
+      "date": "2026-11-28",
+      "title": "Korea: GS Group breaks ground on 2.4 GW Donghae AI campus with President Lee; Anthropic reported in advanced anchor-tenant talks",
+      "summary": "GS Group broke ground on 28 November on its 2.4 GW AI data centre campus in Donghae, Gangwon Province, with President Lee Jae Myung attending, the first gigawatt-scale project to start among three megaprojects the government unveiled in June (Korea Herald, 29 Nov). GS plans its first 100 MW centre in Q2 2028 and the full 1.2 GW first phase by 2029; the first phase is a 15 trillion won ($11.2 billion) plan, the full campus about 30 trillion won, and up to 120 trillion won including GPUs and memory. Partners include LS Electric, Posco, LG Uplus and Honeywell. Separately, the Korea Economic Daily (KED Global, 30 Nov) reported Anthropic is in advanced talks to lease capacity as anchor tenant and could take an equity stake. Caveat: the Anthropic talks are single-source, with no lease size, value or signed contract disclosed. Country conversion: Korea's first state-backed gigawatt campus is under construction and is courting a US frontier lab as anchor.",
+      "url": "https://www.koreaherald.com/article/10952880",
+      "source": "The Korea Herald, 29 Nov 2026; KED Global (Hankyung), 30 Nov 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "KOR"
+      ],
+      "flags": "🇰🇷",
+      "tags": [
+        "Build",
+        "Sovereign",
+        "Capital"
+      ],
+      "score": 36
+    },
+    {
+      "id": "usa-tva-connects-spacex-colossus-2-memphis-500kv-almost-1gw-battery-storage-2026-11-29",
+      "date": "2026-11-29",
+      "title": "US: TVA connects SpaceX's Colossus 2 in Memphis at 500 kV, adding almost a gigawatt of grid power",
+      "summary": "Elon Musk posted on 29 November that SpaceX Colossus 2 was being connected to the Tennessee Valley Authority at half a megavolt, providing almost a gigawatt of additional power, and TVA confirmed the site is now connected, citing large-scale on-site battery storage to support grid reliability (Tegna via Rocket City Now, 30 Nov). Under TVA's data-centre rate, effective 1 October with a three-year phase-in for existing sites, large data centres pay roughly 10% more and fund their transmission, per TIKR via Yahoo Finance. Nomura, cited by the same piece, says SpaceX targets 13 GW or more by end-2027 from close to 3 GW by end-2026. Caveat: the almost 1 GW figure is Musk's; TVA did not state a megawatt number, and the Nomura target is an analyst estimate. Country conversion: a gigawatt-class US AI site is now drawing on a federal utility's grid under a customer-pays tariff.",
+      "url": "https://www.rocketcitynow.com/article/news/nation-world/spacexs-colossus-2-data-center-connects-tva-power-grid-tennessee/525-8215ee39-441c-494a-9ab7-4370dadecfd4",
+      "source": "Elon Musk on X and TVA, 29 Nov 2026, via Tegna (Rocket City Now), 30 Nov 2026; TIKR via Yahoo Finance, 30 Nov 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Energy",
+        "Grid",
+        "Build"
+      ],
+      "score": 30
+    },
+    {
+      "id": "indonesia-komdigi-three-measures-us-ai-chip-rule-kyc-know-your-customers-workload-no-official-halt-notice-2026-11-27",
+      "date": "2026-11-27",
+      "title": "Indonesia: Komdigi sets three responses to US AI chip licence rule, tells data centres to know customers and workloads",
+      "summary": "Communication and Digital Affairs Minister Meutya Hafid said on 27 November that Indonesia will respond to the BIS interim final rule with three measures: a unified national position across ministries; stronger enforcement and governance against misuse of digital infrastructure, urging operators to apply Know Your Customer and Know Your Customer's Workload; and dialogue with US authorities to clarify licensing so compliant Indonesian firms keep access. She said covered chips and servers can still be exported to Indonesia under case-by-case licences and that the ministry has received no official notice from manufacturers of the reported Nvidia partner shipment halt (ANTARA). Caveat: no new regulation was issued; these are stated measures. Country conversion: Indonesia joins Singapore and Malaysia in answering the rule with workload-level customer checks rather than resistance.",
+      "url": "https://en.antaranews.com/news/445911/indonesia-prepares-3-measures-to-address-us-ai-chip-export-controls",
+      "source": "ANTARA, 27 Nov 2026; CNN Indonesia, 27 Nov 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "IDN"
+      ],
+      "flags": "🇮🇩",
+      "tags": [
+        "Export controls",
+        "Policy"
+      ],
+      "score": 26
+    },
+    {
+      "id": "china-telecom-xing4-1-preview-285b-moe-trained-8192-huawei-ascend-910c-mindspore-2026-11-29",
+      "date": "2026-11-29",
+      "title": "China: China Telecom says its 285B-parameter Xing4.1 model was pre-trained entirely on 8,192 Huawei Ascend 910C chips",
+      "summary": "China Telecom's Xingchen AGI Lab released a technical paper and open weights for Xing4.1-Preview, a 285 billion parameter mixture-of-experts model pre-trained on a cluster of 8,192 Huawei Ascend 910C processors, one of the largest Chinese open-weight models fully trained on Huawei chips to date (SCMP, 29 Nov; Hugging Face model card). CNBC (29 Nov) quoted Futurum and Counterpoint analysts expecting the new BIS remote-access rule to widen the US-China frontier gap through 2027, hitting large training runs hardest, while Reuters reported last week that Z.ai has slipped and Moonshot expects longer cycles. Caveat: training throughput, duration and cost were not disclosed in the coverage. Country conversion: a Chinese state carrier is demonstrating domestic-silicon training at a scale that replaces offshore Nvidia rental for mid-size models.",
+      "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs",
+      "source": "SCMP, 29 Nov 2026; Hugging Face XingChen-AGI model card; CNBC, 29 Nov 2026",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "CHN"
+      ],
+      "flags": "🇨🇳",
+      "tags": [
+        "Silicon",
+        "Sovereign",
+        "Export controls"
+      ],
+      "score": 30
+    },
+    {
+      "id": "russia-gazprom-convert-idle-compressor-stations-power-plants-data-centres-400mw-pilots-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Russia: Gazprom identifies 400 MW of pilot projects converting idle gas compressor stations into power plants for data centres",
+      "summary": "Reuters, reported by DCD on 30 November, quoted Gazprom department head and energy ministry official Anatoly Shapovalo saying the company has identified 400 MW of pilot projects to convert idle gas compressor facilities, left underused on export routes such as Yamal-Europe and Nord Stream, into generation for data centres, with conversions taking about 18 months. Energy ministry department head Elena Medvedeva said the government could designate Gazprom under the mechanism used for power-short regions. Forbes Russia data cited by DCD put 38 paused Russian data centre projects over three years at about 128.6 billion rubles. Caveat: pilot identification only; no sites, customers or timetable were named. Country conversion: Russia is repurposing stranded gas export infrastructure as behind-the-meter power for domestic compute.",
+      "url": "https://www.datacenterdynamics.com/en/news/gazprom-floats-plans-to-turn-idle-gas-compressor-stations-into-power-plants-for-data-centers/",
+      "source": "Reuters via DCD, 30 Nov 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "RUS"
+      ],
+      "flags": "🇷🇺",
+      "tags": [
+        "Energy",
+        "Build",
+        "Policy"
+      ],
+      "score": 20
+    },
+    {
+      "id": "uk-archer2-national-supercomputer-shut-down-replacement-not-before-2028-edinburgh-2026-11-30",
+      "date": "2026-11-30",
+      "title": "UK: national supercomputer ARCHER2 shut down with its Edinburgh replacement not expected before 2028",
+      "summary": "The UK's ARCHER2 national supercomputer at EPCC, University of Edinburgh (HPE Cray EX, about 28 petaflops peak, 5,860 dual-AMD Epyc nodes) has been shut down, leaving Britain without a flagship national supercomputer for the first time in 32 years, The Times reported and DCD confirmed on 30 November. UKRI documents had set service end at 21 November 2026; the replacement Edinburgh system, budgeted at up to 750 million pounds, is not expected before 2028. The business and technology department (BIST) told DCD researchers can use Isambard-AI in Bristol, Zenith in Cambridge and European systems, citing 2 billion pounds of new supercomputing investment. Separately, the government declined a 44,000-signature petition for a public consultation on AI data centres, pointing to the Data Centre Covenant and the draft National Policy Statement open to 8 January 2027. Caveat: BIST did not answer whether the replacement remains on schedule. Country conversion: a gap in UK sovereign research compute until at least 2028.",
+      "url": "https://www.datacenterdynamics.com/en/news/uk-national-supercomputer-archer2-shutdown-despite-replacement-system-not-expected-until-2028/",
+      "source": "The Times; DCD, 30 Nov 2026; UK Parliament petition response via DCD, 30 Nov 2026",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "GBR"
+      ],
+      "flags": "🇬🇧",
+      "tags": [
+        "Sovereign",
+        "Stall",
+        "Policy"
+      ],
+      "score": 22
+    },
+    {
+      "id": "australia-hunter-horizon-park-300mw-it-data-centre-sears-heatherbrae-nsw-100mw-solar-450mw-bess-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Australia: 300 MW IT Hunter Horizon Park data centre and energy campus filed near Newcastle, NSW",
+      "summary": "Energy Development Corporation, for CABP High Tech Park, has filed a SEARS application with the New South Wales government for a 300 MW IT (390 MW total) data centre campus at Heatherbrae, Port Stephens, about 20 km north of Newcastle, within the 300-hectare Hunter Horizon Park, with 100 MW of co-located solar, a 450 MW battery and an on-site substation, and closed-loop cooling (DCD, 30 Nov). If approved, construction could start in Q2 2028 with a first phase in Q2 2030. Caveat: a planning filing only, with no tenant or financing disclosed; a petition against it had 469 signatures. Country conversion: NSW regional sites are being paired with on-site solar and storage to win grid approval.",
+      "url": "https://www.datacenterdynamics.com/en/news/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia/",
+      "source": "NSW SEARS filing via DCD, 30 Nov 2026",
+      "tier": 2,
+      "corroboration": "Confirmed",
+      "countries": [
+        "AUS"
+      ],
+      "flags": "🇦🇺",
+      "tags": [
+        "Build",
+        "Energy"
+      ],
+      "score": 16
+    },
+    {
+      "id": "ireland-rte-data-centres-1-71mt-co2-2025-eight-projects-could-double-to-4-5-6mt-2026-11-29",
+      "date": "2026-11-29",
+      "title": "Ireland: RTE analysis puts data centre electricity emissions at 1.71 Mt CO2 in 2025, possibly 4.5 to 6 Mt if eight projects proceed",
+      "summary": "RTE Investigates reported on 29 November that Irish data centres' electricity use produced about 1.71 million tonnes of CO2 in 2025, just under 40% of the average annual cut Ireland needs from 2025 to 2030. Two largely gas-powered sites since energised will add at least 400,000 tonnes a year per EPA filings, and eight further developments (four under construction) could lift the sector to 4.5 to 6 million tonnes. Under CRU rules new data centres must match 80% of annual demand with additional Irish renewables, but have a six-year glide path from connection. Caveat: a broadcaster's own analysis, not an official inventory. Country conversion: Ireland's on-site gas connections are now measured against its climate budget.",
+      "url": "https://www.rte.ie/news/investigations-unit/2026/1129/1600799-how-data-centre-growth-impacts-irelands-climate-targets/",
+      "source": "RTE Investigates, 29 Nov 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "IRL"
+      ],
+      "flags": "🇮🇪",
+      "tags": [
+        "Energy",
+        "Policy"
+      ],
+      "score": 16
+    },
+    {
       "id": "singapore-dpm-gan-unverified-nvidia-halt-reviewing-anti-diversion-checks-natixis-third-capacity-china-linked-2026-11-27",
       "date": "2026-11-27",
       "title": "Singapore: DPM Gan says Nvidia shipment halt not verified, reviews anti-diversion checks; Equinix and Digital Realty play down impact",
@@ -5483,6 +5660,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-11-27",
-  "note": "Wire refresh 2026-11-27: added singapore-dpm-gan-unverified-nvidia-halt-reviewing-anti-diversion-checks-natixis-third-capacity-china-linked-2026-11-27, malaysia-petra-peninsular-demand-22-6gw-2027-to-49-8gw-2050-data-centres-21pct-nuclear-2040-2026-11-26, usa-coreweave-4-5bn-meta-linked-gpu-loan-7-7-5pct-vs-unsecured-18pct-cds-15pct-bloomberg-2026-11-26, usa-fcc-authorizes-spacex-starmind-1-million-orbital-data-centre-satellites-2033-2040-milestones-2026-11-25, japan-jera-talks-meta-anthropic-google-microsoft-amazon-thermal-plant-colocation-tokyo-2026-11-27, usa-eia-proposes-data-center-energy-consumption-survey-eia-872-1mw-1400-respondents-2026-11-27, kuwait-wren-house-kia-buys-gic-80pct-equinix-xscale-europe-jv-2026-11-27, belgium-google-farciennes-construction-halted-revoked-permit-sambre-water-cooling-2026-11-27, india-telangana-5gw-data-centre-target-2029-300mw-live-2gw-pipeline-2026-11-26, netherlands-opposes-us-match-act-asml-duv-eu-countermeasures-blocking-statute-2026-11-27, kenya-vodafone-safaricom-data-centres-9-1mw-to-35mw-sovereign-ai-gpuaas-2026-11-27. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks."
+  "updated": "2026-11-30",
+  "note": "Wire refresh 2026-11-30: added usa-coreweave-launches-4-3bn-meta-backed-6yr-gpu-loan-sofr-325-oid-98-5-99-ig-expected-2026-11-30, korea-gs-donghae-2-4gw-ai-data-centre-groundbreaking-lee-jae-myung-1-2gw-2029-anthropic-anchor-talks-2026-11-28, usa-tva-connects-spacex-colossus-2-memphis-500kv-almost-1gw-battery-storage-2026-11-29, indonesia-komdigi-three-measures-us-ai-chip-rule-kyc-know-your-customers-workload-no-official-halt-notice-2026-11-27, china-telecom-xing4-1-preview-285b-moe-trained-8192-huawei-ascend-910c-mindspore-2026-11-29, russia-gazprom-convert-idle-compressor-stations-power-plants-data-centres-400mw-pilots-2026-11-30, uk-archer2-national-supercomputer-shut-down-replacement-not-before-2028-edinburgh-2026-11-30, australia-hunter-horizon-park-300mw-it-data-centre-sears-heatherbrae-nsw-100mw-solar-450mw-bess-2026-11-30, ireland-rte-data-centres-1-71mt-co2-2025-eight-projects-could-double-to-4-5-6mt-2026-11-29. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks."
 }

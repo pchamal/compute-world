@@ -1,63 +1,57 @@
 {
-  "updated": "2026-11-27",
-  "title": "Compute brief - 27 November 2026",
-  "description": "Southeast Asia's governments respond to Nvidia's reported shipment pause: Singapore says it cannot confirm it and is tightening anti-diversion checks, while Natixis puts nearly a third of the region's live capacity as China-linked. In the US, CoreWeave's Meta-backed GPU loan prices near 7% while its unsecured bonds yield near 18%. Wire: Singapore response, Malaysia 49.8 GW 2050 demand plan, CoreWeave $4.5 billion Meta-linked loan, FCC Starmind approval, JERA thermal colocation talks, EIA data centre energy survey, Kuwait buys xScale stake, Google Farciennes halt, Telangana 5 GW target, Dutch opposition to MATCH Act, Safaricom 35 MW. Tape: 70 confirms, 0 ticks, 0 NEW.",
-  "og_kicker": "Customer credit sets the price of compute.",
-  "lede": "A day after the Financial Times reported that Nvidia told Dell, Supermicro and other partners to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia, Singapore's Deputy Prime Minister Gan Kim Yong said on 27 November the halt has not been confirmed and that Singapore is reviewing its regulations and monitoring so it does not become a conduit for illegal trade. Equinix and Digital Realty played down the impact, but Natixis estimates nearly a third of operational capacity across the four markets is linked to Chinese owners or tenants, above 45% in Malaysia and Thailand. In the US the cost of capital is splitting by customer: Bloomberg reported banks are preparing a $4.5 billion CoreWeave loan backed by its Meta contract at about 7% to 7.5%, while CoreWeave's unsecured 2031 notes yielded near 18% and its five-year CDS hit 15.34%. List prices held for a fifteenth straight tape day: 70 confirms, 0 ticks, 0 NEW, with Lambda H100 at $4.59 and B200 at $7.69 and Crusoe's 1 December step-up due Tuesday.",
+  "updated": "2026-11-30",
+  "title": "Compute brief - 30 November 2026",
+  "description": "CoreWeave launches a $4.3 billion six-year loan backed by GPUs serving Meta at SOFR plus 325 bp, expected investment grade, while its 2032 bonds yield about 16.7%. Korea breaks ground on GS Group's 2.4 GW Donghae campus with Anthropic reported in anchor talks, and TVA connects SpaceX's Colossus 2 for almost a gigawatt. Wire: CoreWeave Meta-backed loan launch, GS Donghae groundbreaking, Colossus 2 TVA connection, Indonesia response to US chip rule, China Telecom model trained on 8,192 Ascend 910C, Gazprom compressor-station power for data centres, UK ARCHER2 shutdown, Hunter Horizon Park 300 MW, Ireland data centre emissions. Tape: 70 confirms, 0 ticks, 0 NEW.",
+  "og_kicker": "The customer's credit is the collateral.",
+  "lede": "Morgan Stanley and MUFG began syndicating a $4.3 billion six-year CoreWeave term loan on 30 November, secured on GPUs deployed under its take-or-pay Meta contract, at initial price talk of SOFR plus 325 bp and 98.50 to 99.00 cents, with investment-grade ratings expected and commitments due 3 December (Bloomberg). The same issuer's 2032 bonds trade below 75 cents at about a 16.7% yield, so the gap between contract-backed and corporate debt is now the main price signal for neocloud capacity. Physical build kept moving over the weekend: GS Group broke ground on 28 November on a 2.4 GW AI campus in Donghae with President Lee Jae Myung, and KED reports Anthropic in advanced talks to anchor it, while TVA confirmed SpaceX's Colossus 2 is connected at 500 kV, which Musk says adds almost a gigawatt. List prices held for a sixteenth straight tape day: 70 confirms, 0 ticks, 0 NEW, with Lambda H100 at $4.59 and B200 at $7.69; Crusoe's posted 1 December step-up takes effect Tuesday.",
   "countries": [
     {
-      "id": "sgp-gan-response",
-      "name": "Singapore",
-      "slug": "singapore",
-      "note": "DPM Gan says Nvidia shipment halt not verified; Singapore reviewing anti-diversion regulation and monitoring and engaging the US on chip access for US hyperscalers (Wire, 27 Nov)."
-    },
-    {
-      "id": "mys-petra-2050",
-      "name": "Malaysia",
-      "slug": "malaysia",
-      "note": "Peninsular power demand projected from 22.6 GW in 2027 to 49.8 GW by 2050, data centres rising from 11% to 21% of load; Natixis says over 45% of live capacity is China-linked (Wire, 26 to 27 Nov)."
-    },
-    {
-      "id": "usa-coreweave-fcc-eia",
+      "id": "usa-coreweave-loan-colossus",
       "name": "United States",
       "slug": "united-states",
-      "note": "$4.5 billion Meta-linked CoreWeave GPU loan at about 7% to 7.5% versus near 18% on unsecured notes (single-source); FCC authorizes SpaceX Starmind; EIA proposes data centre energy survey (Wire, 25 to 27 Nov)."
+      "note": "$4.3 billion Meta-backed CoreWeave GPU loan launched at SOFR plus 325 bp, investment grade expected; TVA connects SpaceX Colossus 2 at 500 kV, almost 1 GW per Musk (Wire, 29 to 30 Nov)."
     },
     {
-      "id": "jpn-jera-talks",
-      "name": "Japan",
-      "slug": "japan",
-      "note": "JERA in talks with Meta, Anthropic, Google, Microsoft and Amazon to site data centres at Tokyo-area thermal plants (Wire, 27 Nov, single-source)."
+      "id": "kor-gs-donghae",
+      "name": "South Korea",
+      "slug": "south-korea",
+      "note": "GS Group breaks ground on 2.4 GW Donghae AI campus, first 100 MW Q2 2028 and 1.2 GW by 2029; Anthropic reported in anchor-tenant talks (Wire, 28 to 30 Nov; Anthropic single-source)."
     },
     {
-      "id": "kwt-xscale",
-      "name": "Kuwait",
-      "slug": "kuwait",
-      "note": "KIA's Wren House buys GIC's 80% stake in Equinix's European xScale JV, completing Q1 2027 (Wire, 27 Nov)."
+      "id": "idn-komdigi-measures",
+      "name": "Indonesia",
+      "slug": "indonesia",
+      "note": "Komdigi sets three responses to the US chip licence rule, urging know-your-customer and know-your-workload checks; no official notice of the Nvidia halt (Wire, 27 Nov)."
     },
     {
-      "id": "ind-telangana-5gw",
-      "name": "India",
-      "slug": "india",
-      "note": "Telangana targets 5 GW of data centre capacity by 2029 from 300 MW live (Wire, 26 Nov)."
+      "id": "chn-xing41-ascend",
+      "name": "China",
+      "slug": "china",
+      "note": "China Telecom pre-trains 285B-parameter Xing4.1-Preview on 8,192 Huawei Ascend 910C chips (Wire, 29 Nov)."
     },
     {
-      "id": "nld-match-act",
-      "name": "Netherlands",
-      "slug": "netherlands",
-      "note": "Trade minister urges US not to enforce MATCH Act on ASML and weighs EU countermeasures (Wire, 27 Nov, single-source)."
+      "id": "rus-gazprom-compressors",
+      "name": "Russia",
+      "slug": "russia",
+      "note": "Gazprom identifies 400 MW of pilots converting idle compressor stations into data centre power (Wire, 30 Nov, single-source)."
     },
     {
-      "id": "bel-google-farciennes",
-      "name": "Belgium",
-      "slug": "belgium",
-      "note": "Construction halted at Google's Farciennes campus after work continued on a revoked, water-linked permit (Wire, 27 Nov)."
+      "id": "gbr-archer2",
+      "name": "United Kingdom",
+      "slug": "united-kingdom",
+      "note": "ARCHER2 national supercomputer shut down, replacement not expected before 2028; government declines AI data centre consultation (Wire, 30 Nov)."
     },
     {
-      "id": "ken-safaricom",
-      "name": "Kenya",
-      "slug": "kenya",
-      "note": "Vodafone plans to triple Safaricom's data centre footprint to 35 MW for sovereign AI and GPU-as-a-service (Wire, 27 Nov)."
+      "id": "aus-hunter-horizon",
+      "name": "Australia",
+      "slug": "australia",
+      "note": "300 MW IT Hunter Horizon Park campus filed near Newcastle with 100 MW solar and 450 MW battery (Wire, 30 Nov)."
+    },
+    {
+      "id": "irl-rte-emissions",
+      "name": "Ireland",
+      "slug": "ireland",
+      "note": "RTE puts 2025 data centre electricity emissions at 1.71 Mt CO2, possibly 4.5 to 6 Mt if eight projects proceed (Wire, 29 Nov, single-source)."
     }
   ],
   "silicon": [
@@ -67,10 +61,10 @@
       "display_usd": 4.59,
       "venue": "Lambda",
       "term": "on-demand",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 26 Nov print"
+      "note": "Confirm vs 27 Nov print"
     },
     {
       "id": "lambda-b200-od",
@@ -78,10 +72,10 @@
       "display_usd": 7.69,
       "venue": "Lambda",
       "term": "on-demand",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 26 Nov print"
+      "note": "Confirm vs 27 Nov print"
     },
     {
       "id": "coreweave-h100-od",
@@ -89,10 +83,10 @@
       "display_usd": 6.16,
       "venue": "CoreWeave",
       "term": "on-demand",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "prev_usd": 6.16,
       "delta": 0.0,
-      "note": "Confirm vs 26 Nov print"
+      "note": "Confirm vs 27 Nov print"
     },
     {
       "id": "crusoe-h100-od",
@@ -100,10 +94,10 @@
       "display_usd": 3.9,
       "venue": "Crusoe",
       "term": "on-demand",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "prev_usd": 3.9,
       "delta": 0.0,
-      "note": "Confirm vs 26 Nov print; Crusoe lists $4.50 from 1 Dec 2026"
+      "note": "Confirm vs 27 Nov print; Crusoe lists $4.50 from 1 Dec 2026"
     },
     {
       "id": "crusoe-b300-od",
@@ -111,10 +105,10 @@
       "display_usd": 8.96,
       "venue": "Crusoe",
       "term": "on-demand",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "prev_usd": 8.96,
       "delta": 0.0,
-      "note": "Confirm vs 26 Nov print; Crusoe lists $9.90 from 1 Dec 2026"
+      "note": "Confirm vs 27 Nov print; Crusoe lists $9.90 from 1 Dec 2026"
     },
     {
       "id": "do-b300-spot",
@@ -122,10 +116,10 @@
       "display_usd": 6.17,
       "venue": "DigitalOcean",
       "term": "spot",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 26 Nov print"
+      "note": "Confirm vs 27 Nov print"
     },
     {
       "id": "do-mi355x-spot",
@@ -133,10 +127,10 @@
       "display_usd": 4.5,
       "venue": "DigitalOcean",
       "term": "spot",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 26 Nov print"
+      "note": "Confirm vs 27 Nov print"
     },
     {
       "id": "do-mi350x-spot",
@@ -144,10 +138,10 @@
       "display_usd": 3.0,
       "venue": "DigitalOcean",
       "term": "spot",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 26 Nov print"
+      "note": "Confirm vs 27 Nov print"
     },
     {
       "id": "aws-cb-b300",
@@ -155,37 +149,37 @@
       "display_usd": 16.146,
       "venue": "AWS",
       "term": "Capacity Blocks",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 26 Nov print"
+      "note": "Confirm vs 27 Nov print"
     }
   ],
   "watch": [
     {
       "id": "crusoe-dec1-pricing",
       "name": "Crusoe 1 December rates",
-      "note": "Posted H100 $4.50, B300 $9.90 on-demand from 1 Dec; tape logs a tick only when the live rate changes."
+      "note": "Posted H100 $4.50, H200 $5.40, B300 $9.90 on-demand from 1 Dec; tape logs a tick only when the live rate changes."
     },
     {
       "id": "coreweave-meta-loan",
-      "name": "CoreWeave Meta-linked loan",
-      "note": "Launch possible week of 30 November at a reported 7% to 7.5%; final pricing versus unsecured yields near 18%."
+      "name": "CoreWeave Meta-backed loan",
+      "note": "Commitments due 3 December at SOFR plus 325 bp talk; watch final spread, discount and size versus 2032 bonds near 16.7%."
     },
     {
       "id": "huang-testimony",
       "name": "Huang before Congress",
-      "note": "Closed-door House interview 1 December (Teter 2 December); public Senate Banking hearing on export controls 3 December."
+      "note": "Closed-door House interview 1 December; public Senate Banking hearing on export controls 3 December."
     },
     {
       "id": "sea-licences",
       "name": "Southeast Asia licences",
-      "note": "Whether Nvidia's shipment pause lifts as licences arrive; Singapore and Malaysia tightening anti-diversion checks."
+      "note": "Whether Nvidia's shipment pause lifts as licences arrive; Singapore, Malaysia and Indonesia tightening customer and workload checks."
     },
     {
-      "id": "match-act-ndaa",
-      "name": "MATCH Act",
-      "note": "Congress weighing inclusion in the December defense bill; Netherlands and EU weighing countermeasures."
+      "id": "reinvent-trainium",
+      "name": "AWS re:Invent",
+      "note": "Runs 30 November to 4 December; Trainium on the 3 December keynote agenda."
     },
     {
       "id": "ercot-dec10",
@@ -195,49 +189,54 @@
   ],
   "sources": [
     {
-      "name": "Malay Mail (Bernama): Singapore yet to verify Nvidia chip shipment halt, says DPM Gan",
-      "url": "https://www.malaymail.com/news/singapore/2026/11/27/singapore-yet-to-verify-nvidia-chip-shipment-halt-says-dpm-gan/245024",
-      "note": "Lead and Wire: Singapore."
-    },
-    {
-      "name": "The Business Times: Data centre giants in Singapore play down US chip curbs, reported Nvidia freeze",
-      "url": "https://www.businesstimes.com.sg/companies-markets/data-centre-giants-singapore-play-down-double-whammy-us-chip-curbs-reported-nvidia-shipment-freeze",
-      "note": "Lead: Natixis exposure estimate."
-    },
-    {
-      "name": "The Edge Malaysia: Petra sees Peninsular demand doubling to 49.8 GW by 2050",
-      "url": "https://theedgemalaysia.com/node/827552",
-      "note": "Wire: Malaysia."
-    },
-    {
-      "name": "Abbo News (Bloomberg): CoreWeave $4.5 billion Meta-linked loan",
-      "url": "https://abbonews.com/coreweave-stock-extends-rebound-after-report-of-4-5-billion-meta-linked-loan/",
+      "name": "Bloomberg: CoreWeave kicks off sale of $4.3 billion loan tied to Meta",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
       "note": "Lead and Wire: United States."
     },
     {
-      "name": "CNBC: SpaceX wins FCC approval for 1 million orbital data center satellites",
-      "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
-      "note": "Wire: United States."
+      "name": "Investing.com: CoreWeave seeks $4.3 billion loan for Meta contract GPUs",
+      "url": "https://www.investing.com/news/stock-market-news/coreweave-seeks-43-billion-loan-to-finance-gpu-infrastructure-for-meta-contract-5055625",
+      "note": "Lead: loan terms."
     },
     {
-      "name": "DCD: JERA in talks with US hyperscalers on thermal plant colocation",
-      "url": "https://www.datacenterdynamics.com/en/news/japans-jera-in-talks-with-us-hyperscalers-to-colocate-data-centers-at-thermal-power-plants-in-japan/",
-      "note": "Wire: Japan."
+      "name": "TipRanks: CoreWeave taps Meta deal to escape soaring borrowing costs",
+      "url": "https://www.tipranks.com/news/coreweave-taps-meta-ai-deal-to-escape-soaring-borrowing-costs",
+      "note": "Lead: 2032 bond yield."
     },
     {
-      "name": "Federal Register: EIA Data Center Energy Consumption Survey",
-      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24077/agency-information-collection-proposed-new-survey",
-      "note": "Wire: United States."
+      "name": "The Korea Herald: GS lays first stone of Asia's biggest AI data center campus",
+      "url": "https://www.koreaherald.com/article/10952880",
+      "note": "Lead and Wire: South Korea."
     },
     {
-      "name": "DCD: Wren House buys GIC's majority stake in xScale",
-      "url": "https://www.datacenterdynamics.com/en/news/kuwait-wealth-fund-backed-investment-firm-purchases-gics-majority-stake-in-xscale/",
-      "note": "Wire: Kuwait."
+      "name": "KED Global: Anthropic zeroes in on Asia's largest AI data center",
+      "url": "https://www.kedglobal.com/us/artificial-intelligence/newsView/ked202611300005",
+      "note": "Wire: South Korea (single-source)."
     },
     {
-      "name": "TrendForce (Reuters): Netherlands opposes MATCH Act",
-      "url": "https://www.trendforce.com/news/2026/11/27/news-netherlands-opposes-match-acts-tighter-curbs-on-asmls-china-sales-eyes-eu-countermeasures/",
-      "note": "Wire: Netherlands."
+      "name": "Rocket City Now: SpaceX's Colossus 2 connects to TVA power grid",
+      "url": "https://www.rocketcitynow.com/article/news/nation-world/spacexs-colossus-2-data-center-connects-tva-power-grid-tennessee/525-8215ee39-441c-494a-9ab7-4370dadecfd4",
+      "note": "Lead and Wire: United States."
+    },
+    {
+      "name": "ANTARA: Indonesia prepares 3 measures on US AI chip export controls",
+      "url": "https://en.antaranews.com/news/445911/indonesia-prepares-3-measures-to-address-us-ai-chip-export-controls",
+      "note": "Wire: Indonesia."
+    },
+    {
+      "name": "SCMP: China Telecom trains AI model on Huawei chips",
+      "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs",
+      "note": "Wire: China."
+    },
+    {
+      "name": "DCD: Gazprom floats converting idle compressor stations into data centre power",
+      "url": "https://www.datacenterdynamics.com/en/news/gazprom-floats-plans-to-turn-idle-gas-compressor-stations-into-power-plants-for-data-centers/",
+      "note": "Wire: Russia."
+    },
+    {
+      "name": "DCD: UK national supercomputer ARCHER2 shut down",
+      "url": "https://www.datacenterdynamics.com/en/news/uk-national-supercomputer-archer2-shutdown-despite-replacement-system-not-expected-until-2028/",
+      "note": "Wire: United Kingdom."
     },
     {
       "name": "Lambda Cloud pricing",
