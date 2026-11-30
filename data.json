@@ -997,7 +997,7 @@
    "rf": 0.85,
    "rz": 66,
    "dl": 1,
-   "rw": "Netherlands: trade minister urges US not to enforce MATCH Act on ASML, weigh…"
+   "rw": "China: China Telecom says its 285B-parameter Xing4.1 model was pre-trained e…"
   },
   {
    "n": "Japan",
@@ -1097,7 +1097,7 @@
    "rf": 0.95,
    "rz": 74,
    "dl": 1,
-   "rw": "South Korea: KT Cloud signs as master tenant for Keppel's 60 MW Ansan AI dat…"
+   "rw": "Korea: GS Group breaks ground on 2.4 GW Donghae AI campus with President Lee…"
   },
   {
    "n": "Taiwan",
@@ -1547,7 +1547,7 @@
    "rf": 0.72,
    "rz": 43,
    "dl": 1,
-   "rw": "Singapore: DPM Gan says Nvidia shipment halt not verified, reviews anti-dive…"
+   "rw": "Indonesia: Komdigi sets three responses to US AI chip licence rule, tells da…"
   },
   {
    "n": "Philippines",
@@ -3647,7 +3647,7 @@
    "rf": 0.95,
    "rz": 79,
    "dl": 1,
-   "rw": "Kuwait: KIA's Wren House buys GIC's 80% stake in Equinix's European xScale h…"
+   "rw": "UK: national supercomputer ARCHER2 shut down with its Edinburgh replacement …"
   },
   {
    "n": "Ireland",
@@ -3695,9 +3695,9 @@
    "pue": "~1.1-1.25",
    "note": "Dublin new-connection constraints = cautionary incumbent",
    "rf": 0.95,
-   "rz": 59,
+   "rz": 64,
    "dl": 1,
-   "rw": "Kuwait: KIA's Wren House buys GIC's 80% stake in Equinix's European xScale h…"
+   "rw": "Ireland: RTE analysis puts data centre electricity emissions at 1.71 Mt CO2 …"
   },
   {
    "n": "France",
@@ -4495,9 +4495,9 @@
    "pue": "~1.1-1.25",
    "note": "2,295 TWh gross / 852 econ (EST-CF045); Siberia stranded hydro; comprehensively sanctioned",
    "rf": 0.28,
-   "rz": 22,
+   "rz": 28,
    "dl": 1,
-   "rw": "Putin decree orders Russia's private data centres to reserve 10% of space an…"
+   "rw": "Russia: Gazprom identifies 400 MW of pilot projects converting idle gas comp…"
   },
   {
    "n": "Switzerland",
@@ -4647,7 +4647,7 @@
    "rf": 0.95,
    "rz": 71,
    "dl": 1,
-   "rw": "US: EIA proposes first annual Data Center Energy Consumption Survey covering…"
+   "rw": "US: Morgan Stanley and MUFG launch $4.3 billion six-year CoreWeave loan back…"
   },
   {
    "n": "Canada",
@@ -5547,7 +5547,7 @@
    "rf": 1.0,
    "rz": 42,
    "dl": 1,
-   "rw": "Australia: Sharon AI installs 8,208 Nvidia B300s in Sydney for India's ESDS,…"
+   "rw": "Australia: 300 MW IT Hunter Horizon Park data centre and energy campus filed…"
   },
   {
    "n": "New Zealand",
