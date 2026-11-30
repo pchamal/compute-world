@@ -2,76 +2,76 @@
 <rss version="2.0"><channel>
   <title>The daily tape · compute.world</title>
   <link>https://compute.world/brief</link>
-  <description>A day after the Financial Times reported that Nvidia told Dell, Supermicro and other partners to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia, Singapore&#x27;s Deputy Prime Minister Gan Kim Yong said on 27 November the halt has not been confirmed and that Singapore is reviewing its regulations and monitoring so it does not become a conduit for illegal trade. Equinix and Digital Realty played down the impact, but Natixis estimates nearly a third of operational capacity across the four markets is linked to Chinese owners or tenants, above 45% in Malaysia and Thailand. In the US the cost of capital is splitting by customer: Bloomberg reported banks are preparing a $4.5 billion CoreWeave loan backed by its Meta contract at about 7% to 7.5%, while CoreWeave&#x27;s unsecured 2031 notes yielded near 18% and its five-year CDS hit 15.34%. List prices held for a fifteenth straight tape day: 70 confirms, 0 ticks, 0 NEW, with Lambda H100 at $4.59 and B200 at $7.69 and Crusoe&#x27;s 1 December step-up due Tuesday.</description>
+  <description>Morgan Stanley and MUFG began syndicating a $4.3 billion six-year CoreWeave term loan on 30 November, secured on GPUs deployed under its take-or-pay Meta contract, at initial price talk of SOFR plus 325 bp and 98.50 to 99.00 cents, with investment-grade ratings expected and commitments due 3 December (Bloomberg). The same issuer&#x27;s 2032 bonds trade below 75 cents at about a 16.7% yield, so the gap between contract-backed and corporate debt is now the main price signal for neocloud capacity. Physical build kept moving over the weekend: GS Group broke ground on 28 November on a 2.4 GW AI campus in Donghae with President Lee Jae Myung, and KED reports Anthropic in advanced talks to anchor it, while TVA confirmed SpaceX&#x27;s Colossus 2 is connected at 500 kV, which Musk says adds almost a gigawatt. List prices held for a sixteenth straight tape day: 70 confirms, 0 ticks, 0 NEW, with Lambda H100 at $4.59 and B200 at $7.69; Crusoe&#x27;s posted 1 December step-up takes effect Tuesday.</description>
   <language>en</language>
   <item>
-    <title>Compute brief - 27 November 2026</title>
+    <title>Compute brief - 30 November 2026</title>
     <link>https://compute.world/brief</link>
-    <guid isPermaLink="true">https://compute.world/brief#2026-11-27</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>A day after the Financial Times reported that Nvidia told Dell, Supermicro and other partners to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia, Singapore&#x27;s Deputy Prime Minister Gan Kim Yong said on 27 November the halt has not been confirmed and that Singapore is reviewing its regulations and monitoring so it does not become a conduit for illegal trade. Equinix and Digital Realty played down the impact, but Natixis estimates nearly a third of operational capacity across the four markets is linked to Chinese owners or tenants, above 45% in Malaysia and Thailand. In the US the cost of capital is splitting by customer: Bloomberg reported banks are preparing a $4.5 billion CoreWeave loan backed by its Meta contract at about 7% to 7.5%, while CoreWeave&#x27;s unsecured 2031 notes yielded near 18% and its five-year CDS hit 15.34%. List prices held for a fifteenth straight tape day: 70 confirms, 0 ticks, 0 NEW, with Lambda H100 at $4.59 and B200 at $7.69 and Crusoe&#x27;s 1 December step-up due Tuesday. Countries: Singapore: DPM Gan says Nvidia shipment halt not verified; Singapore reviewing anti-diversion regulation and monitoring and engaging the US on chip access for US hyperscalers (Wire, 27 Nov). Malaysia: Peninsular power demand projected from 22.6 GW in 2027 to 49.8 GW by 2050, data centres rising from 11% to 21% of load; Natixis says over 45% of live capacity is China-linked (Wire, 26 to 27 Nov). United States: $4.5 billion Meta-linked CoreWeave GPU loan at about 7% to 7.5% versus near 18% on unsecured notes (single-source); FCC authorizes SpaceX Starmind; EIA proposes data centre energy survey (Wire, 25 to 27 Nov). Japan: JERA in talks with Meta, Anthropic, Google, Microsoft and Amazon to site data centres at Tokyo-area thermal plants (Wire, 27 Nov, single-source). Kuwait: KIA&#x27;s Wren House buys GIC&#x27;s 80% stake in Equinix&#x27;s European xScale JV, completing Q1 2027 (Wire, 27 Nov). India: Telangana targets 5 GW of data centre capacity by 2029 from 300 MW live (Wire, 26 Nov). Netherlands: Trade minister urges US not to enforce MATCH Act on ASML and weighs EU countermeasures (Wire, 27 Nov, single-source). Belgium: Construction halted at Google&#x27;s Farciennes campus after work continued on a revoked, water-linked permit (Wire, 27 Nov). Kenya: Vodafone plans to triple Safaricom&#x27;s data centre footprint to 35 MW for sovereign AI and GPU-as-a-service (Wire, 27 Nov).</description>
+    <guid isPermaLink="true">https://compute.world/brief#2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>Morgan Stanley and MUFG began syndicating a $4.3 billion six-year CoreWeave term loan on 30 November, secured on GPUs deployed under its take-or-pay Meta contract, at initial price talk of SOFR plus 325 bp and 98.50 to 99.00 cents, with investment-grade ratings expected and commitments due 3 December (Bloomberg). The same issuer&#x27;s 2032 bonds trade below 75 cents at about a 16.7% yield, so the gap between contract-backed and corporate debt is now the main price signal for neocloud capacity. Physical build kept moving over the weekend: GS Group broke ground on 28 November on a 2.4 GW AI campus in Donghae with President Lee Jae Myung, and KED reports Anthropic in advanced talks to anchor it, while TVA confirmed SpaceX&#x27;s Colossus 2 is connected at 500 kV, which Musk says adds almost a gigawatt. List prices held for a sixteenth straight tape day: 70 confirms, 0 ticks, 0 NEW, with Lambda H100 at $4.59 and B200 at $7.69; Crusoe&#x27;s posted 1 December step-up takes effect Tuesday. Countries: United States: $4.3 billion Meta-backed CoreWeave GPU loan launched at SOFR plus 325 bp, investment grade expected; TVA connects SpaceX Colossus 2 at 500 kV, almost 1 GW per Musk (Wire, 29 to 30 Nov). South Korea: GS Group breaks ground on 2.4 GW Donghae AI campus, first 100 MW Q2 2028 and 1.2 GW by 2029; Anthropic reported in anchor-tenant talks (Wire, 28 to 30 Nov; Anthropic single-source). Indonesia: Komdigi sets three responses to the US chip licence rule, urging know-your-customer and know-your-workload checks; no official notice of the Nvidia halt (Wire, 27 Nov). China: China Telecom pre-trains 285B-parameter Xing4.1-Preview on 8,192 Huawei Ascend 910C chips (Wire, 29 Nov). Russia: Gazprom identifies 400 MW of pilots converting idle compressor stations into data centre power (Wire, 30 Nov, single-source). United Kingdom: ARCHER2 national supercomputer shut down, replacement not expected before 2028; government declines AI data centre consultation (Wire, 30 Nov). Australia: 300 MW IT Hunter Horizon Park campus filed near Newcastle with 100 MW solar and 450 MW battery (Wire, 30 Nov). Ireland: RTE puts 2025 data centre electricity emissions at 1.71 Mt CO2, possibly 4.5 to 6 Mt if eight projects proceed (Wire, 29 Nov, single-source).</description>
   </item>
   <item>
     <title>H100 SXM · $4.59 on-demand</title>
     <link>https://compute.world/brief#lambda-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-11-27/lambda-h100-od</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>H100 SXM: display $4.59 on-demand at Lambda as of 27 Nov 2026. Confirm vs 26 Nov print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-11-30/lambda-h100-od</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>H100 SXM: display $4.59 on-demand at Lambda as of 30 Nov 2026. Confirm vs 27 Nov print</description>
   </item>
   <item>
     <title>B200 SXM6 · $7.69 on-demand</title>
     <link>https://compute.world/brief#lambda-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-11-27/lambda-b200-od</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 27 Nov 2026. Confirm vs 26 Nov print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-11-30/lambda-b200-od</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 30 Nov 2026. Confirm vs 27 Nov print</description>
   </item>
   <item>
     <title>H100 HGX · $6.16 on-demand</title>
     <link>https://compute.world/brief#coreweave-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-11-27/coreweave-h100-od</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $6.16 on-demand at CoreWeave as of 27 Nov 2026. Confirm vs 26 Nov print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-11-30/coreweave-h100-od</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $6.16 on-demand at CoreWeave as of 30 Nov 2026. Confirm vs 27 Nov print</description>
   </item>
   <item>
     <title>H100 HGX · $3.90 on-demand</title>
     <link>https://compute.world/brief#crusoe-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-11-27/crusoe-h100-od</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $3.90 on-demand at Crusoe as of 27 Nov 2026. Confirm vs 26 Nov print; Crusoe lists $4.50 from 1 Dec 2026</description>
+    <guid isPermaLink="false">compute.world/brief/2026-11-30/crusoe-h100-od</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $3.90 on-demand at Crusoe as of 30 Nov 2026. Confirm vs 27 Nov print; Crusoe lists $4.50 from 1 Dec 2026</description>
   </item>
   <item>
     <title>B300 HGX · $8.96 on-demand</title>
     <link>https://compute.world/brief#crusoe-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-11-27/crusoe-b300-od</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $8.96 on-demand at Crusoe as of 27 Nov 2026. Confirm vs 26 Nov print; Crusoe lists $9.90 from 1 Dec 2026</description>
+    <guid isPermaLink="false">compute.world/brief/2026-11-30/crusoe-b300-od</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $8.96 on-demand at Crusoe as of 30 Nov 2026. Confirm vs 27 Nov print; Crusoe lists $9.90 from 1 Dec 2026</description>
   </item>
   <item>
     <title>B300 HGX · $6.17 spot</title>
     <link>https://compute.world/brief#do-b300-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-11-27/do-b300-spot</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 27 Nov 2026. Confirm vs 26 Nov print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-11-30/do-b300-spot</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 30 Nov 2026. Confirm vs 27 Nov print</description>
   </item>
   <item>
     <title>MI355X · $4.50 spot</title>
     <link>https://compute.world/brief#do-mi355x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-11-27/do-mi355x-spot</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>MI355X: display $4.50 spot at DigitalOcean as of 27 Nov 2026. Confirm vs 26 Nov print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-11-30/do-mi355x-spot</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>MI355X: display $4.50 spot at DigitalOcean as of 30 Nov 2026. Confirm vs 27 Nov print</description>
   </item>
   <item>
     <title>MI350X · $3.00 spot</title>
     <link>https://compute.world/brief#do-mi350x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-11-27/do-mi350x-spot</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>MI350X: display $3.00 spot at DigitalOcean as of 27 Nov 2026. Confirm vs 26 Nov print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-11-30/do-mi350x-spot</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>MI350X: display $3.00 spot at DigitalOcean as of 30 Nov 2026. Confirm vs 27 Nov print</description>
   </item>
   <item>
     <title>B300 HGX · $16.146 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-b300</link>
-    <guid isPermaLink="false">compute.world/brief/2026-11-27/aws-cb-b300</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 27 Nov 2026. Confirm vs 26 Nov print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-11-30/aws-cb-b300</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 30 Nov 2026. Confirm vs 27 Nov print</description>
   </item>
 </channel></rss>
