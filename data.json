@@ -347,7 +347,7 @@
    "rf": 0.72,
    "rz": 59,
    "dl": 1,
-   "rw": "India: Telangana targets 5 GW of data centre capacity by 2029, from 300 MW l…"
+   "rw": "India: Gautam Adani says the group is undertaking a new AI data centre proje…"
   },
   {
    "n": "Pakistan",
@@ -1997,7 +1997,7 @@
    "rf": 0.85,
    "rz": 75,
    "dl": 1,
-   "rw": "Israel: Mega Or signs Nebius for another 134 MW of IT capacity, one site sti…"
+   "rw": "Israel: Nvidia says Crusoe, Highrise AI, Nebius and SDS AI will deploy more …"
   },
   {
    "n": "Jordan",
@@ -3795,9 +3795,9 @@
    "pue": "~1.2-1.4",
    "note": "FRA hub; nuclear phased out",
    "rf": 1.0,
-   "rz": 73,
+   "rz": 80,
    "dl": 1,
-   "rw": "Kuwait: KIA's Wren House buys GIC's 80% stake in Equinix's European xScale h…"
+   "rw": "Germany: Orrön Energy receives grid offers for 2.1 GW of data centre project…"
   },
   {
    "n": "Spain",
@@ -4647,7 +4647,7 @@
    "rf": 0.95,
    "rz": 71,
    "dl": 1,
-   "rw": "US: Morgan Stanley and MUFG launch $4.3 billion six-year CoreWeave loan back…"
+   "rw": "US: CoreWeave raises public on-demand GPU list prices; HGX H100 node to $64.…"
   },
   {
    "n": "Canada",
