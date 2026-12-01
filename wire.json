@@ -1,6 +1,165 @@
 {
   "items": [
     {
+      "id": "usa-coreweave-raises-on-demand-list-h100-64-56-b200-115-04-b300-od-150-40-single-global-rate-card-2026-12-01",
+      "date": "2026-12-01",
+      "title": "US: CoreWeave raises public on-demand GPU list prices; HGX H100 node to $64.56 an hour, B200 to $115.04, and B300 on-demand listed for the first time at $150.40",
+      "summary": "CoreWeave's live pricing page, re-read by compute.world on 1 December, shows higher on-demand list prices per 8-GPU node than on 30 November: HGX H100 $64.56 (was $49.24, +31.1%), HGX H200 $65.12 (was $50.44, +29.1%), HGX B200 $115.04 (was $68.80, +67.2%), A100 $33.92 (was $21.60, +57.0%), L40S $26.40 (was $18.00) and RTX PRO 6000 Server Edition high memory $43.36 (was $20.00). The GB200 NVL72 4-GPU instance rose to $55.08 from $42.00 (+31.1%). HGX B300 on-demand, previously Contact sales, is now listed at $150.40 per node ($18.80 per GPU-hour). Spot rose too: HGX H100 $22.24 (was $19.71), HGX B300 $43.20 (was $35.84). GH200 is unchanged at $6.50. PricingSaaS Pulse, which detected the change on 1 December, reports the separate North America and Europe tables were merged into one global rate card. Context: CoreWeave said on its Q3 call that it raised prices about 25% in July and another 10% later in the quarter and is selling short-term capacity above $40 million per MW a year (TechCrunch, 11 Nov). Country conversion: the largest US neocloud's posted rental price for Hopper and Blackwell moved up sharply in one step, the opposite of a depreciation curve.",
+      "url": "https://www.coreweave.com/pricing",
+      "source": "CoreWeave pricing page (live re-read 1 Dec 2026); PricingSaaS Pulse, 1 Dec 2026; TechCrunch, 11 Nov 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Neocloud",
+        "Pricing",
+        "Silicon"
+      ],
+      "score": 42
+    },
+    {
+      "id": "usa-aws-capacity-blocks-lists-vera-rubin-nvl72-28-93-p7-rubin-25-834-trn3-4-47-per-accelerator-2026-12-01",
+      "date": "2026-12-01",
+      "title": "US: AWS Capacity Blocks pricing page lists first Vera Rubin rates, $28.93 per accelerator-hour on a 72-GPU UltraServer in N. Virginia, plus Trainium3 at $4.47",
+      "summary": "The Amazon EC2 Capacity Blocks for ML pricing page, read by compute.world on 1 December, adds P7 rows not present on 30 November: u-p7-verarubinx72 and u-p7n-verarubinx72 UltraServers in US East (N. Virginia) at $2,082.96 per hour ($28.93 per accelerator, 72 x Rubin), and p7-rubin.48xlarge in US West (Oregon) at $206.67 per hour ($25.834 per accelerator, 8 x Rubin). It also adds Trn3 UltraServer u-trn3x64 in US East (Ohio) and the South Bend Local Zone at $286.08 per hour ($4.47 per accelerator, 64 x Trainium3). On the same page the p6-b300 Capacity Block prints $16.146 per GPU, so the 72-GPU Rubin UltraServer rate is about 79% higher per accelerator. Caveat: at publish time no matching AWS What's New launch post was found and the Capacity Blocks user guide did not yet list P7; the CEO keynote at re:Invent runs 1 December. Country conversion: the first public hyperscaler list price for Rubin capacity is on the US tape.",
+      "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
+      "source": "AWS EC2 Capacity Blocks pricing page (live re-read 1 Dec 2026)",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Hyperscaler",
+        "Pricing",
+        "Silicon"
+      ],
+      "score": 40
+    },
+    {
+      "id": "usa-nvidia-fleet-intelligence-required-non-us-neoclouds-remote-access-rules-worldwide-chief-compliance-officer-2026-11-30",
+      "date": "2026-11-30",
+      "title": "US: Nvidia will require Fleet Intelligence location verification from non-US neocloud customers and apply Commerce remote-access rules worldwide",
+      "summary": "Nvidia said on 30 November it will require Fleet Intelligence, a tool that lets customers verify product identity and location for BIS audits, for non-US neocloud providers; the tool already covers over 100,000 data centre GPUs. It will keep post-shipment verifications at customer sites, implement the Commerce Department's new remote access rules worldwide, and has created a chief compliance officer role reporting to the CEO and board (external candidates being evaluated), a chief security officer reporting to the CEO, and a VP of global intelligence and national security. On 1 December Jensen Huang told House committees in a written statement that Nvidia has complied with export control laws, has not sold restricted chips to customers it believed would divert them to China, and that to his knowledge Megaspeed did not divert chips (AP, CNBC). A Senate Banking hearing on export controls is scheduled for 3 December. Country conversion: non-US neocloud buildouts, especially in Southeast Asia, now carry an Nvidia-side tracking condition on top of US licensing.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "source": "Nvidia newsroom, 30 Nov 2026; Statement of Jensen Huang, 1 Dec 2026; AP, 1 Dec 2026; CNBC, 1 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Silicon",
+        "Export controls",
+        "Policy"
+      ],
+      "score": 38
+    },
+    {
+      "id": "israel-nvidia-crusoe-highrise-nebius-sds-ai-200000-gpus-through-2030-sds-30240-rubin-2027-nebius-200mw-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Israel: Nvidia says Crusoe, Highrise AI, Nebius and SDS AI will deploy more than 200,000 Nvidia GPUs in Israeli AI factories through 2030",
+      "summary": "Nvidia announced on 30 November in Tel Aviv that Crusoe, Highrise AI, Nebius and SDS AI are deploying AI factories in Israel with more than 200,000 Blackwell and Rubin GPUs, coming online in phases through 2030. Per the release: SDS AI is adding 30,240 Rubin GPUs through 2027 and plans 100,000 GPUs in total by 2029; Nebius has more than 200 MW of contracted capacity in Israel and is deploying tens of thousands of Blackwell and Rubin GPUs; Crusoe is deploying tens of thousands of Rubin GPUs with local data centre partners; Highrise AI plans to partner with Kardan for Blackwell and Vera Rubin capacity. No investment total or site list was given. Country conversion: Israel gets a named, phased GPU count with operators attached, rather than a policy target.",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
+      "source": "Nvidia press release, 30 Nov 2026; The Times of Israel; AP",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "ISR"
+      ],
+      "flags": "🇮🇱",
+      "tags": [
+        "Sovereign",
+        "Neocloud",
+        "Silicon"
+      ],
+      "score": 34
+    },
+    {
+      "id": "usa-spacex-starbase-bloom-energy-4-3gw-fuel-cells-tceq-standard-permit-application-nov13-2026-12-01",
+      "date": "2026-12-01",
+      "title": "US: SpaceX plans about 4.3 GW of Bloom Energy fuel cells to power its up to $24 billion Starbase compute site in Texas",
+      "summary": "Bloomberg reported, citing an air-quality permit application SpaceX filed with the Texas Commission on Environmental Quality on 13 November, that the Starbase super-compute facility would use Bloom Energy solid oxide fuel cells with about 4.3 GW of nameplate capacity (DCD and Energy Connects, 1 December). SpaceX would build, own and operate the facilities; a TCEQ permit is needed before construction and no construction timeline was reported. For scale, Bloom had about 1.5 GW of fuel cells deployed globally as of January (CNBC via Energy Connects). Country conversion: a single US AI site is planning behind-the-meter gas generation nearly three times Bloom's installed global fleet, sidestepping the ERCOT interconnection queue.",
+      "url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+      "source": "Bloomberg via DCD, 1 Dec 2026; Energy Connects, 1 Dec 2026; SpaceX TCEQ permit application, 13 Nov 2026",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Energy",
+        "Power",
+        "Gas"
+      ],
+      "score": 32
+    },
+    {
+      "id": "germany-orron-energy-grid-offers-2-1gw-data-centres-1-8gw-batteries-ten-projects-2030-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Germany: Orrön Energy receives grid offers for 2.1 GW of data centre projects and 1.8 GW of batteries",
+      "summary": "Orrön Energy (Nasdaq Stockholm) said on 1 December it received grid connection offers in Germany totalling 2.1 GW for data centre projects and 1.8 GW for battery projects, spread across ten projects of 250 MW to 780 MW, several near Berlin, with connection dates from 2030 onwards. The company did not name tenants or investment figures. Country conversion: German data centre grid capacity is being allocated now, but for energisation in 2030 or later.",
+      "url": "https://www.orron.com/orron-energy-receives-grid-offers-for-4-gw-of-data-centre-and-battery-projects-in-germany/",
+      "source": "Orrön Energy press release, 1 Dec 2026",
+      "tier": 2,
+      "corroboration": "Confirmed",
+      "countries": [
+        "DEU"
+      ],
+      "flags": "🇩🇪",
+      "tags": [
+        "Grid",
+        "Power",
+        "Data centres"
+      ],
+      "score": 24
+    },
+    {
+      "id": "china-mobile-aidc-780-high-voltage-diesel-generators-rmb2-3bn-tender-2026-2027-2026-11-27",
+      "date": "2026-11-27",
+      "title": "China: China Mobile tenders 780 high-voltage diesel generators for 2026 to 2027 AIDC projects, capped at about RMB 2.3 billion",
+      "summary": "China Mobile published a centralised procurement on 27 November for 780 high-voltage water-cooled diesel generator sets for AIDC (AI data centre) projects in 2026 to 2027: 400 units for critical delivery scenarios (cap RMB 1,236,601,100 excluding tax) and 380 for standard scenarios (cap RMB 1,063,483,700 excluding tax), about RMB 2.3 billion combined, with two winners per lot splitting 80/20 and 70/30. Bids are due 21 December per the tender listing. Country conversion: a state carrier is buying backup power at AI data centre scale, a physical marker of planned AIDC build in 2026 to 2027.",
+      "url": "https://www.c114.com.cn/news/118/a1321864.html",
+      "source": "C114, 1 Dec 2026; China Mobile tender notice via yfbzb.com, 27 Nov 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "CHN"
+      ],
+      "flags": "🇨🇳",
+      "tags": [
+        "Power",
+        "Data centres",
+        "Sovereign"
+      ],
+      "score": 20
+    },
+    {
+      "id": "india-adani-microsoft-dholera-gujarat-ai-data-centre-planned-announcement-soon-2026-12-01",
+      "date": "2026-12-01",
+      "title": "India: Gautam Adani says the group is undertaking a new AI data centre project with Microsoft at Dholera, Gujarat",
+      "summary": "Adani Group chairman Gautam Adani told BusinessLine in an interview published 1 December that a new project with Microsoft is being undertaken at Dholera in Gujarat and will be announced soon. Investment size, capacity, timeline and scope were not disclosed. It would add to Adani's Google gigawatt-scale campus in Visakhapatnam and Microsoft work in Hyderabad and Pune, and to the group's February 2026 plan to invest $100 billion by 2035 in 5 GW of AI-ready data centre capacity. Caveat: single-source interview; no Microsoft confirmation. Country conversion: Gujarat joins the list of Indian states with a named hyperscaler AI campus plan, without a megawatt figure yet.",
+      "url": "https://www.thehindubusinessline.com/companies/adani-microsoft-plan-ai-data-centre-project-at-dholera/article71764280.ece",
+      "source": "BusinessLine, 1 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "IND"
+      ],
+      "flags": "🇮🇳",
+      "tags": [
+        "Hyperscaler",
+        "Data centres"
+      ],
+      "score": 16
+    },
+    {
       "id": "usa-coreweave-launches-4-3bn-meta-backed-6yr-gpu-loan-sofr-325-oid-98-5-99-ig-expected-2026-11-30",
       "date": "2026-11-30",
       "title": "US: Morgan Stanley and MUFG launch $4.3 billion six-year CoreWeave loan backed by GPUs serving Meta, at SOFR plus 325 bp",
@@ -5660,6 +5819,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-11-30",
-  "note": "Wire refresh 2026-11-30: added usa-coreweave-launches-4-3bn-meta-backed-6yr-gpu-loan-sofr-325-oid-98-5-99-ig-expected-2026-11-30, korea-gs-donghae-2-4gw-ai-data-centre-groundbreaking-lee-jae-myung-1-2gw-2029-anthropic-anchor-talks-2026-11-28, usa-tva-connects-spacex-colossus-2-memphis-500kv-almost-1gw-battery-storage-2026-11-29, indonesia-komdigi-three-measures-us-ai-chip-rule-kyc-know-your-customers-workload-no-official-halt-notice-2026-11-27, china-telecom-xing4-1-preview-285b-moe-trained-8192-huawei-ascend-910c-mindspore-2026-11-29, russia-gazprom-convert-idle-compressor-stations-power-plants-data-centres-400mw-pilots-2026-11-30, uk-archer2-national-supercomputer-shut-down-replacement-not-before-2028-edinburgh-2026-11-30, australia-hunter-horizon-park-300mw-it-data-centre-sears-heatherbrae-nsw-100mw-solar-450mw-bess-2026-11-30, ireland-rte-data-centres-1-71mt-co2-2025-eight-projects-could-double-to-4-5-6mt-2026-11-29. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks."
+  "updated": "2026-12-01",
+  "note": "Wire refresh 2026-12-01: added usa-coreweave-raises-on-demand-list-h100-64-56-b200-115-04-b300-od-150-40-single-global-rate-card-2026-12-01, usa-aws-capacity-blocks-lists-vera-rubin-nvl72-28-93-p7-rubin-25-834-trn3-4-47-per-accelerator-2026-12-01, usa-nvidia-fleet-intelligence-required-non-us-neoclouds-remote-access-rules-worldwide-chief-compliance-officer-2026-11-30, israel-nvidia-crusoe-highrise-nebius-sds-ai-200000-gpus-through-2030-sds-30240-rubin-2027-nebius-200mw-2026-11-30, usa-spacex-starbase-bloom-energy-4-3gw-fuel-cells-tceq-standard-permit-application-nov13-2026-12-01, germany-orron-energy-grid-offers-2-1gw-data-centres-1-8gw-batteries-ten-projects-2030-2026-12-01, china-mobile-aidc-780-high-voltage-diesel-generators-rmb2-3bn-tender-2026-2027-2026-11-27, india-adani-microsoft-dholera-gujarat-ai-data-centre-planned-announcement-soon-2026-12-01. Tape: 50 confirms, 14 ticks (CoreWeave list repricing), 4 NEW (CoreWeave B300 on-demand; AWS Capacity Blocks Vera Rubin NVL72, p7-rubin, Trainium3) across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks."
 }

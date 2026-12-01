@@ -1,8 +1,8 @@
 {
   "name": "The Silicon Tape · compute.world",
-  "updated": "2026-11-30",
-  "snapshot": "2026-11-30",
-  "snapshot_note": "Last sourced confirm day, not the last price tick. Confirm day 2026-11-30: 70 confirms, 0 ticks, 0 NEW. Lambda H100 $4.59 / B200 $7.69 unchanged. Full re-read Lambda/CoreWeave NA+EU/Crusoe/DigitalOcean/GCP TPU/AWS CB.",
+  "updated": "2026-12-01",
+  "snapshot": "2026-12-01",
+  "snapshot_note": "Last sourced confirm day, not the last price tick. Tape day 2026-12-01: 50 confirms, 14 ticks, 4 NEW. Full re-read Lambda/CoreWeave (NA table only; EU table removed from page 2026-12-01)/Crusoe/DigitalOcean/GCP TPU/AWS CB.",
   "version": "v0",
   "license": "CC BY 4.0 with attribution to compute.world",
   "cite": "Hamal, P. (2026). The Silicon Tape. compute.world.",
@@ -90,31 +90,31 @@
       "id": "lambda",
       "name": "Lambda",
       "url": "https://lambda.ai/pricing",
-      "note": "List page fetched 2026-11-30."
+      "note": "List page fetched 2026-12-01."
     },
     {
       "id": "coreweave",
       "name": "CoreWeave",
       "url": "https://www.coreweave.com/pricing",
-      "note": "List page fetched 2026-11-30."
+      "note": "List page fetched 2026-12-01."
     },
     {
       "id": "crusoe",
       "name": "Crusoe",
       "url": "https://www.crusoe.ai/cloud/pricing",
-      "note": "List page fetched 2026-11-30."
+      "note": "List page fetched 2026-12-01."
     },
     {
       "id": "aws-cb",
       "name": "AWS Capacity Blocks",
       "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-      "note": "List page fetched 2026-11-30."
+      "note": "List page fetched 2026-12-01."
     },
     {
       "id": "gcp-tpu",
       "name": "Google Cloud TPU",
       "url": "https://cloud.google.com/tpu/pricing",
-      "note": "List page fetched 2026-11-30."
+      "note": "List page fetched 2026-12-01."
     },
     {
       "id": "gcp-accel",
@@ -180,7 +180,7 @@
       "id": "digitalocean",
       "name": "DigitalOcean GPU Droplets",
       "url": "https://www.digitalocean.com/pricing/gpu-droplets",
-      "note": "List page fetched 2026-11-30."
+      "note": "List page fetched 2026-12-01."
     }
   ],
   "chips": [
@@ -209,15 +209,15 @@
         "usd_per_gpu_hr": 7.69,
         "term": "on-demand",
         "venue": "Lambda",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "lambda",
         "label": "Lambda OD",
         "config": "8x-sxm",
         "note": "8× SXM6 instance."
       },
       "also": {
-        "text": "1CC 16-GPU $9.86 (2w–1y) · CoreWeave $8.60 OD · Crusoe OD contact sales (was $8.50 on 20 Oct) · AWS CB $14.208 (different term)",
-        "as_of": "2026-11-30"
+        "text": "1CC 16-GPU $9.86 (2w–1y) · CoreWeave $14.38 OD · Crusoe OD contact sales (was $8.50 on 20 Oct) · AWS CB $14.208 (different term)",
+        "as_of": "2026-12-01"
       },
       "availability": "Crusoe sales-gated. SemiAnalysis (2 Apr 2026): rental capacity increasingly impossible; market-wide booked through August–September 2026. CoreWeave near-term capacity sold-out in August 2026 after a ~25% July raise. Lambda 1-Click Clusters print $9.86 / GPU-hr on the 16-GPU row (2 weeks–1 year); 1y+ is contact.",
       "cannot_show": [
@@ -232,23 +232,23 @@
           "venue": "Lambda",
           "term": "on-demand",
           "usd_per_gpu_hr": 7.69,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "lambda",
           "config": "8x-sxm"
         },
         {
           "venue": "CoreWeave",
           "term": "on-demand",
-          "usd_per_gpu_hr": 8.6,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 14.38,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
           "config": "list"
         },
         {
           "venue": "CoreWeave",
           "term": "spot",
-          "usd_per_gpu_hr": 4.26,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 5.01,
+          "as_of": "2026-12-01",
           "source_id": "coreweave"
         },
         {
@@ -263,7 +263,7 @@
           "venue": "AWS",
           "term": "Capacity Blocks",
           "usd_per_gpu_hr": 14.208,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "aws-cb",
           "note": "Not on-demand.",
           "config": "cb"
@@ -307,7 +307,7 @@
           "venue": "Lambda",
           "term": "1CC 2w–1y",
           "usd_per_gpu_hr": 8.87,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "lambda",
           "config": "1cc-256",
           "note": "1-Click Clusters, 256+ GPU, 2 weeks–1 year. Prefer the 16-GPU row on the tape."
@@ -330,18 +330,18 @@
         "d30": {
           "pct": 14.9,
           "then": 6.69,
-          "then_date": "2026-10-30",
+          "then_date": "2026-11-02",
           "now": 7.69,
-          "now_date": "2026-11-30",
-          "title": "Lambda on-demand $6.69 on 2026-10-30 → $7.69 on 2026-11-30 (+14.9%)"
+          "now_date": "2026-12-01",
+          "title": "Lambda on-demand $6.69 on 2026-11-02 → $7.69 on 2026-12-01 (+14.9%)"
         },
         "d90": {
           "pct": 14.9,
           "then": 6.69,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 7.69,
-          "now_date": "2026-11-30",
-          "title": "Lambda on-demand $6.69 on 2026-09-01 → $7.69 on 2026-11-30 (+14.9%)"
+          "now_date": "2026-12-01",
+          "title": "Lambda on-demand $6.69 on 2026-09-03 → $7.69 on 2026-12-01 (+14.9%)"
         },
         "d1y": {
           "pct": null,
@@ -633,6 +633,10 @@
           {
             "date": "2026-11-30",
             "price": 7.69
+          },
+          {
+            "date": "2026-12-01",
+            "price": 7.69
           }
         ],
         "steps": [
@@ -649,11 +653,11 @@
             "price": 4.99
           },
           {
-            "date": "2026-04-27",
+            "date": "2026-04-28",
             "price": 4.99
           },
           {
-            "date": "2026-06-02",
+            "date": "2026-06-03",
             "price": 6.69
           },
           {
@@ -665,15 +669,15 @@
             "price": 6.69
           },
           {
-            "date": "2026-09-19",
+            "date": "2026-09-20",
             "price": 6.69
           },
           {
-            "date": "2026-10-25",
+            "date": "2026-10-26",
             "price": 6.69
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 7.69
           }
         ],
@@ -683,10 +687,10 @@
         "title": "Colored by 1Q (+14.9%). Step chart of dated prints. Carry-forward is for drawing only."
       },
       "tape_print": {
-        "usd_per_gpu_hr": 8.5,
-        "n": 3,
+        "usd_per_gpu_hr": 7.69,
+        "n": 2,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": true
       },
       "terms": {
@@ -708,7 +712,7 @@
       "display_usd": 6.69,
       "venue": "Lambda",
       "term": "on-demand",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "prev_usd": 6.69,
       "delta": "0% 1Q",
       "note": "Display: Lambda OD 8× SXM6. Confirm vs 16 Oct. 1M is 0% (same $6.69 print)."
@@ -740,15 +744,15 @@
         "usd_per_gpu_hr": 4.59,
         "term": "on-demand",
         "venue": "Lambda",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "lambda",
         "label": "Lambda OD",
         "config": "8x-sxm",
         "note": "Current list — this is what buy-now is. 8× SXM."
       },
       "also": {
-        "text": "DO OD $4.41 · 12m $3.26 · CoreWeave $6.16 · SA 1y $2.35 Mar 2026 STALE · Apr p25–p75 $2.10–$2.70",
-        "as_of": "2026-11-30"
+        "text": "DO OD $4.41 · 12m $3.26 · CoreWeave $8.07 · SA 1y $2.35 Mar 2026 STALE · Apr p25–p75 $2.10–$2.70",
+        "as_of": "2026-12-01"
       },
       "availability": "Widely listed as 1x on-demand. Committed H100 clusters remain scarce on the Apr 2026 SemiAnalysis read. Today's headline is Lambda OD $3.99 (8×). DigitalOcean prints OD $4.41 and 12-month reserved $3.26 (effective 1 Aug 2026). SA 1y $2.35 (Mar 2026) is a stale second quote — last public period April 2026. Sourced Lambda path: $2.99 (12 Aug 2025) → $3.99 (21 May 2026, still the 18 Aug 2026 list).",
       "cannot_show": [
@@ -797,30 +801,30 @@
           "venue": "Lambda",
           "term": "on-demand",
           "usd_per_gpu_hr": 4.59,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "lambda",
           "config": "8x-sxm"
         },
         {
           "venue": "CoreWeave",
           "term": "on-demand",
-          "usd_per_gpu_hr": 6.16,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 8.07,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
           "config": "list"
         },
         {
           "venue": "CoreWeave",
           "term": "spot",
-          "usd_per_gpu_hr": 2.46,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 2.78,
+          "as_of": "2026-12-01",
           "source_id": "coreweave"
         },
         {
           "venue": "Crusoe",
           "term": "on-demand",
           "usd_per_gpu_hr": 3.9,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "crusoe",
           "config": "HGX",
           "note": "HGX OD list. Back to $3.90 on 21 Oct from $4.50 (16 to 20 Oct); $3.90 was the list through 15 Oct."
@@ -829,7 +833,7 @@
           "venue": "AWS",
           "term": "Capacity Blocks",
           "usd_per_gpu_hr": 5.97,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "aws-cb",
           "note": "Not on-demand.",
           "config": "cb"
@@ -871,7 +875,7 @@
           "venue": "DigitalOcean",
           "term": "on-demand",
           "usd_per_gpu_hr": 4.41,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet",
           "note": "New DO pricing effective 1 Aug 2026."
@@ -880,7 +884,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "usd_per_gpu_hr": 3.26,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet-12m",
           "note": "Contractual 12-month reserved. Not on-demand. Not a guessed discount off OD."
@@ -894,18 +898,18 @@
         "d30": {
           "pct": 15.0,
           "then": 3.99,
-          "then_date": "2026-10-30",
+          "then_date": "2026-11-02",
           "now": 4.59,
-          "now_date": "2026-11-30",
-          "title": "Lambda on-demand $3.99 on 2026-10-30 → $4.59 on 2026-11-30 (+15.0%)"
+          "now_date": "2026-12-01",
+          "title": "Lambda on-demand $3.99 on 2026-11-02 → $4.59 on 2026-12-01 (+15.0%)"
         },
         "d90": {
           "pct": 15.0,
           "then": 3.99,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 4.59,
-          "now_date": "2026-11-30",
-          "title": "Lambda on-demand $3.99 on 2026-09-01 → $4.59 on 2026-11-30 (+15.0%)"
+          "now_date": "2026-12-01",
+          "title": "Lambda on-demand $3.99 on 2026-09-03 → $4.59 on 2026-12-01 (+15.0%)"
         },
         "d1y": {
           "pct": null,
@@ -1201,6 +1205,10 @@
           {
             "date": "2026-11-30",
             "price": 4.59
+          },
+          {
+            "date": "2026-12-01",
+            "price": 4.59
           }
         ],
         "steps": [
@@ -1217,11 +1225,11 @@
             "price": 2.99
           },
           {
-            "date": "2026-01-17",
+            "date": "2026-01-18",
             "price": 2.99
           },
           {
-            "date": "2026-03-11",
+            "date": "2026-03-12",
             "price": 2.99
           },
           {
@@ -1233,15 +1241,15 @@
             "price": 3.99
           },
           {
-            "date": "2026-08-16",
+            "date": "2026-08-17",
             "price": 3.99
           },
           {
-            "date": "2026-10-08",
+            "date": "2026-10-09",
             "price": 3.99
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 4.59
           }
         ],
@@ -1311,9 +1319,9 @@
       },
       "tape_print": {
         "usd_per_gpu_hr": 4.59,
-        "n": 5,
+        "n": 4,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": true
       },
       "terms": {
@@ -1324,7 +1332,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "label": "DO 12m",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://www.digitalocean.com/pricing/gpu-droplets",
           "currency": "USD",
           "usd_per_gpu_hr": 3.26,
@@ -1335,10 +1343,10 @@
       "display_usd": 3.99,
       "venue": "Lambda",
       "term": "on-demand",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "prev_usd": 3.99,
       "delta": "0% 1Q",
-      "note": "Lambda OD $3.99 confirm. CoreWeave OD $6.16; DO OD $4.41 / 12m $3.26."
+      "note": "Lambda OD $4.59 confirm. CoreWeave OD $8.07 (was $6.16 through 2026-11-30); DO OD $4.41 / 12m $3.26."
     },
     {
       "id": "nvidia-h200-sxm-141gb",
@@ -1363,18 +1371,18 @@
         "DigitalOcean"
       ],
       "display": {
-        "usd_per_gpu_hr": 6.31,
+        "usd_per_gpu_hr": 8.14,
         "term": "on-demand",
         "venue": "CoreWeave",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "coreweave",
         "label": "CoreWeave OD",
-        "note": "Spot $2.62 on the same list.",
+        "note": "Spot $2.96 on the same list.",
         "config": "list"
       },
       "also": {
         "text": "DO OD $4.47 · 12m $3.40 · Crusoe $4.29",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "Listed at CoreWeave, Crusoe, and hyperscaler Capacity Blocks / OD stickers. SemiAnalysis public composite is blank.",
       "cannot_show": [
@@ -1388,23 +1396,23 @@
         {
           "venue": "CoreWeave",
           "term": "on-demand",
-          "usd_per_gpu_hr": 6.31,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 8.14,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
           "config": "list"
         },
         {
           "venue": "CoreWeave",
           "term": "spot",
-          "usd_per_gpu_hr": 2.62,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 2.96,
+          "as_of": "2026-12-01",
           "source_id": "coreweave"
         },
         {
           "venue": "Crusoe",
           "term": "on-demand",
           "usd_per_gpu_hr": 4.29,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "crusoe",
           "config": "HGX",
           "note": "HGX OD list. Back to $4.29 on 21 Oct from $5.40 (16 to 20 Oct); $4.29 was the list through 15 Oct."
@@ -1413,7 +1421,7 @@
           "venue": "AWS",
           "term": "Capacity Blocks p5e",
           "usd_per_gpu_hr": 6.866,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "aws-cb",
           "note": "Not on-demand."
         },
@@ -1421,7 +1429,7 @@
           "venue": "AWS",
           "term": "Capacity Blocks p5en",
           "usd_per_gpu_hr": 7.895,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "aws-cb",
           "note": "Not on-demand."
         },
@@ -1446,7 +1454,7 @@
           "venue": "DigitalOcean",
           "term": "on-demand",
           "usd_per_gpu_hr": 4.47,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet",
           "note": "New DO pricing effective 1 Aug 2026."
@@ -1455,7 +1463,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "usd_per_gpu_hr": 3.4,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet-12m",
           "note": "Contractual 12-month reserved. Not on-demand."
@@ -1471,12 +1479,12 @@
           "title": "No dated pair in the 1M window (30d ±5d)."
         },
         "d90": {
-          "pct": 0.0,
+          "pct": 29.0,
           "then": 6.31,
-          "then_date": "2026-09-01",
-          "now": 6.31,
-          "now_date": "2026-11-30",
-          "title": "CoreWeave on-demand $6.31 on 2026-09-01 → $6.31 on 2026-11-30 (0.0%)"
+          "then_date": "2026-09-03",
+          "now": 8.14,
+          "now_date": "2026-12-01",
+          "title": "CoreWeave on-demand $6.31 on 2026-09-03 → $8.14 on 2026-12-01 (+29.0%)"
         },
         "d1y": {
           "pct": null,
@@ -1566,8 +1574,8 @@
             "price": 6.31
           },
           {
-            "date": "2026-11-30",
-            "price": 6.31
+            "date": "2026-12-01",
+            "price": 8.14
           }
         ],
         "steps": [
@@ -1584,11 +1592,11 @@
             "price": 6.31
           },
           {
-            "date": "2026-01-23",
+            "date": "2026-01-24",
             "price": 6.31
           },
           {
-            "date": "2026-03-16",
+            "date": "2026-03-17",
             "price": 6.31
           },
           {
@@ -1600,28 +1608,28 @@
             "price": 6.31
           },
           {
-            "date": "2026-08-18",
+            "date": "2026-08-19",
             "price": 6.31
           },
           {
-            "date": "2026-10-09",
+            "date": "2026-10-10",
             "price": 6.31
           },
           {
-            "date": "2026-11-30",
-            "price": 6.31
+            "date": "2026-12-01",
+            "price": 8.14
           }
         ],
-        "direction": "flat",
+        "direction": "up",
         "window": "1Q",
-        "svg": "<svg class=\"spark\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,14.0 H10.4 V14.0 H18.9 V14.0 H27.3 V14.0 H35.8 V14.0 H44.2 V14.0 H52.7 V14.0 H61.1 V14.0 H69.6 V14.0 H78.0 V14.0\"/></svg>",
-        "title": "Colored by 1Q (0%). Step chart of dated prints. Carry-forward is for drawing only."
+        "svg": "<svg class=\"spark spark-up\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,26.0 H10.4 V26.0 H18.9 V26.0 H27.3 V26.0 H35.8 V26.0 H44.2 V26.0 H52.7 V26.0 H61.1 V26.0 H69.6 V26.0 H78.0 V2.0\"/></svg>",
+        "title": "Colored by 1Q (+29%). Step chart of dated prints. Carry-forward is for drawing only."
       },
       "tape_print": {
-        "usd_per_gpu_hr": 4.47,
-        "n": 3,
+        "usd_per_gpu_hr": 4.29,
+        "n": 2,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": true
       },
       "terms": {
@@ -1632,7 +1640,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "label": "DO 12m",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://www.digitalocean.com/pricing/gpu-droplets",
           "currency": "USD",
           "usd_per_gpu_hr": 3.4,
@@ -1647,7 +1655,7 @@
       "name": "GB200 NVL72",
       "vendor": "NVIDIA",
       "memory": "NVL72",
-      "memory_note": "Rack-scale. CoreWeave instance is $42 / 4 GPUs.",
+      "memory_note": "Rack-scale. CoreWeave instance is $55.08 / 4 GPUs (was $42 through 2026-11-30).",
       "process": null,
       "score": 2.6,
       "liquidity": 2,
@@ -1660,18 +1668,18 @@
         "AWS"
       ],
       "display": {
-        "usd_per_gpu_hr": 10.5,
+        "usd_per_gpu_hr": 13.77,
         "term": "on-demand",
         "venue": "CoreWeave",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "coreweave",
         "label": "CoreWeave",
-        "note": "4-GPU instance ($42 / 4), not a 72-rack. No spot.",
+        "note": "4-GPU instance ($55.08 / 4), not a 72-rack. No spot.",
         "config": "4-gpu-instance"
       },
       "also": {
         "text": "—",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "Thin public tape: CoreWeave list plus AWS Capacity Blocks. No spot. Not a deep secondary market.",
       "cannot_show": [
@@ -1685,10 +1693,10 @@
         {
           "venue": "CoreWeave",
           "term": "on-demand",
-          "usd_per_gpu_hr": 10.5,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 13.77,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
-          "note": "Instance $42 / 4 GPUs. No spot.",
+          "note": "Instance $55.08 / 4 GPUs. No spot.",
           "config": "4-gpu-instance"
         },
         {
@@ -1696,7 +1704,7 @@
           "term": "Capacity Blocks u-p6e-gb200x72",
           "usd_per_gpu_hr": 10.582,
           "unit": "accelerator-hr",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "aws-cb",
           "note": "Not on-demand.",
           "config": "cb"
@@ -1712,12 +1720,12 @@
           "title": "No dated pair in the 1M window (30d ±5d)."
         },
         "d90": {
-          "pct": 0.0,
+          "pct": 31.1,
           "then": 10.5,
-          "then_date": "2026-09-01",
-          "now": 10.5,
-          "now_date": "2026-11-30",
-          "title": "CoreWeave on-demand $10.5 on 2026-09-01 → $10.5 on 2026-11-30 (0.0%)"
+          "then_date": "2026-09-03",
+          "now": 13.77,
+          "now_date": "2026-12-01",
+          "title": "CoreWeave on-demand $10.5 on 2026-09-03 → $13.77 on 2026-12-01 (+31.1%)"
         },
         "d1y": {
           "pct": null,
@@ -1803,8 +1811,8 @@
             "price": 10.5
           },
           {
-            "date": "2026-11-30",
-            "price": 10.5
+            "date": "2026-12-01",
+            "price": 13.77
           }
         ],
         "steps": [
@@ -1825,7 +1833,7 @@
             "price": 10.5
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 10.5
           },
           {
@@ -1833,32 +1841,32 @@
             "price": 10.5
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 10.5
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 10.5
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 10.5
           },
           {
-            "date": "2026-11-30",
-            "price": 10.5
+            "date": "2026-12-01",
+            "price": 13.77
           }
         ],
-        "direction": "flat",
+        "direction": "up",
         "window": "1Q",
-        "svg": "<svg class=\"spark\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,14.0 H10.4 V14.0 H18.9 V14.0 H27.3 V14.0 H35.8 V14.0 H44.2 V14.0 H52.7 V14.0 H61.1 V14.0 H69.6 V14.0 H78.0 V14.0\"/></svg>",
-        "title": "Colored by 1Q (0%). Step chart of dated prints. Carry-forward is for drawing only."
+        "svg": "<svg class=\"spark spark-up\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,26.0 H10.4 V26.0 H18.9 V26.0 H27.3 V26.0 H35.8 V26.0 H44.2 V26.0 H52.7 V26.0 H61.1 V26.0 H69.6 V26.0 H78.0 V2.0\"/></svg>",
+        "title": "Colored by 1Q (+31.1%). Step chart of dated prints. Carry-forward is for drawing only."
       },
       "tape_print": {
-        "usd_per_gpu_hr": 10.5,
-        "n": 1,
+        "usd_per_gpu_hr": null,
+        "n": 0,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -1892,15 +1900,15 @@
         "usd_per_gpu_hr": 3.19,
         "term": "on-demand",
         "venue": "Lambda",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "lambda",
         "label": "Lambda OD",
         "note": "40GB $1.99 OD on the same list.",
         "config": "8x-sxm"
       },
       "also": {
-        "text": "CoreWeave $2.70 OD",
-        "as_of": "2026-11-30"
+        "text": "CoreWeave $4.24 OD",
+        "as_of": "2026-12-01"
       },
       "availability": "Widely listed prior-gen. Liquid relative to Blackwell.",
       "cannot_show": [
@@ -1914,7 +1922,7 @@
           "venue": "Lambda",
           "term": "on-demand",
           "usd_per_gpu_hr": 3.19,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "lambda",
           "note": "80GB.",
           "config": "8x-sxm"
@@ -1923,7 +1931,7 @@
           "venue": "Lambda",
           "term": "on-demand 40GB",
           "usd_per_gpu_hr": 1.99,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "lambda",
           "note": "40GB SKU. Not the headline 80GB print.",
           "config": "40gb"
@@ -1931,23 +1939,23 @@
         {
           "venue": "CoreWeave",
           "term": "on-demand",
-          "usd_per_gpu_hr": 2.7,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 4.24,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
           "config": "list"
         },
         {
           "venue": "CoreWeave",
           "term": "spot",
-          "usd_per_gpu_hr": 1.21,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 1.38,
+          "as_of": "2026-12-01",
           "source_id": "coreweave"
         },
         {
           "venue": "Crusoe",
           "term": "on-demand",
           "usd_per_gpu_hr": 2.3,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "crusoe"
         },
         {
@@ -1966,18 +1974,18 @@
         "d30": {
           "pct": 14.3,
           "then": 2.79,
-          "then_date": "2026-10-30",
+          "then_date": "2026-11-02",
           "now": 3.19,
-          "now_date": "2026-11-30",
-          "title": "Lambda on-demand $2.79 on 2026-10-30 → $3.19 on 2026-11-30 (+14.3%)"
+          "now_date": "2026-12-01",
+          "title": "Lambda on-demand $2.79 on 2026-11-02 → $3.19 on 2026-12-01 (+14.3%)"
         },
         "d90": {
           "pct": 14.3,
           "then": 2.79,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 3.19,
-          "now_date": "2026-11-30",
-          "title": "Lambda on-demand $2.79 on 2026-09-01 → $3.19 on 2026-11-30 (+14.3%)"
+          "now_date": "2026-12-01",
+          "title": "Lambda on-demand $2.79 on 2026-09-03 → $3.19 on 2026-12-01 (+14.3%)"
         },
         "d1y": {
           "pct": null,
@@ -2269,6 +2277,10 @@
           {
             "date": "2026-11-30",
             "price": 3.19
+          },
+          {
+            "date": "2026-12-01",
+            "price": 3.19
           }
         ],
         "steps": [
@@ -2285,11 +2297,11 @@
             "price": 2.79
           },
           {
-            "date": "2026-01-17",
+            "date": "2026-01-18",
             "price": 2.79
           },
           {
-            "date": "2026-03-11",
+            "date": "2026-03-12",
             "price": 2.79
           },
           {
@@ -2301,15 +2313,15 @@
             "price": 2.79
           },
           {
-            "date": "2026-08-16",
+            "date": "2026-08-17",
             "price": 2.79
           },
           {
-            "date": "2026-10-08",
+            "date": "2026-10-09",
             "price": 2.79
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 3.19
           }
         ],
@@ -2319,10 +2331,10 @@
         "title": "Colored by 1Q (+14.3%). Step chart of dated prints. Carry-forward is for drawing only."
       },
       "tape_print": {
-        "usd_per_gpu_hr": 2.7,
-        "n": 3,
+        "usd_per_gpu_hr": 3.19,
+        "n": 4,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": true
       },
       "terms": {
@@ -2350,20 +2362,20 @@
         "DigitalOcean"
       ],
       "display": {
-        "usd_per_gpu_hr": 4.48,
+        "usd_per_gpu_hr": 5.4,
         "term": "spot",
         "venue": "CoreWeave NA",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "coreweave",
         "label": "CoreWeave NA spot",
-        "note": "Instance $35.84 / 8 GPUs. OD contact sales.",
+        "note": "Instance $43.20 / 8 GPUs. CoreWeave OD now listed at $150.40 / 8 ($18.80/GPU-hr) from 2026-12-01.",
         "config": "8x-na"
       },
       "also": {
-        "text": "DO 12m $7.94 · DO spot $6.17 · AWS CB $16.146 · Crusoe OD $8.96 · CoreWeave OD contact sales",
-        "as_of": "2026-11-30"
+        "text": "DO 12m $7.94 · DO spot $6.17 · AWS CB $16.146 · Crusoe OD $8.96 · CoreWeave OD $18.80",
+        "as_of": "2026-12-01"
       },
-      "availability": "CoreWeave lists NA spot $35.84 / 8 GPUs ($4.48/GPU-hr) and EU spot $36.70 / 8. On-demand is contact sales — no public OD dollar print in this snapshot. DigitalOcean prints interruptible spot $6.17 (live list re-read 2026-10-15; was $8.00 on 2026-10-09) and 12-month reserved $7.94 (pricing effective 1 Aug 2026).",
+      "availability": "CoreWeave lists NA on-demand $150.40 / 8 GPUs ($18.80/GPU-hr, first public OD print 2026-12-01) and NA spot $43.20 / 8 ($5.40/GPU-hr); its EU table (last EU spot $36.70 / 8 on 2026-11-30) was removed from the page on 2026-12-01. DigitalOcean prints interruptible spot $6.17 (live list re-read 2026-10-15; was $8.00 on 2026-10-09) and 12-month reserved $7.94 (pricing effective 1 Aug 2026).",
       "cannot_show": [
         "A public on-demand dollar print",
         "Official NVIDIA MSRP",
@@ -2375,10 +2387,10 @@
         {
           "venue": "CoreWeave NA",
           "term": "spot",
-          "usd_per_gpu_hr": 4.48,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 5.4,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
-          "note": "Instance $35.84 / 8 GPUs.",
+          "note": "Instance $43.20 / 8 GPUs.",
           "config": "8x-na"
         },
         {
@@ -2387,22 +2399,23 @@
           "usd_per_gpu_hr": 4.5875,
           "as_of": "2026-11-30",
           "source_id": "coreweave",
-          "note": "Instance $36.70 / 8 GPUs.",
+          "note": "Instance $36.70 / 8 GPUs. Last EU print 2026-11-30; CoreWeave removed the EU table from its pricing page on 2026-12-01.",
           "config": "8x-eu"
         },
         {
           "venue": "CoreWeave",
           "term": "on-demand",
-          "usd_per_gpu_hr": null,
-          "as_of": "2026-08-18",
+          "usd_per_gpu_hr": 18.8,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
-          "note": "Contact sales. No public OD dollar print."
+          "note": "Instance $150.40 / 8 GPUs. First public OD dollar print (was Contact sales).",
+          "config": "8x"
         },
         {
           "venue": "AWS",
           "term": "Capacity Blocks",
           "usd_per_gpu_hr": 16.146,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "aws-cb",
           "config": "cb",
           "note": "p6-b300.48xlarge, $16.146 / accelerator-hr. Not on-demand."
@@ -2411,7 +2424,7 @@
           "venue": "DigitalOcean",
           "term": "spot",
           "usd_per_gpu_hr": 6.17,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet-spot",
           "note": "Interruptible spot. Not a public on-demand list."
@@ -2420,7 +2433,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "usd_per_gpu_hr": 7.94,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet-12m",
           "note": "Contractual 12-month reserved. CoreWeave reserved is contact — no public card."
@@ -2429,7 +2442,7 @@
           "venue": "Crusoe",
           "term": "on-demand",
           "usd_per_gpu_hr": 8.96,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "crusoe",
           "config": "HGX",
           "note": "HGX B300 288 GB on-demand list. First dated print on the tape 2026-10-19."
@@ -2443,20 +2456,20 @@
           "title": "US list prices do not tick daily. 7d lights up after a week of our own scrape."
         },
         "d30": {
-          "pct": 0.0,
+          "pct": 20.5,
           "then": 4.48,
-          "then_date": "2026-10-30",
-          "now": 4.48,
-          "now_date": "2026-11-30",
-          "title": "CoreWeave NA spot $4.48 on 2026-10-30 → $4.48 on 2026-11-30 (0.0%)"
+          "then_date": "2026-11-02",
+          "now": 5.4,
+          "now_date": "2026-12-01",
+          "title": "CoreWeave NA spot $4.48 on 2026-11-02 → $5.4 on 2026-12-01 (+20.5%)"
         },
         "d90": {
-          "pct": 0.0,
+          "pct": 20.5,
           "then": 4.48,
-          "then_date": "2026-09-01",
-          "now": 4.48,
-          "now_date": "2026-11-30",
-          "title": "CoreWeave NA spot $4.48 on 2026-09-01 → $4.48 on 2026-11-30 (0.0%)"
+          "then_date": "2026-09-03",
+          "now": 5.4,
+          "now_date": "2026-12-01",
+          "title": "CoreWeave NA spot $4.48 on 2026-09-03 → $5.4 on 2026-12-01 (+20.5%)"
         },
         "d1y": {
           "pct": null,
@@ -2740,6 +2753,10 @@
           {
             "date": "2026-11-30",
             "price": 4.48
+          },
+          {
+            "date": "2026-12-01",
+            "price": 5.4
           }
         ],
         "steps": [
@@ -2760,7 +2777,7 @@
             "price": 4.48
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 4.48
           },
           {
@@ -2768,32 +2785,32 @@
             "price": 4.48
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 4.48
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 4.48
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 4.48
           },
           {
-            "date": "2026-11-30",
-            "price": 4.48
+            "date": "2026-12-01",
+            "price": 5.4
           }
         ],
-        "direction": "flat",
+        "direction": "up",
         "window": "1Q",
-        "svg": "<svg class=\"spark\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,14.0 H10.4 V14.0 H18.9 V14.0 H27.3 V14.0 H35.8 V14.0 H44.2 V14.0 H52.7 V14.0 H61.1 V14.0 H69.6 V14.0 H78.0 V14.0\"/></svg>",
-        "title": "Colored by 1Q (0%). Step chart of dated prints. Carry-forward is for drawing only."
+        "svg": "<svg class=\"spark spark-up\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,26.0 H10.4 V26.0 H18.9 V26.0 H27.3 V26.0 H35.8 V26.0 H44.2 V26.0 H52.7 V26.0 H61.1 V26.0 H69.6 V26.0 H78.0 V2.0\"/></svg>",
+        "title": "Colored by 1Q (+20.5%). Step chart of dated prints. Carry-forward is for drawing only."
       },
       "tape_print": {
-        "usd_per_gpu_hr": 4.588,
+        "usd_per_gpu_hr": 5.4,
         "n": 3,
         "term_family": "spot",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": true
       },
       "terms": {
@@ -2804,7 +2821,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "label": "DO 12m",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://www.digitalocean.com/pricing/gpu-droplets",
           "currency": "USD",
           "usd_per_gpu_hr": 7.94,
@@ -2835,7 +2852,7 @@
         "usd_per_gpu_hr": 4.5,
         "term": "spot",
         "venue": "DigitalOcean",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "digitalocean",
         "label": "DigitalOcean spot",
         "config": "gpu-droplet-spot",
@@ -2843,7 +2860,7 @@
       },
       "also": {
         "text": "No public OD · Crusoe listed, no number",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "No public on-demand list. Display is DigitalOcean interruptible spot $2.97 (live list re-read 2026-10-05; was $4.50 on 2026-08-18). Crusoe lists the SKU without a number. TensorWave is not treated as a public list. No 12-month reserved card on the DO page.",
       "cannot_show": [
@@ -2857,7 +2874,7 @@
           "venue": "DigitalOcean",
           "term": "spot",
           "usd_per_gpu_hr": 4.5,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet-spot",
           "note": "Interruptible spot. Display print. Not on-demand. Not a reserved tenor."
@@ -2886,18 +2903,18 @@
         "d30": {
           "pct": 0.0,
           "then": 4.5,
-          "then_date": "2026-10-30",
+          "then_date": "2026-11-02",
           "now": 4.5,
-          "now_date": "2026-11-30",
-          "title": "DigitalOcean spot $4.5 on 2026-10-30 → $4.5 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "DigitalOcean spot $4.5 on 2026-11-02 → $4.5 on 2026-12-01 (0.0%)"
         },
         "d90": {
           "pct": 0.0,
           "then": 4.5,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 4.5,
-          "now_date": "2026-11-30",
-          "title": "DigitalOcean spot $4.5 on 2026-09-01 → $4.5 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "DigitalOcean spot $4.5 on 2026-09-03 → $4.5 on 2026-12-01 (0.0%)"
         },
         "d1y": {
           "pct": null,
@@ -3217,6 +3234,10 @@
           {
             "date": "2026-11-30",
             "price": 4.5
+          },
+          {
+            "date": "2026-12-01",
+            "price": 4.5
           }
         ],
         "steps": [
@@ -3237,7 +3258,7 @@
             "price": 4.5
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 4.5
           },
           {
@@ -3245,19 +3266,19 @@
             "price": 5.5
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 2.97
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 4.5
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 4.5
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 4.5
           }
         ],
@@ -3270,7 +3291,7 @@
         "usd_per_gpu_hr": 4.5,
         "n": 1,
         "term_family": "spot",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -3301,14 +3322,14 @@
         "usd_per_gpu_hr": 12.0,
         "term": "on-demand",
         "venue": "GCP",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "gcp-tpu",
         "label": "GCP OD",
         "config": "list"
       },
       "also": {
         "text": "1y $8.40 · 3y $5.40",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "GCP-only list. Not a multi-venue rental tape.",
       "cannot_show": [
@@ -3322,7 +3343,7 @@
           "venue": "GCP",
           "term": "on-demand",
           "usd_per_gpu_hr": 12.0,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "gcp-tpu",
           "config": "list"
         },
@@ -3330,7 +3351,7 @@
           "venue": "GCP",
           "term": "1y",
           "usd_per_gpu_hr": 8.4,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "gcp-tpu",
           "config": "1y"
         },
@@ -3338,7 +3359,7 @@
           "venue": "GCP",
           "term": "3y",
           "usd_per_gpu_hr": 5.4,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "gcp-tpu",
           "config": "3y"
         }
@@ -3355,10 +3376,10 @@
         "d90": {
           "pct": 0.0,
           "then": 12.0,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 12.0,
-          "now_date": "2026-11-30",
-          "title": "GCP on-demand $12 on 2026-09-01 → $12 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "GCP on-demand $12 on 2026-09-03 → $12 on 2026-12-01 (0.0%)"
         },
         "d1y": {
           "pct": null,
@@ -3444,7 +3465,7 @@
             "price": 12.0
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 12.0
           }
         ],
@@ -3466,7 +3487,7 @@
             "price": 12.0
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 12.0
           },
           {
@@ -3474,19 +3495,19 @@
             "price": 12.0
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 12.0
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 12.0
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 12.0
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 12.0
           }
         ],
@@ -3499,7 +3520,7 @@
         "usd_per_gpu_hr": 12.0,
         "n": 1,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -3510,7 +3531,7 @@
           "venue": "GCP",
           "term": "1y",
           "label": "GCP 1y",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://cloud.google.com/tpu/pricing",
           "currency": "USD",
           "usd_per_gpu_hr": 8.4
@@ -3520,7 +3541,7 @@
           "venue": "GCP",
           "term": "3y",
           "label": "GCP 3y",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://cloud.google.com/tpu/pricing",
           "currency": "USD",
           "usd_per_gpu_hr": 5.4
@@ -3548,7 +3569,7 @@
         "usd_per_gpu_hr": 3.0,
         "term": "spot",
         "venue": "DigitalOcean",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "digitalocean",
         "label": "DigitalOcean spot",
         "config": "gpu-droplet-spot",
@@ -3556,7 +3577,7 @@
       },
       "also": {
         "text": "DO 12m reserved $4.76 · no public OD",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "DigitalOcean is the public primary: interruptible spot $2.46 (live list re-read 2026-10-05; was $4.00 on 2026-08-18) and contractual 12-month reserved $4.76 (pricing effective 1 Aug 2026). No on-demand card on the DO page. No other sourced public list in this snapshot.",
       "cannot_show": [
@@ -3571,7 +3592,7 @@
           "venue": "DigitalOcean",
           "term": "spot",
           "usd_per_gpu_hr": 3.0,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet-spot",
           "note": "Interruptible spot. Display print. Not on-demand."
@@ -3580,7 +3601,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "usd_per_gpu_hr": 4.76,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet-12m",
           "note": "Contractual 12-month reserved. Not a guessed discount off spot."
@@ -3594,18 +3615,18 @@
         "d30": {
           "pct": 0.0,
           "then": 3.0,
-          "then_date": "2026-10-30",
+          "then_date": "2026-11-02",
           "now": 3.0,
-          "now_date": "2026-11-30",
-          "title": "DigitalOcean spot $3 on 2026-10-30 → $3 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "DigitalOcean spot $3 on 2026-11-02 → $3 on 2026-12-01 (0.0%)"
         },
         "d90": {
           "pct": -25.0,
           "then": 4.0,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 3.0,
-          "now_date": "2026-11-30",
-          "title": "DigitalOcean spot $4 on 2026-09-01 → $3 on 2026-11-30 (-25.0%)"
+          "now_date": "2026-12-01",
+          "title": "DigitalOcean spot $4 on 2026-09-03 → $3 on 2026-12-01 (-25.0%)"
         },
         "d1y": {
           "pct": null,
@@ -3933,6 +3954,10 @@
           {
             "date": "2026-11-30",
             "price": 3.0
+          },
+          {
+            "date": "2026-12-01",
+            "price": 3.0
           }
         ],
         "steps": [
@@ -3953,7 +3978,7 @@
             "price": 4.0
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 4.0
           },
           {
@@ -3961,19 +3986,19 @@
             "price": 3.5
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 2.46
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 3.0
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 3.0
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 3.0
           }
         ],
@@ -3986,7 +4011,7 @@
         "usd_per_gpu_hr": 3.0,
         "n": 1,
         "term_family": "spot",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -3997,7 +4022,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "label": "DO 12m",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://www.digitalocean.com/pricing/gpu-droplets",
           "currency": "USD",
           "usd_per_gpu_hr": 4.76,
@@ -4116,7 +4141,7 @@
         "usd_per_gpu_hr": 10.79,
         "n": 1,
         "term_family": "cny-monthly",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -4233,7 +4258,7 @@
         "usd_per_gpu_hr": null,
         "n": 0,
         "term_family": "token",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -4263,18 +4288,18 @@
         "Crusoe"
       ],
       "display": {
-        "usd_per_gpu_hr": 2.25,
+        "usd_per_gpu_hr": 3.3,
         "term": "on-demand",
         "venue": "CoreWeave",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "coreweave",
         "label": "CoreWeave OD",
-        "note": "Spot $0.98 on the same list.",
+        "note": "Spot $1.13 on the same list.",
         "config": "list"
       },
       "also": {
         "text": "DigitalOcean $1.57 OD",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "Listed on-demand at CoreWeave and Crusoe.",
       "cannot_show": [
@@ -4286,30 +4311,30 @@
         {
           "venue": "CoreWeave",
           "term": "on-demand",
-          "usd_per_gpu_hr": 2.25,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 3.3,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
           "config": "list"
         },
         {
           "venue": "CoreWeave",
           "term": "spot",
-          "usd_per_gpu_hr": 0.98,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 1.13,
+          "as_of": "2026-12-01",
           "source_id": "coreweave"
         },
         {
           "venue": "Crusoe",
           "term": "on-demand",
           "usd_per_gpu_hr": 1.5,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "crusoe"
         },
         {
           "venue": "DigitalOcean",
           "term": "on-demand",
           "usd_per_gpu_hr": 1.57,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet"
         }
@@ -4324,12 +4349,12 @@
           "title": "No dated pair in the 1M window (30d ±5d)."
         },
         "d90": {
-          "pct": 0.0,
+          "pct": 46.7,
           "then": 2.25,
-          "then_date": "2026-09-01",
-          "now": 2.25,
-          "now_date": "2026-11-30",
-          "title": "CoreWeave on-demand $2.25 on 2026-09-01 → $2.25 on 2026-11-30 (0.0%)"
+          "then_date": "2026-09-03",
+          "now": 3.3,
+          "now_date": "2026-12-01",
+          "title": "CoreWeave on-demand $2.25 on 2026-09-03 → $3.3 on 2026-12-01 (+46.7%)"
         },
         "d1y": {
           "pct": null,
@@ -4415,8 +4440,8 @@
             "price": 2.25
           },
           {
-            "date": "2026-11-30",
-            "price": 2.25
+            "date": "2026-12-01",
+            "price": 3.3
           }
         ],
         "steps": [
@@ -4437,7 +4462,7 @@
             "price": 2.25
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 2.25
           },
           {
@@ -4445,32 +4470,32 @@
             "price": 2.25
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 2.25
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 2.25
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 2.25
           },
           {
-            "date": "2026-11-30",
-            "price": 2.25
+            "date": "2026-12-01",
+            "price": 3.3
           }
         ],
-        "direction": "flat",
+        "direction": "up",
         "window": "1Q",
-        "svg": "<svg class=\"spark\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,14.0 H10.4 V14.0 H18.9 V14.0 H27.3 V14.0 H35.8 V14.0 H44.2 V14.0 H52.7 V14.0 H61.1 V14.0 H69.6 V14.0 H78.0 V14.0\"/></svg>",
-        "title": "Colored by 1Q (0%). Step chart of dated prints. Carry-forward is for drawing only."
+        "svg": "<svg class=\"spark spark-up\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,26.0 H10.4 V26.0 H18.9 V26.0 H27.3 V26.0 H35.8 V26.0 H44.2 V26.0 H52.7 V26.0 H61.1 V26.0 H69.6 V26.0 H78.0 V2.0\"/></svg>",
+        "title": "Colored by 1Q (+46.7%). Step chart of dated prints. Carry-forward is for drawing only."
       },
       "tape_print": {
-        "usd_per_gpu_hr": 1.57,
-        "n": 3,
+        "usd_per_gpu_hr": 1.5,
+        "n": 2,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": true
       },
       "terms": {
@@ -4503,7 +4528,7 @@
         "usd_per_gpu_hr": 2.59,
         "term": "on-demand",
         "venue": "DigitalOcean",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "digitalocean",
         "label": "DigitalOcean OD",
         "config": "gpu-droplet",
@@ -4511,7 +4536,7 @@
       },
       "also": {
         "text": "DO 12m reserved $1.91",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "DigitalOcean on-demand $2.59 (1 or 8 GPUs). 12-month reserved $1.91. Crusoe $3.45 and Oracle $6.00 remain second quotes. TensorWave is not a public list.",
       "cannot_show": [
@@ -4525,7 +4550,7 @@
           "venue": "DigitalOcean",
           "term": "on-demand",
           "usd_per_gpu_hr": 2.59,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet"
         },
@@ -4533,7 +4558,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "usd_per_gpu_hr": 1.91,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet-12m",
           "note": "Contractual 12-month reserved. Not on-demand."
@@ -4542,7 +4567,7 @@
           "venue": "Crusoe",
           "term": "on-demand",
           "usd_per_gpu_hr": 3.45,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "crusoe",
           "config": "list"
         },
@@ -4563,18 +4588,18 @@
         "d30": {
           "pct": 0.0,
           "then": 2.59,
-          "then_date": "2026-10-30",
+          "then_date": "2026-11-02",
           "now": 2.59,
-          "now_date": "2026-11-30",
-          "title": "DigitalOcean on-demand $2.59 on 2026-10-30 → $2.59 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "DigitalOcean on-demand $2.59 on 2026-11-02 → $2.59 on 2026-12-01 (0.0%)"
         },
         "d90": {
           "pct": 0.0,
           "then": 2.59,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 2.59,
-          "now_date": "2026-11-30",
-          "title": "DigitalOcean on-demand $2.59 on 2026-09-01 → $2.59 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "DigitalOcean on-demand $2.59 on 2026-09-03 → $2.59 on 2026-12-01 (0.0%)"
         },
         "d1y": {
           "pct": null,
@@ -4870,6 +4895,10 @@
           {
             "date": "2026-11-30",
             "price": 2.59
+          },
+          {
+            "date": "2026-12-01",
+            "price": 2.59
           }
         ],
         "steps": [
@@ -4890,7 +4919,7 @@
             "price": 2.59
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 2.59
           },
           {
@@ -4898,19 +4927,19 @@
             "price": 2.59
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 2.59
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 2.59
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 2.59
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 2.59
           }
         ],
@@ -4923,7 +4952,7 @@
         "usd_per_gpu_hr": 2.59,
         "n": 2,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": true
       },
       "terms": {
@@ -4934,7 +4963,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "label": "DO 12m",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://www.digitalocean.com/pricing/gpu-droplets",
           "currency": "USD",
           "usd_per_gpu_hr": 1.91,
@@ -4964,7 +4993,7 @@
         "usd_per_gpu_hr": 3.8,
         "term": "on-demand",
         "venue": "DigitalOcean",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "digitalocean",
         "label": "DigitalOcean OD",
         "config": "gpu-droplet",
@@ -4972,7 +5001,7 @@
       },
       "also": {
         "text": "DO 12m reserved $2.88",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "DigitalOcean on-demand $3.80 (1 or 8 GPUs). 12-month reserved $2.88. TensorWave is not a public list.",
       "cannot_show": [
@@ -4985,7 +5014,7 @@
           "venue": "DigitalOcean",
           "term": "on-demand",
           "usd_per_gpu_hr": 3.8,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet"
         },
@@ -4993,7 +5022,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "usd_per_gpu_hr": 2.88,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "digitalocean",
           "config": "gpu-droplet-12m",
           "note": "Contractual 12-month reserved. Not on-demand."
@@ -5007,18 +5036,18 @@
         "d30": {
           "pct": 0.0,
           "then": 3.8,
-          "then_date": "2026-10-30",
+          "then_date": "2026-11-02",
           "now": 3.8,
-          "now_date": "2026-11-30",
-          "title": "DigitalOcean on-demand $3.8 on 2026-10-30 → $3.8 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "DigitalOcean on-demand $3.8 on 2026-11-02 → $3.8 on 2026-12-01 (0.0%)"
         },
         "d90": {
           "pct": 0.0,
           "then": 3.8,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 3.8,
-          "now_date": "2026-11-30",
-          "title": "DigitalOcean on-demand $3.8 on 2026-09-01 → $3.8 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "DigitalOcean on-demand $3.8 on 2026-09-03 → $3.8 on 2026-12-01 (0.0%)"
         },
         "d1y": {
           "pct": null,
@@ -5314,6 +5343,10 @@
           {
             "date": "2026-11-30",
             "price": 3.8
+          },
+          {
+            "date": "2026-12-01",
+            "price": 3.8
           }
         ],
         "steps": [
@@ -5334,7 +5367,7 @@
             "price": 3.8
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 3.8
           },
           {
@@ -5342,19 +5375,19 @@
             "price": 3.8
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 3.8
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 3.8
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 3.8
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 3.8
           }
         ],
@@ -5367,7 +5400,7 @@
         "usd_per_gpu_hr": 3.8,
         "n": 1,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -5378,7 +5411,7 @@
           "venue": "DigitalOcean",
           "term": "12m reserved",
           "label": "DO 12m",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://www.digitalocean.com/pricing/gpu-droplets",
           "currency": "USD",
           "usd_per_gpu_hr": 2.88,
@@ -5408,14 +5441,14 @@
         "usd_per_gpu_hr": 2.7,
         "term": "on-demand",
         "venue": "GCP",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "gcp-tpu",
         "label": "GCP OD",
         "config": "list"
       },
       "also": {
         "text": "1y $1.89",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "GCP-only list.",
       "cannot_show": [
@@ -5429,7 +5462,7 @@
           "venue": "GCP",
           "term": "on-demand",
           "usd_per_gpu_hr": 2.7,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "gcp-tpu",
           "config": "list"
         },
@@ -5437,7 +5470,7 @@
           "venue": "GCP",
           "term": "1y",
           "usd_per_gpu_hr": 1.89,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "gcp-tpu",
           "config": "1y"
         }
@@ -5454,10 +5487,10 @@
         "d90": {
           "pct": 0.0,
           "then": 2.7,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 2.7,
-          "now_date": "2026-11-30",
-          "title": "GCP on-demand $2.7 on 2026-09-01 → $2.7 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "GCP on-demand $2.7 on 2026-09-03 → $2.7 on 2026-12-01 (0.0%)"
         },
         "d1y": {
           "pct": null,
@@ -5543,7 +5576,7 @@
             "price": 2.7
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 2.7
           }
         ],
@@ -5565,7 +5598,7 @@
             "price": 2.7
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 2.7
           },
           {
@@ -5573,19 +5606,19 @@
             "price": 2.7
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 2.7
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 2.7
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 2.7
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 2.7
           }
         ],
@@ -5598,7 +5631,7 @@
         "usd_per_gpu_hr": 2.7,
         "n": 1,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -5609,7 +5642,7 @@
           "venue": "GCP",
           "term": "1y",
           "label": "GCP 1y",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://cloud.google.com/tpu/pricing",
           "currency": "USD",
           "usd_per_gpu_hr": 1.89
@@ -5638,7 +5671,7 @@
         "usd_per_gpu_hr": 2.235,
         "term": "Capacity Blocks",
         "venue": "AWS",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "aws-cb",
         "label": "AWS CB",
         "note": "trn2.48xlarge, $2.235 / chip-hr, 16 chips. Not on-demand.",
@@ -5646,7 +5679,7 @@
       },
       "also": {
         "text": "Not on-demand",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "AWS Capacity Blocks only (trn2.48xlarge, 16 chips). Not an on-demand SKU in this snapshot.",
       "cannot_show": [
@@ -5680,10 +5713,10 @@
         "d90": {
           "pct": 0.0,
           "then": 2.235,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 2.235,
-          "now_date": "2026-11-30",
-          "title": "AWS Capacity Blocks $2.235 on 2026-09-01 → $2.235 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "AWS Capacity Blocks $2.235 on 2026-09-03 → $2.235 on 2026-12-01 (0.0%)"
         },
         "d1y": {
           "pct": null,
@@ -5749,7 +5782,7 @@
             "price": 2.235
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 2.235
           }
         ],
@@ -5771,7 +5804,7 @@
             "price": 2.235
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 2.235
           },
           {
@@ -5779,19 +5812,19 @@
             "price": 2.235
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 2.235
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 2.235
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 2.235
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 2.235
           }
         ],
@@ -5804,7 +5837,7 @@
         "usd_per_gpu_hr": 2.235,
         "n": 1,
         "term_family": "capacity-blocks",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -5910,7 +5943,7 @@
         "usd_per_gpu_hr": null,
         "n": 0,
         "term_family": "token",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -5940,7 +5973,7 @@
         "usd_per_gpu_hr": 6.5,
         "term": "on-demand",
         "venue": "CoreWeave",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "coreweave",
         "label": "CoreWeave OD",
         "note": "1 GPU. No spot.",
@@ -5948,7 +5981,7 @@
       },
       "also": {
         "text": "Lambda 1x $2.59 OD · No CoreWeave spot",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "CoreWeave on-demand $6.50, one GPU per instance (confirm 2026-11-06). Lambda 1x GH200 $2.59 on-demand confirmed 2026-11-06. Spot listed N/A on CoreWeave.",
       "cannot_show": [
@@ -5963,7 +5996,7 @@
           "venue": "CoreWeave",
           "term": "on-demand",
           "usd_per_gpu_hr": 6.5,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
           "note": "1 GPU. No spot.",
           "config": "list"
@@ -5972,7 +6005,7 @@
           "venue": "Lambda",
           "term": "on-demand",
           "usd_per_gpu_hr": 2.59,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "lambda",
           "note": "1x GH200. Confirmed on Lambda instance table.",
           "config": "1x"
@@ -5992,10 +6025,10 @@
         "d90": {
           "pct": 0.0,
           "then": 6.5,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 6.5,
-          "now_date": "2026-11-30",
-          "title": "CoreWeave on-demand $6.5 on 2026-09-01 → $6.5 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "CoreWeave on-demand $6.5 on 2026-09-03 → $6.5 on 2026-12-01 (0.0%)"
         },
         "d1y": {
           "pct": null,
@@ -6081,7 +6114,7 @@
             "price": 6.5
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 6.5
           }
         ],
@@ -6103,7 +6136,7 @@
             "price": 6.5
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 6.5
           },
           {
@@ -6111,19 +6144,19 @@
             "price": 6.5
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 6.5
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 6.5
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 6.5
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 6.5
           }
         ],
@@ -6136,7 +6169,7 @@
         "usd_per_gpu_hr": 2.59,
         "n": 2,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": true
       },
       "terms": {
@@ -6162,20 +6195,20 @@
         "CoreWeave"
       ],
       "display": {
-        "usd_per_gpu_hr": 2.5,
+        "usd_per_gpu_hr": 5.42,
         "term": "on-demand",
         "venue": "CoreWeave",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "coreweave",
         "label": "CoreWeave OD",
-        "note": "Instance $20 / 8 GPUs. Spot $1.39 ($11.09/8).",
+        "note": "Instance $43.36 / 8 GPUs. Spot $1.75 ($14.00/8).",
         "config": "8x"
       },
       "also": {
-        "text": "Spot $1.39 ($11.09/8)",
-        "as_of": "2026-11-30"
+        "text": "Spot $1.75 ($11.09/8)",
+        "as_of": "2026-12-01"
       },
-      "availability": "CoreWeave Server Edition, 8 GPUs. On-demand $20/instance ($2.50/GPU-hr). Spot $11.09/instance ($1.39/GPU-hr).",
+      "availability": "CoreWeave Server Edition, 8 GPUs. On-demand $43.36/instance ($5.42/GPU-hr). Spot $14.00/instance ($1.75/GPU-hr). Repriced 2026-12-01 from $20.00 OD and $11.09 spot.",
       "cannot_show": [
         "A second venue",
         "Official NVIDIA MSRP",
@@ -6187,19 +6220,19 @@
         {
           "venue": "CoreWeave",
           "term": "on-demand",
-          "usd_per_gpu_hr": 2.5,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 5.42,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
-          "note": "Instance $20 / 8 GPUs.",
+          "note": "Instance $43.36 / 8 GPUs.",
           "config": "8x"
         },
         {
           "venue": "CoreWeave",
           "term": "spot",
-          "usd_per_gpu_hr": 1.39,
-          "as_of": "2026-11-30",
+          "usd_per_gpu_hr": 1.75,
+          "as_of": "2026-12-01",
           "source_id": "coreweave",
-          "note": "Instance $11.09 / 8 GPUs."
+          "note": "Instance $14.00 / 8 GPUs."
         }
       ],
       "score": 1.0,
@@ -6214,12 +6247,12 @@
           "title": "No dated pair in the 1M window (30d ±5d)."
         },
         "d90": {
-          "pct": 0.0,
+          "pct": 116.8,
           "then": 2.5,
-          "then_date": "2026-09-01",
-          "now": 2.5,
-          "now_date": "2026-11-30",
-          "title": "CoreWeave on-demand $2.5 on 2026-09-01 → $2.5 on 2026-11-30 (0.0%)"
+          "then_date": "2026-09-03",
+          "now": 5.42,
+          "now_date": "2026-12-01",
+          "title": "CoreWeave on-demand $2.5 on 2026-09-03 → $5.42 on 2026-12-01 (+116.8%)"
         },
         "d1y": {
           "pct": null,
@@ -6285,8 +6318,8 @@
             "price": 2.5
           },
           {
-            "date": "2026-11-30",
-            "price": 2.5
+            "date": "2026-12-01",
+            "price": 5.42
           }
         ],
         "steps": [
@@ -6307,7 +6340,7 @@
             "price": 2.5
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 2.5
           },
           {
@@ -6315,32 +6348,32 @@
             "price": 2.5
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 2.5
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 2.5
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 2.5
           },
           {
-            "date": "2026-11-30",
-            "price": 2.5
+            "date": "2026-12-01",
+            "price": 5.42
           }
         ],
-        "direction": "flat",
+        "direction": "up",
         "window": "1Q",
-        "svg": "<svg class=\"spark\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,14.0 H10.4 V14.0 H18.9 V14.0 H27.3 V14.0 H35.8 V14.0 H44.2 V14.0 H52.7 V14.0 H61.1 V14.0 H69.6 V14.0 H78.0 V14.0\"/></svg>",
-        "title": "Colored by 1Q (0%). Step chart of dated prints. Carry-forward is for drawing only."
+        "svg": "<svg class=\"spark spark-up\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,26.0 H10.4 V26.0 H18.9 V26.0 H27.3 V26.0 H35.8 V26.0 H44.2 V26.0 H52.7 V26.0 H61.1 V26.0 H69.6 V26.0 H78.0 V2.0\"/></svg>",
+        "title": "Colored by 1Q (+116.8%). Step chart of dated prints. Carry-forward is for drawing only."
       },
       "tape_print": {
-        "usd_per_gpu_hr": 2.5,
-        "n": 1,
+        "usd_per_gpu_hr": null,
+        "n": 0,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -6371,14 +6404,14 @@
         "usd_per_gpu_hr": 4.2,
         "term": "on-demand",
         "venue": "GCP",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "source_id": "gcp-tpu",
         "label": "GCP OD",
         "config": "list"
       },
       "also": {
         "text": "1y $2.94",
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       "availability": "GCP-only list. Prior-gen TPU.",
       "cannot_show": [
@@ -6392,7 +6425,7 @@
           "venue": "GCP",
           "term": "on-demand",
           "usd_per_gpu_hr": 4.2,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "gcp-tpu",
           "config": "list"
         },
@@ -6400,7 +6433,7 @@
           "venue": "GCP",
           "term": "1y",
           "usd_per_gpu_hr": 2.94,
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "source_id": "gcp-tpu",
           "config": "1y"
         }
@@ -6417,10 +6450,10 @@
         "d90": {
           "pct": 0.0,
           "then": 4.2,
-          "then_date": "2026-09-01",
+          "then_date": "2026-09-03",
           "now": 4.2,
-          "now_date": "2026-11-30",
-          "title": "GCP on-demand $4.2 on 2026-09-01 → $4.2 on 2026-11-30 (0.0%)"
+          "now_date": "2026-12-01",
+          "title": "GCP on-demand $4.2 on 2026-09-03 → $4.2 on 2026-12-01 (0.0%)"
         },
         "d1y": {
           "pct": null,
@@ -6506,7 +6539,7 @@
             "price": 4.2
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 4.2
           }
         ],
@@ -6528,7 +6561,7 @@
             "price": 4.2
           },
           {
-            "date": "2026-10-03",
+            "date": "2026-10-04",
             "price": 4.2
           },
           {
@@ -6536,19 +6569,19 @@
             "price": 4.2
           },
           {
-            "date": "2026-10-26",
+            "date": "2026-10-27",
             "price": 4.2
           },
           {
-            "date": "2026-11-07",
+            "date": "2026-11-08",
             "price": 4.2
           },
           {
-            "date": "2026-11-18",
+            "date": "2026-11-19",
             "price": 4.2
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "price": 4.2
           }
         ],
@@ -6561,7 +6594,7 @@
         "usd_per_gpu_hr": 4.2,
         "n": 1,
         "term_family": "on-demand",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "show": false
       },
       "terms": {
@@ -6572,7 +6605,7 @@
           "venue": "GCP",
           "term": "1y",
           "label": "GCP 1y",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "url": "https://cloud.google.com/tpu/pricing",
           "currency": "USD",
           "usd_per_gpu_hr": 2.94
@@ -6588,7 +6621,7 @@
       "window": "1Q",
       "pct": 14.9,
       "venue": "Lambda OD",
-      "title": "Lambda on-demand $6.69 on 2026-09-01 → $7.69 on 2026-11-30 (+14.9%)"
+      "title": "Lambda on-demand $6.69 on 2026-09-03 → $7.69 on 2026-12-01 (+14.9%)"
     },
     {
       "id": "nvidia-a100-sxm-80gb",
@@ -6596,7 +6629,7 @@
       "window": "1Q",
       "pct": 14.3,
       "venue": "Lambda OD",
-      "title": "Lambda on-demand $2.79 on 2026-09-01 → $3.19 on 2026-11-30 (+14.3%)"
+      "title": "Lambda on-demand $2.79 on 2026-09-03 → $3.19 on 2026-12-01 (+14.3%)"
     },
     {
       "id": "nvidia-b200-sxm6",
@@ -6604,7 +6637,7 @@
       "window": "1M",
       "pct": 14.9,
       "venue": "Lambda OD",
-      "title": "Lambda on-demand $6.69 on 2026-10-30 → $7.69 on 2026-11-30 (+14.9%)"
+      "title": "Lambda on-demand $6.69 on 2026-11-02 → $7.69 on 2026-12-01 (+14.9%)"
     },
     {
       "id": "nvidia-h100-sxm-80gb",
@@ -6612,7 +6645,7 @@
       "window": "1Q",
       "pct": 15.0,
       "venue": "Lambda OD",
-      "title": "Lambda on-demand $3.99 on 2026-09-01 → $4.59 on 2026-11-30 (+15.0%)"
+      "title": "Lambda on-demand $3.99 on 2026-09-03 → $4.59 on 2026-12-01 (+15.0%)"
     }
   ]
 }
