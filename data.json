@@ -1047,7 +1047,7 @@
    "rf": 0.85,
    "rz": 65,
    "dl": 1,
-   "rw": "Japan: JERA in talks with Meta, Anthropic, Google, Microsoft and Amazon to s…"
+   "rw": "Japan: Government will create priority areas steering data centres to power …"
   },
   {
    "n": "South Korea",
@@ -1097,7 +1097,7 @@
    "rf": 0.95,
    "rz": 74,
    "dl": 1,
-   "rw": "Korea: GS Group breaks ground on 2.4 GW Donghae AI campus with President Lee…"
+   "rw": "Korea: Pohang signs an investment MoU with eight companies for a 260 MW AI d…"
   },
   {
    "n": "Taiwan",
@@ -1497,7 +1497,7 @@
    "rf": 0.85,
    "rz": 88,
    "dl": 1,
-   "rw": "Singapore: DPM Gan says Nvidia shipment halt not verified, reviews anti-dive…"
+   "rw": "Malaysia: TNB and Google sign an MoU to study 24/7 clean power for Google's …"
   },
   {
    "n": "Indonesia",
@@ -1945,9 +1945,9 @@
    "pue": "~1.35-1.6",
    "note": "Muscat/Salalah cable hub",
    "rf": 0.72,
-   "rz": 21,
+   "rz": 26,
    "dl": 1,
-   "rw": "Oman signs Yamna to build a large AI data centre in Salalah; first phase ove…"
+   "rw": "Oman: Mubbadrah Investment consortium plans an AI data centre of up to 400 M…"
   },
   {
    "n": "Israel",
@@ -3845,9 +3845,9 @@
    "pue": "~1.2-1.4",
    "note": "Iberian solar + cables",
    "rf": 0.85,
-   "rz": 53,
+   "rz": 56,
    "dl": 1,
-   "rw": "Spain: data centre decree in force, with 80 per cent hourly-matched new rene…"
+   "rw": "Spain: Popular Party election win puts the new data centre decree in doubt; …"
   },
   {
    "n": "Portugal",
@@ -4647,7 +4647,7 @@
    "rf": 0.95,
    "rz": 71,
    "dl": 1,
-   "rw": "US: CoreWeave raises public on-demand GPU list prices; HGX H100 node to $64.…"
+   "rw": "US: Vistra, Diamondback and Helix form a JV to power a West Texas AI campus;…"
   },
   {
    "n": "Canada",
@@ -4745,9 +4745,9 @@
    "pue": "~1.2-1.4",
    "note": "Queretaro DC boom; GGFR #5",
    "rf": 0.72,
-   "rz": 22,
-   "dl": 0,
-   "rw": "Live buildout underway"
+   "rz": 27,
+   "dl": 1,
+   "rw": "Mexico: Microsoft is evaluating oil and gas investments to power its Mexican…"
   },
   {
    "n": "Guatemala",
