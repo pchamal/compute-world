@@ -1,74 +1,86 @@
 {
-  "updated": "2026-12-01",
-  "title": "Compute brief - 1 December 2026",
-  "description": "CoreWeave raises its public on-demand GPU list by 29% to 67% (HGX H100 $8.07, B200 $14.38 per GPU-hour) and lists B300 on-demand for the first time, while AWS posts the first hyperscaler Vera Rubin list rate at $28.93 per accelerator-hour on Capacity Blocks. Wire: CoreWeave repricing, AWS Rubin and Trainium3 Capacity Blocks, Nvidia Fleet Intelligence condition for non-US neoclouds, Israel 200,000-GPU buildout, SpaceX 4.3 GW Bloom fuel cells, Germany 2.1 GW data centre grid offers, China Mobile AIDC generator tender, Adani and Microsoft at Dholera. Tape: 50 confirms, 14 ticks, 4 NEW.",
-  "og_kicker": "The list price went up, not down.",
-  "lede": "CoreWeave repriced its public rate card on 1 December: per 8-GPU node, HGX H100 on-demand rose to $64.56 from $49.24 (+31.1%, $8.07 per GPU-hour), H200 to $65.12 from $50.44 (+29.1%) and B200 to $115.04 from $68.80 (+67.2%, $14.38 per GPU-hour), the GB200 NVL72 instance to $55.08 from $42.00, and B300 on-demand appeared for the first time at $150.40 ($18.80 per GPU-hour); spot rose 13% to 26%, and the separate Europe table is gone. The same morning AWS's Capacity Blocks page added the first hyperscaler Vera Rubin list rate, $2,082.96 per hour for a 72-GPU UltraServer in N. Virginia ($28.93 per accelerator, about 79% above its B300 block), plus Trainium3 at $4.47. This lands while CoreWeave's $4.3 billion Meta-backed loan is in syndication (commitments due 3 December) and as Nvidia, a day before Jensen Huang's House testimony, made Fleet Intelligence location tracking a condition for non-US neocloud customers. Tape: 50 confirms, 14 ticks (all CoreWeave), 4 NEW. Lambda H100 $4.59 and B200 $7.69 held; Crusoe's current column still reads H100 $3.90 and B300 $8.96, with its posted 1 December rates ($4.50, $9.90) not yet live at the morning read.",
+  "updated": "2026-12-02",
+  "title": "Compute brief - 2 December 2026",
+  "description": "Crusoe's posted 1 December step-up is now live (H100 $4.50, H200 $5.40, B300 $9.90 per GPU-hour), a day after CoreWeave's repricing, while AWS says it will add two million Nvidia GPUs by the end of 2028 and Congress sends BAAJA's data centre grid cost rules to the President. Wire: BAAJA, AWS two million GPUs and P7 GA, Hut 8 $7.2 billion lease, Vistra 486 MW West Texas campus, US data centre construction above $100 billion, Japan priority areas, TNB and Google, Pohang 260 MW, Oman 400 MW plan, Spain decree in doubt, Microsoft Mexico power. Tape: 65 confirms, 3 ticks, 0 NEW.",
+  "og_kicker": "Second neocloud, same direction.",
+  "lede": "Crusoe's posted 1 December rates went live overnight: on-demand HGX H100 is $4.50 per GPU-hour (was $3.90, +15.4%), H200 $5.40 (was $4.29, +25.9%) and B300 $9.90 (was $8.96, +10.5%); B200 stays Contact sales. That makes two US neoclouds raising public list prices in two days, after CoreWeave's 29% to 67% step-up on 1 December, while Lambda held H100 at $4.59 and B200 at $7.69. Demand signals point the same way: AWS says it will add two million Nvidia GPUs by the end of 2028 as P7 Vera Rubin went GA, Hut 8 signed a $7.2 billion, 200 MW lease with an unnamed frontier lab, and US data centre construction crossed $105 billion annualized in October. On the supply side of power, the House sent BAAJA to the President, putting new US data centres on the hook for their incremental grid costs, and Japan said it will zone data centres around existing power plants. Tape: 65 confirms, 3 ticks (all Crusoe), 0 NEW.",
   "countries": [
     {
-      "id": "usa-coreweave-aws-rubin",
+      "id": "usa-baaja-aws-hut8",
       "name": "United States",
       "slug": "united-states",
-      "note": "CoreWeave raises on-demand list 29% to 67% and lists B300 on-demand; AWS Capacity Blocks posts Vera Rubin at $28.93 per accelerator-hour; Nvidia requires Fleet Intelligence for non-US neoclouds; SpaceX plans about 4.3 GW of Bloom fuel cells at Starbase (Wire, 30 Nov to 1 Dec)."
+      "note": "BAAJA passes House 249 to 176 with data centre grid cost rules; AWS to add two million Nvidia GPUs by end 2028 and P7 Vera Rubin GA; Hut 8 $7.2 billion 200 MW frontier AI lease; Vistra 486 MW West Texas gas bridge campus; data centre construction $105.2 billion SAAR (Wire, 1 to 2 Dec)."
     },
     {
-      "id": "isr-nvidia-200k",
-      "name": "Israel",
-      "slug": "israel",
-      "note": "Crusoe, Highrise AI, Nebius and SDS AI to deploy more than 200,000 Nvidia GPUs through 2030; SDS AI 30,240 Rubin in 2027, Nebius over 200 MW contracted (Wire, 30 Nov)."
+      "id": "jpn-gx-priority-areas",
+      "name": "Japan",
+      "slug": "japan",
+      "note": "Government to create data centre priority areas at power plant and substation sites for more than 10 GW of AI demand over five years; up to 55 GW of LNG in long-term auctions (Wire, 2 Dec)."
     },
     {
-      "id": "deu-orron-grid",
-      "name": "Germany",
-      "slug": "germany",
-      "note": "Orrön Energy receives grid offers for 2.1 GW of data centre projects and 1.8 GW of batteries, connections from 2030 (Wire, 1 Dec)."
+      "id": "mys-tnb-google",
+      "name": "Malaysia",
+      "slug": "malaysia",
+      "note": "TNB and Google MoU on 24/7 clean power for Google's campuses under CRESS (Wire, 1 Dec)."
     },
     {
-      "id": "chn-mobile-generators",
-      "name": "China",
-      "slug": "china",
-      "note": "China Mobile tenders 780 diesel generators for 2026 to 2027 AIDC projects, capped at about RMB 2.3 billion (Wire, 27 Nov)."
+      "id": "kor-pohang-260mw",
+      "name": "South Korea",
+      "slug": "south-korea",
+      "note": "Pohang signs MoU with eight firms for a 260 MW AI data centre, KRW 3.2 trillion construction, June 2028 target (Wire, 1 Dec, single-source)."
     },
     {
-      "id": "ind-adani-dholera",
-      "name": "India",
-      "slug": "india",
-      "note": "Adani says a new AI data centre project with Microsoft is under way at Dholera, Gujarat; no capacity disclosed (Wire, 1 Dec, single-source)."
+      "id": "omn-mubbadrah",
+      "name": "Oman",
+      "slug": "oman",
+      "note": "Mubbadrah consortium plans up to 400 MW AI data centre with $3 billion initial investment (Wire, 1 Dec, single-source)."
+    },
+    {
+      "id": "esp-decree-repeal",
+      "name": "Spain",
+      "slug": "spain",
+      "note": "Popular Party win puts the new data centre Royal Decree in doubt; SpainDC asks for repeal (Wire, 1 Dec, single-source)."
+    },
+    {
+      "id": "mex-microsoft-power",
+      "name": "Mexico",
+      "slug": "mexico",
+      "note": "Microsoft evaluating oil and gas investments to power Mexican data centres (Wire, 1 Dec, single-source)."
     }
   ],
   "silicon": [
     {
       "id": "lambda-h100-od",
       "name": "H100 SXM",
-      "display_usd": 4.59,
       "venue": "Lambda",
       "term": "on-demand",
-      "as_of": "2026-12-01",
+      "display_usd": 4.59,
+      "as_of": "2026-12-02",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 30 Nov print"
+      "note": "Confirm vs 1 Dec print"
     },
     {
       "id": "lambda-b200-od",
       "name": "B200 SXM6",
-      "display_usd": 7.69,
       "venue": "Lambda",
       "term": "on-demand",
-      "as_of": "2026-12-01",
+      "display_usd": 7.69,
+      "as_of": "2026-12-02",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 30 Nov print"
+      "note": "Confirm vs 1 Dec print"
     },
     {
       "id": "coreweave-h100-od",
       "name": "H100 HGX",
-      "display_usd": 8.07,
       "venue": "CoreWeave",
       "term": "on-demand",
-      "as_of": "2026-12-01",
-      "prev_usd": 6.16,
-      "delta": 1.91,
-      "note": "Tick vs 30 Nov print $6.16 (+31.0%); node $64.56 (was $49.24)"
+      "display_usd": 8.07,
+      "as_of": "2026-12-02",
+      "prev_usd": 8.07,
+      "delta": 0.0,
+      "note": "Confirm vs 1 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -76,76 +88,87 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-01",
-      "prev_usd": 8.6,
-      "delta": 5.78,
-      "note": "Tick vs 30 Nov print $8.60 (+67.2%); node $115.04 (was $68.80)"
+      "as_of": "2026-12-02",
+      "prev_usd": 14.38,
+      "delta": 0.0,
+      "note": "Confirm vs 1 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
       "name": "H100 HGX",
-      "display_usd": 3.9,
       "venue": "Crusoe",
       "term": "on-demand",
-      "as_of": "2026-12-01",
+      "display_usd": 4.5,
+      "as_of": "2026-12-02",
       "prev_usd": 3.9,
-      "delta": 0.0,
-      "note": "Confirm vs 30 Nov print; page still shows $4.50 in its 'New on-demand starting Dec 1' column, not yet the current rate at 1 Dec morning read"
+      "delta": 0.6,
+      "note": "Tick vs 1 Dec print $3.90 (+15.4%); Crusoe's posted 1 Dec rate is now the current column"
+    },
+    {
+      "id": "crusoe-h200-od",
+      "name": "H200 HGX",
+      "venue": "Crusoe",
+      "term": "on-demand",
+      "display_usd": 5.4,
+      "as_of": "2026-12-02",
+      "prev_usd": 4.29,
+      "delta": 1.11,
+      "note": "Tick vs 1 Dec print $4.29 (+25.9%); Crusoe's posted 1 Dec rate is now the current column"
     },
     {
       "id": "crusoe-b300-od",
       "name": "B300 HGX",
-      "display_usd": 8.96,
       "venue": "Crusoe",
       "term": "on-demand",
-      "as_of": "2026-12-01",
+      "display_usd": 9.9,
+      "as_of": "2026-12-02",
       "prev_usd": 8.96,
-      "delta": 0.0,
-      "note": "Confirm vs 30 Nov print; page still shows $9.90 in its 'New on-demand starting Dec 1' column, not yet the current rate at 1 Dec morning read"
+      "delta": 0.94,
+      "note": "Tick vs 1 Dec print $8.96 (+10.5%); Crusoe's posted 1 Dec rate is now the current column"
     },
     {
       "id": "do-b300-spot",
       "name": "B300 HGX",
-      "display_usd": 6.17,
       "venue": "DigitalOcean",
       "term": "spot",
-      "as_of": "2026-12-01",
+      "display_usd": 6.17,
+      "as_of": "2026-12-02",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 30 Nov print"
+      "note": "Confirm vs 1 Dec print"
     },
     {
       "id": "do-mi355x-spot",
       "name": "MI355X",
-      "display_usd": 4.5,
       "venue": "DigitalOcean",
       "term": "spot",
-      "as_of": "2026-12-01",
+      "display_usd": 4.5,
+      "as_of": "2026-12-02",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 30 Nov print"
+      "note": "Confirm vs 1 Dec print"
     },
     {
       "id": "do-mi350x-spot",
       "name": "MI350X",
-      "display_usd": 3.0,
       "venue": "DigitalOcean",
       "term": "spot",
-      "as_of": "2026-12-01",
+      "display_usd": 3.0,
+      "as_of": "2026-12-02",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 30 Nov print"
+      "note": "Confirm vs 1 Dec print"
     },
     {
       "id": "aws-cb-b300",
       "name": "B300 HGX",
-      "display_usd": 16.146,
       "venue": "AWS",
       "term": "Capacity Blocks",
-      "as_of": "2026-12-01",
+      "display_usd": 16.146,
+      "as_of": "2026-12-02",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 30 Nov print"
+      "note": "Confirm vs 1 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -153,99 +176,129 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-01",
-      "prev_usd": null,
-      "delta": null,
-      "note": "NEW: first dated print (no prior same-series print); $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "as_of": "2026-12-02",
+      "prev_usd": 28.93,
+      "delta": 0.0,
+      "note": "Confirm vs 1 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia); P7 GA posted 1 Dec"
     }
   ],
   "watch": [
     {
       "id": "coreweave-meta-loan",
       "name": "CoreWeave Meta-backed loan",
-      "note": "Commitments due 3 December at SOFR plus 325 bp talk; early orders reported above the $4.3 billion size; watch final spread and size."
-    },
-    {
-      "id": "crusoe-dec1-pricing",
-      "name": "Crusoe 1 December rates",
-      "note": "Posted H100 $4.50, H200 $5.40, B200 $8.50, B300 $9.90 from 1 Dec; current column unchanged at morning read; tape ticks only when the live current rate changes."
-    },
-    {
-      "id": "reinvent-rubin",
-      "name": "AWS re:Invent",
-      "note": "Garman keynote 1 December, Trainium architect on 3 December; watch for a P7 Rubin and Trn3 launch post to match the new Capacity Blocks rows."
+      "note": "Commitments due 3 December on the $4.3 billion GPU loan; watch final spread and size now that list prices are up."
     },
     {
       "id": "huang-senate",
-      "name": "Huang before the Senate",
-      "note": "Senate Banking hearing on export controls 3 December after 1 December House testimony."
+      "name": "Huang and Lutnick before Senate Banking",
+      "note": "Export control oversight hearing 3 December, after lawmakers said Huang acknowledged in House testimony that some Nvidia chips were diverted to China."
     },
     {
-      "id": "coreweave-copycats",
-      "name": "Neocloud list prices",
-      "note": "Whether Lambda, Crusoe or DigitalOcean follow CoreWeave's step-up; Lambda H100 $4.59 and B200 $7.69 held today."
+      "id": "neocloud-list-followers",
+      "name": "Who follows CoreWeave and Crusoe",
+      "note": "Lambda H100 $4.59 and B200 $7.69 and DigitalOcean held today; a third public list step-up would make this a market move, not two vendors."
+    },
+    {
+      "id": "baaja-signature",
+      "name": "BAAJA signature and text",
+      "note": "Watch the signing and the enrolled text on the data centre threshold (DCD says the 20 MW floor was dropped); FERC has 270 days to revise transmission pricing."
+    },
+    {
+      "id": "edged-comed",
+      "name": "Edged Chicago delay",
+      "note": "S&P cut Edged's secured notes to BB and Fitch put them on watch negative after ComEd delays push its CoreWeave-leased Chicago site to about April 2028."
     },
     {
       "id": "ercot-dec10",
       "name": "ERCOT data centre reports",
-      "note": "Batch Zero and community impact reports due 10 December, PUCT discussion 17 December."
+      "note": "Batch Zero and community impact reports due 10 December; Vistra's Bryant Ranch grid tie depends on Batch Zero."
     }
   ],
   "sources": [
     {
-      "name": "CoreWeave pricing (live re-read 1 Dec 2026)",
-      "url": "https://www.coreweave.com/pricing",
-      "note": "Lead, tape and Wire: CoreWeave list repricing."
+      "name": "Crusoe Cloud pricing (live re-read 2 Dec 2026)",
+      "url": "https://www.crusoe.ai/cloud/pricing",
+      "note": "Lead and tape: current on-demand H100 $4.50, H200 $5.40, B300 $9.90; B200 Contact sales."
     },
     {
-      "name": "PricingSaaS Pulse: CoreWeave raised its on-demand GPU prices",
-      "url": "https://pricingsaas.com/news/article/coreweave-raised-its-on-demand-gpu-prices",
-      "note": "Lead: change detected 1 Dec; NA and EU tables merged."
-    },
-    {
-      "name": "AWS Capacity Blocks pricing (live re-read 1 Dec 2026)",
-      "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-      "note": "Lead, tape and Wire: Vera Rubin and Trainium3 rows; P6-B300 $16.146 confirm."
-    },
-    {
-      "name": "Nvidia: expanded national security and export controls compliance programs",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "name": "NPR: House passes BAAJA permitting reform bill",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja/",
       "note": "Wire: United States."
     },
     {
-      "name": "CNBC: Huang tells Congress Nvidia complied with export laws",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "note": "Lead context."
-    },
-    {
-      "name": "PitchBook: CoreWeave launches $4.3B leveraged loan to finance GPUs",
-      "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus",
-      "note": "Lead context: loan terms."
-    },
-    {
-      "name": "Nvidia: Partners power Israel's AI infrastructure buildout",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
-      "note": "Wire: Israel."
-    },
-    {
-      "name": "DCD: SpaceX to deploy Bloom fuel cells at Starbase",
-      "url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+      "name": "DCD: AWS to deploy two million additional Nvidia GPUs",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/",
       "note": "Wire: United States."
     },
     {
-      "name": "Orrön Energy: grid offers for 4 GW in Germany",
-      "url": "https://www.orron.com/orron-energy-receives-grid-offers-for-4-gw-of-data-centre-and-battery-projects-in-germany/",
-      "note": "Wire: Germany."
+      "name": "AWS: EC2 P7-VeraRubin and P7-Rubin generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "note": "Wire and tape context."
     },
     {
-      "name": "C114: China Mobile AIDC diesel generator tender",
-      "url": "https://www.c114.com.cn/news/118/a1321864.html",
-      "note": "Wire: China."
+      "name": "Hut 8: 18-year, $7.2 billion lease",
+      "url": "https://www.prnewswire.com/news-releases/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out-302953517.html",
+      "note": "Wire: United States."
     },
     {
-      "name": "BusinessLine: Adani, Microsoft plan AI data centre at Dholera",
-      "url": "https://www.thehindubusinessline.com/companies/adani-microsoft-plan-ai-data-centre-project-at-dholera/article71764280.ece",
-      "note": "Wire: India (single-source)."
+      "name": "Vistra, Diamondback and Helix: Bryant Ranch power agreement",
+      "url": "https://investor.vistracorp.com/2026-12-02-Vistra,-Diamondback-Energy,-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas",
+      "note": "Wire: United States."
+    },
+    {
+      "name": "US Census Bureau: construction spending",
+      "url": "https://www.census.gov/construction/c30/c30index.html",
+      "note": "Wire: United States."
+    },
+    {
+      "name": "Axios: Data center construction still booming",
+      "url": "https://www.axios.com/2026/12/02/ai-data-center-construction",
+      "note": "Wire: United States."
+    },
+    {
+      "name": "CNA (Reuters): Japan to steer data centres to power-rich sites",
+      "url": "https://www.channelnewsasia.com/business/japan-steer-data-centres-power-rich-sites-meet-rising-demand-6599361",
+      "note": "Wire: Japan."
+    },
+    {
+      "name": "DCD: TNB signs MoU with Google",
+      "url": "https://www.datacenterdynamics.com/en/news/tnb-signs-mou-with-google-to-develop-renewable-energy-in-malaysia/",
+      "note": "Wire: Malaysia."
+    },
+    {
+      "name": "Yonhap: Pohang 260 MW AI data centre",
+      "url": "https://www.yna.co.kr/view/AKR20261201171800053",
+      "note": "Wire: South Korea (single-source)."
+    },
+    {
+      "name": "TradeArabia: Mubbadrah plans $3bn AI data centre in Oman",
+      "url": "https://www.tech-arabia.net/Article/490407/Mubbadrah-consortium-plans-%243bn-AI-data-centre-in-Oman",
+      "note": "Wire: Oman (single-source)."
+    },
+    {
+      "name": "DCD: SpainDC calls for repeal of the data center decree",
+      "url": "https://www.datacenterdynamics.com/en/news/spaindc-calls-for-the-repeal-of-the-data-center-decree-following-november-29/",
+      "note": "Wire: Spain (single-source)."
+    },
+    {
+      "name": "DCD: Microsoft evaluating oil and gas in Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/microsoft-evaluating-oil-and-gas-opportunities-in-mexico-to-power-data-centers/",
+      "note": "Wire: Mexico (single-source)."
+    },
+    {
+      "name": "CNBC: Huang acknowledged chips reached China, lawmakers say",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "note": "Watch context."
+    },
+    {
+      "name": "DCD: Moody's sees $1tn AI capex in 2027",
+      "url": "https://www.datacenterdynamics.com/en/news/moodys-1tn-in-capex-for-ai-buildout-in-2027-amid-growing-debt-concerns/",
+      "note": "Signal context."
+    },
+    {
+      "name": "DCD: Edged ratings downgraded on Chicago delay",
+      "url": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
+      "note": "Watch context."
     },
     {
       "name": "Lambda Cloud pricing",
@@ -253,14 +306,19 @@
       "note": "H100 $4.59 / B200 $7.69 confirm."
     },
     {
-      "name": "Crusoe Cloud pricing",
-      "url": "https://www.crusoe.ai/cloud/pricing",
-      "note": "B300 $8.96, H100 $3.90 current on-demand confirm; 1 Dec column ($9.90, $4.50) not yet the current rate at morning read."
+      "name": "CoreWeave pricing",
+      "url": "https://www.coreweave.com/pricing",
+      "note": "1 Dec repriced card confirmed: HGX H100 $8.07, B200 $14.38, B300 OD $18.80 per GPU-hour."
     },
     {
       "name": "DigitalOcean GPU Droplets pricing",
       "url": "https://www.digitalocean.com/pricing/gpu-droplets",
       "note": "MI355X spot $4.50, MI350X spot $3.00, B300 spot $6.17 confirm."
+    },
+    {
+      "name": "AWS Capacity Blocks pricing",
+      "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
+      "note": "P6-B300 $16.146, Vera Rubin NVL72 $28.93 confirm."
     }
   ]
 }

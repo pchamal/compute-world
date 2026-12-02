@@ -1,6 +1,224 @@
 {
   "items": [
     {
+      "id": "usa-baaja-passes-house-249-176-data-centres-pay-incremental-grid-costs-heads-to-trump-2026-12-01",
+      "date": "2026-12-01",
+      "title": "US: House passes BAAJA permitting overhaul 249 to 176, sending data centre grid cost rules to the President",
+      "summary": "The House passed the Bipartisan American Affordability and Jobs Act 249 to 176 on 1 December (202 Republicans, 46 Democrats, one independent); the Senate passed it 62 to 33 in November and the President has signalled he will sign. Beyond federal permitting and transmission reforms, the bill directs FERC to revise its transmission pricing policy so data centre loads pay both for using existing transmission and for the incremental cost of serving them, and amends the Federal Power Act so other retail customers do not subsidise the incremental generation, transmission, storage and distribution costs of new data centres; states may charge data centres more. Caveat: DCD reports the final text drops the 20 MW threshold for the retail protections; an October line-by-line read of the earlier text showed a 20 MW covered-load floor, so the threshold should be checked against the enrolled bill. Country conversion: once signed, new US AI load carries its own grid cost by federal statute.",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja/",
+      "source": "NPR, 1 Dec 2026; NBC News, 1 Dec 2026; CNBC, 1 Dec 2026; USA Today, 1 Dec 2026; DCD, 1 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Policy",
+        "Grid",
+        "Power"
+      ],
+      "score": 40
+    },
+    {
+      "id": "usa-aws-to-add-2-million-nvidia-gpus-by-end-2028-p7-vera-rubin-ga-trainium3sr-preview-2026-12-01",
+      "date": "2026-12-01",
+      "title": "US: AWS says it will add two million more Nvidia GPUs by the end of 2028 as P7 Vera Rubin instances go GA",
+      "summary": "At re:Invent on 1 December AWS CEO Matt Garman said AWS will deploy two million additional Nvidia GPUs over the next two years, by the end of 2028, and is installing an AI chip in its data centres every 14 seconds, delivering tens of thousands of servers in a typical week (DCD; Telecom Gazette). AWS's What's New post the same day made EC2 P7-VeraRubin UltraServers (72 Rubin GPUs, 2.3x the GPU compute of P6e-GB300) generally available in US East (N. Virginia) and P7-Rubin (8 GPUs) in US West (Oregon), both through Capacity Blocks for ML and in AWS AI Factories. Amazon also put Trainium3SR, a Trainium3 plus SRAM decode chip system, into limited preview, and said Trainium4 is due in 2027 with 10x Trainium3 FP4 compute; its custom silicon passed a $25 billion annual revenue run rate in Q2 2026. Caveat: the GPU generation mix behind the two million figure was not given. Country conversion: the largest US hyperscaler put a two-year unit number on its Nvidia fleet growth.",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/",
+      "source": "DCD, 1 Dec 2026; AWS What's New, 1 Dec 2026; About Amazon, 1 Dec 2026; Telecom Gazette, 1 Dec 2026",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Hyperscaler",
+        "Silicon",
+        "Build"
+      ],
+      "score": 38
+    },
+    {
+      "id": "usa-hut-8-18yr-7-2bn-nnn-lease-frontier-ai-developer-200mw-self-build-q2-2027-2026-12-01",
+      "date": "2026-12-01",
+      "title": "US: Hut 8 signs an 18-year, $7.2 billion lease with an unnamed frontier AI developer on about 200 MW of energized capacity",
+      "summary": "Hut 8 said on 1 December it signed an 18-year triple net lease worth $7.2 billion (3.0% annual escalator) with an unnamed developer of frontier AI models, backed by about 200 MW of existing energized, interconnected utility capacity, and will self-perform its first in-house AI data centre build, targeting completion in Q2 2027. Expected average annual NOI is $400 million; two 10-year renewals would take contract value to about $21.3 billion. Hut 8's contracted AI leases now total about $35.4 billion of base-term value on about 1,530 MW (200 MW here, 1,000 MW at Beacon Point, 330 MW at River Bend). It expects project-level funding and no equity issue. DCD reports a separate buyout agreement lets Hut 8 require American Bitcoin to vacate Hut 8-owned mining sites within 45 days of notice, suggesting the capacity comes from those sites; Hut 8 did not name the location. Country conversion: energized US bitcoin-mining megawatts converting to AI leases at roughly $36 million of base-term value per MW.",
+      "url": "https://www.prnewswire.com/news-releases/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out-302953517.html",
+      "source": "Hut 8 press release and SEC exhibit 99.1, 1 Dec 2026; DCD, 1 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Neocloud",
+        "Capital",
+        "Power"
+      ],
+      "score": 36
+    },
+    {
+      "id": "usa-vistra-diamondback-helix-bryant-ranch-midland-486mw-gas-bridge-frontier-lab-15yr-ppa-2-3bn-2026-12-02",
+      "date": "2026-12-02",
+      "title": "US: Vistra, Diamondback and Helix form a JV to power a West Texas AI campus; a frontier AI lab signs a 15-year PPA for a 486 MW first phase",
+      "summary": "Vistra, Diamondback Energy and Helix Digital Infrastructure said on 2 December they formed a joint venture to supply a bridge-to-grid power solution for a data centre campus at Bryant Ranch near Midland, Texas. An unnamed leading frontier AI lab has executed definitive power agreements for phase one under a 15-year PPA with Vistra. Phase one is 486 MW of modular natural gas generation plus storage, targeting commercial operation in Q4 2027 and ramping through Q2 2028, with a grid connection of up to 800 MW possibly from 2029 subject to ERCOT's Batch Zero study. Diamondback provides about 2,000 acres and gas supply on a 30,000-acre ranch; the partners expect to invest about $2.3 billion in phase one. Country conversion: another islanded, gas-first US AI campus contracted ahead of grid interconnection.",
+      "url": "https://investor.vistracorp.com/2026-12-02-Vistra,-Diamondback-Energy,-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas",
+      "source": "Vistra press release, 2 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Energy",
+        "Gas",
+        "Power"
+      ],
+      "score": 34
+    },
+    {
+      "id": "usa-census-data-centre-construction-105-2bn-saar-october-first-above-100bn-plus-93-9pct-2026-12-01",
+      "date": "2026-12-01",
+      "title": "US: Data centre construction spending tops $100 billion annualized for the first time, $105.2 billion in October",
+      "summary": "Census Bureau construction spending data for October 2026, released 1 December, put private data centre construction at a seasonally adjusted annual rate of $105.2 billion, up 8.0% from September and 93.9% from October 2025, the first reading above $100 billion and the 11th straight monthly increase (Bloomberg; Axios; KPMG). Over two-thirds of private office construction now goes to data centres, while total construction spending was $2,215.7 billion SAAR, 1.1% below a year earlier. The series counts construction put in place, including fixed power and cooling systems, and excludes servers and chips. Country conversion: US AI buildout is now visible in national accounts at a $100 billion-plus annual construction rate.",
+      "url": "https://www.census.gov/construction/c30/c30index.html",
+      "source": "US Census Bureau release CB26-192, 1 Dec 2026; Bloomberg, 1 Dec 2026; Axios, 2 Dec 2026; KPMG, Dec 2026",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Build",
+        "Capital",
+        "Data centres"
+      ],
+      "score": 30
+    },
+    {
+      "id": "japan-gx-council-data-centre-priority-areas-10gw-ai-demand-55gw-lng-auctions-double-gas-turbines-2026-12-02",
+      "date": "2026-12-02",
+      "title": "Japan: Government will create priority areas steering data centres to power plant and substation sites to meet more than 10 GW of AI demand",
+      "summary": "At the GX Implementation Council on 2 December, attended by Prime Minister Sanae Takaichi, Industry Minister Ryosei Akazawa said Japan will designate priority areas for data centre development, directing operators to sites with readily available power, including power plant and substation premises, to meet expected AI data centre demand of more than 10 GW over the next five years. Measures include revising rules on electricity use from battery storage, shortening environmental assessment for qualifying plants, doubling LNG-fired capacity in long-term decarbonised power auctions to seek up to 55 GW over seven years, and doubling gas turbine supply capacity. Takaichi said domestic data centre construction would be the biggest driver of additional demand and ordered it quantified for the year-end growth strategy plan; the Power GX Strategy is due later in December. Country conversion: Japan moves from courting data centres to zoning them around existing generation.",
+      "url": "https://www.channelnewsasia.com/business/japan-steer-data-centres-power-rich-sites-meet-rising-demand-6599361",
+      "source": "Reuters via CNA, 2 Dec 2026; Prime Minister's Office (Kantei), 2 Dec 2026; Sankei, 2 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "JPN"
+      ],
+      "flags": "🇯🇵",
+      "tags": [
+        "Policy",
+        "Power",
+        "Sovereign"
+      ],
+      "score": 32
+    },
+    {
+      "id": "malaysia-tnb-google-mou-24-7-clean-energy-cress-onsite-generation-google-campuses-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Malaysia: TNB and Google sign an MoU to study 24/7 clean power for Google's Malaysian data centre campuses",
+      "summary": "Tenaga Nasional Bhd and Google signed a non-binding MoU, reported 1 December, to expand clean generation for Google under Malaysia's Corporate Renewable Energy Supply Scheme (CRESS), assess hourly 24/7 clean energy, and evaluate generation located in or adjacent to Google's new facilities, including on-site and off-grid configurations, with TNB using Google Cloud AI for grid reliability. Google plans to invest $15 billion in Malaysia over 2027 and 2028, with campuses in Selangor and Negeri Sembilan; its first 100 MW campus is due for completion this year (DCD). Caveat: no capacity or price terms disclosed. Country conversion: the national utility is lining up dedicated supply for a hyperscaler's Malaysian buildout.",
+      "url": "https://www.datacenterdynamics.com/en/news/tnb-signs-mou-with-google-to-develop-renewable-energy-in-malaysia/",
+      "source": "TNB and Google joint statement via DCD, 1 Dec 2026",
+      "tier": 2,
+      "corroboration": "Confirmed",
+      "countries": [
+        "MYS"
+      ],
+      "flags": "🇲🇾",
+      "tags": [
+        "Hyperscaler",
+        "Power",
+        "Energy"
+      ],
+      "score": 22
+    },
+    {
+      "id": "korea-pohang-260mw-ai-data-centre-krw3-2tn-neo-ai-cloud-woori-bank-mou-2028-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Korea: Pohang signs an investment MoU with eight companies for a 260 MW AI data centre, KRW 3.2 trillion in construction cost",
+      "summary": "Pohang city signed an investment agreement on 1 December with eight companies including Neo AI Cloud, Forest Asset Management and Woori Bank for a 260 MW AI data centre, Yonhap reported. Construction is targeted to start in March 2027 and finish in June 2028, with construction costs of KRW 3.2 trillion. Caveat: an MoU, tenant and power supply not disclosed; Neo AI Cloud separately closed project financing for a 40 MW Pohang site in October (already on the Wire). Country conversion: another provincial Korean AI campus enters the pipeline.",
+      "url": "https://www.yna.co.kr/view/AKR20261201171800053",
+      "source": "Yonhap, 1 Dec 2026 (Pohang city)",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "KOR"
+      ],
+      "flags": "🇰🇷",
+      "tags": [
+        "Build",
+        "Data centres"
+      ],
+      "score": 20
+    },
+    {
+      "id": "oman-mubbadrah-consortium-400mw-ai-data-centre-3bn-initial-400mw-solar-storage-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Oman: Mubbadrah Investment consortium plans an AI data centre of up to 400 MW with $3 billion initial investment",
+      "summary": "Mubbadrah Investment, a consortium including Sustopia Capital, Vela Tech and O2 Global Energy, revealed plans at a London signing ceremony for an AI data centre in Oman of up to 400 MW with an initial investment of $3 billion, aimed at hyperscaler training and inference; O2 Global Energy will develop 400 MW of solar with battery storage alongside grid power (TradeArabia, 1 Dec). The Chairman of the Oman Tax Authority and the UK Ambassador to Oman attended. Caveat: no site, tenant, chip supply or timeline disclosed. Country conversion: plan stage, not yet a funded build.",
+      "url": "https://www.tech-arabia.net/Article/490407/Mubbadrah-consortium-plans-%243bn-AI-data-centre-in-Oman",
+      "source": "TradeArabia, 1 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "OMN"
+      ],
+      "flags": "🇴🇲",
+      "tags": [
+        "Build",
+        "Sovereign",
+        "Data centres"
+      ],
+      "score": 16
+    },
+    {
+      "id": "spain-pp-wins-29n-election-pledges-repeal-data-centre-royal-decree-spaindc-keeps-supreme-court-appeal-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Spain: Popular Party election win puts the new data centre decree in doubt; SpainDC asks for repeal",
+      "summary": "After the Popular Party's victory in Spain's 29 November general election, the Spanish Data Center Association (SpainDC) welcomed the PP's pledge to repeal the Royal Decree on data centre energy, environmental and digital sovereignty requirements approved a week earlier, and said it will keep its Supreme Court appeal and request for a preliminary injunction (DCD, 1 Dec). SpainDC cautioned investment will not resume immediately. Caveat: repeal depends on government formation and the new government's decisions. Country conversion: the 80% hourly renewable and curtailment rules on the Wire since 22 November may not survive the change of government.",
+      "url": "https://www.datacenterdynamics.com/en/news/spaindc-calls-for-the-repeal-of-the-data-center-decree-following-november-29/",
+      "source": "DCD (from DCD Spanish edition), 1 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "ESP"
+      ],
+      "flags": "🇪🇸",
+      "tags": [
+        "Policy",
+        "Data centres"
+      ],
+      "score": 18
+    },
+    {
+      "id": "mexico-microsoft-evaluating-oil-gas-investments-gulf-coast-northern-border-power-data-centres-pemex-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Mexico: Microsoft is evaluating oil and gas investments to power its Mexican data centre expansion",
+      "summary": "Microsoft is evaluating investment options along Mexico's Gulf Coast and northern border to power its data centre expansion, Bloomberg reported (via DCD, 1 Dec). Darryl Willis, Microsoft's corporate vice president for energy and resources, called Mexico a sleeping giant and said he met state oil company Pemex in Mexico City last month. Microsoft runs data centres in Querétaro and Ciudad Juárez and has used natural gas there because of grid delays; it has not disclosed capacity. Caveat: evaluation stage, no commitment. Country conversion: power, not demand, is the gate on Mexican hyperscale capacity.",
+      "url": "https://www.datacenterdynamics.com/en/news/microsoft-evaluating-oil-and-gas-opportunities-in-mexico-to-power-data-centers/",
+      "source": "Bloomberg via DCD, 1 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "MEX"
+      ],
+      "flags": "🇲🇽",
+      "tags": [
+        "Hyperscaler",
+        "Energy",
+        "Gas"
+      ],
+      "score": 16
+    },
+    {
       "id": "usa-coreweave-raises-on-demand-list-h100-64-56-b200-115-04-b300-od-150-40-single-global-rate-card-2026-12-01",
       "date": "2026-12-01",
       "title": "US: CoreWeave raises public on-demand GPU list prices; HGX H100 node to $64.56 an hour, B200 to $115.04, and B300 on-demand listed for the first time at $150.40",
@@ -5819,6 +6037,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-01",
-  "note": "Wire refresh 2026-12-01: added usa-coreweave-raises-on-demand-list-h100-64-56-b200-115-04-b300-od-150-40-single-global-rate-card-2026-12-01, usa-aws-capacity-blocks-lists-vera-rubin-nvl72-28-93-p7-rubin-25-834-trn3-4-47-per-accelerator-2026-12-01, usa-nvidia-fleet-intelligence-required-non-us-neoclouds-remote-access-rules-worldwide-chief-compliance-officer-2026-11-30, israel-nvidia-crusoe-highrise-nebius-sds-ai-200000-gpus-through-2030-sds-30240-rubin-2027-nebius-200mw-2026-11-30, usa-spacex-starbase-bloom-energy-4-3gw-fuel-cells-tceq-standard-permit-application-nov13-2026-12-01, germany-orron-energy-grid-offers-2-1gw-data-centres-1-8gw-batteries-ten-projects-2030-2026-12-01, china-mobile-aidc-780-high-voltage-diesel-generators-rmb2-3bn-tender-2026-2027-2026-11-27, india-adani-microsoft-dholera-gujarat-ai-data-centre-planned-announcement-soon-2026-12-01. Tape: 50 confirms, 14 ticks (CoreWeave list repricing), 4 NEW (CoreWeave B300 on-demand; AWS Capacity Blocks Vera Rubin NVL72, p7-rubin, Trainium3) across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks."
+  "updated": "2026-12-02",
+  "note": "Wire refresh 2026-12-02: added usa-baaja-passes-house-249-176-data-centres-pay-incremental-grid-costs-heads-to-trump-2026-12-01, usa-aws-to-add-2-million-nvidia-gpus-by-end-2028-p7-vera-rubin-ga-trainium3sr-preview-2026-12-01, usa-hut-8-18yr-7-2bn-nnn-lease-frontier-ai-developer-200mw-self-build-q2-2027-2026-12-01, usa-vistra-diamondback-helix-bryant-ranch-midland-486mw-gas-bridge-frontier-lab-15yr-ppa-2-3bn-2026-12-02, usa-census-data-centre-construction-105-2bn-saar-october-first-above-100bn-plus-93-9pct-2026-12-01, japan-gx-council-data-centre-priority-areas-10gw-ai-demand-55gw-lng-auctions-double-gas-turbines-2026-12-02, malaysia-tnb-google-mou-24-7-clean-energy-cress-onsite-generation-google-campuses-2026-12-01, korea-pohang-260mw-ai-data-centre-krw3-2tn-neo-ai-cloud-woori-bank-mou-2028-2026-12-01, oman-mubbadrah-consortium-400mw-ai-data-centre-3bn-initial-400mw-solar-storage-2026-12-01, spain-pp-wins-29n-election-pledges-repeal-data-centre-royal-decree-spaindc-keeps-supreme-court-appeal-2026-12-01, mexico-microsoft-evaluating-oil-gas-investments-gulf-coast-northern-border-power-data-centres-pemex-2026-12-01. Tape: 65 confirms, 3 ticks (Crusoe 1 Dec on-demand rates now current: H100 $4.50, H200 $5.40, B300 $9.90), 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks."
 }
