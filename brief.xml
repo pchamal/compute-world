@@ -2,97 +2,104 @@
 <rss version="2.0"><channel>
   <title>The daily tape · compute.world</title>
   <link>https://compute.world/brief</link>
-  <description>Crusoe&#x27;s posted 1 December rates went live overnight: on-demand HGX H100 is $4.50 per GPU-hour (was $3.90, +15.4%), H200 $5.40 (was $4.29, +25.9%) and B300 $9.90 (was $8.96, +10.5%); B200 stays Contact sales. That makes two US neoclouds raising public list prices in two days, after CoreWeave&#x27;s 29% to 67% step-up on 1 December, while Lambda held H100 at $4.59 and B200 at $7.69. Demand signals point the same way: AWS says it will add two million Nvidia GPUs by the end of 2028 as P7 Vera Rubin went GA, Hut 8 signed a $7.2 billion, 200 MW lease with an unnamed frontier lab, and US data centre construction crossed $105 billion annualized in October. On the supply side of power, the House sent BAAJA to the President, putting new US data centres on the hook for their incremental grid costs, and Japan said it will zone data centres around existing power plants. Tape: 65 confirms, 3 ticks (all Crusoe), 0 NEW.</description>
+  <description>Meta is close to a five-year lease of about 375 MW of Google TPU capacity from Crux AI, the Blackstone-backed TPU neocloud run by ex-Google engineers, with a similar-sized Google Cloud deal also in the works, Bloomberg reports; both are put at tens of billions of dollars and are unsigned. Crux plans 500 MW in 2027 and has asked banks to lift its loan from $22 billion to $29 billion. That is Google silicon reaching a rival hyperscaler through third-party capacity, not only Google Cloud. Google separately committed $17 billion to a new Columbia County, Georgia campus. In Washington, Huang testified to Senate Banking on export controls while CNBC reports GPUs once meant for Chinese renters are being remarketed under the 19 November remote-access rules. Tape: 69 confirms, 0 ticks, 0 NEW. After two days of neocloud list hikes, nothing moved; Crusoe put B200 HGX back on its public list at $8.50, unchanged from 20 October.</description>
   <language>en</language>
   <item>
-    <title>Compute brief - 2 December 2026</title>
+    <title>Compute brief - 3 December 2026</title>
     <link>https://compute.world/brief</link>
-    <guid isPermaLink="true">https://compute.world/brief#2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Crusoe&#x27;s posted 1 December rates went live overnight: on-demand HGX H100 is $4.50 per GPU-hour (was $3.90, +15.4%), H200 $5.40 (was $4.29, +25.9%) and B300 $9.90 (was $8.96, +10.5%); B200 stays Contact sales. That makes two US neoclouds raising public list prices in two days, after CoreWeave&#x27;s 29% to 67% step-up on 1 December, while Lambda held H100 at $4.59 and B200 at $7.69. Demand signals point the same way: AWS says it will add two million Nvidia GPUs by the end of 2028 as P7 Vera Rubin went GA, Hut 8 signed a $7.2 billion, 200 MW lease with an unnamed frontier lab, and US data centre construction crossed $105 billion annualized in October. On the supply side of power, the House sent BAAJA to the President, putting new US data centres on the hook for their incremental grid costs, and Japan said it will zone data centres around existing power plants. Tape: 65 confirms, 3 ticks (all Crusoe), 0 NEW. Countries: United States: BAAJA passes House 249 to 176 with data centre grid cost rules; AWS to add two million Nvidia GPUs by end 2028 and P7 Vera Rubin GA; Hut 8 $7.2 billion 200 MW frontier AI lease; Vistra 486 MW West Texas gas bridge campus; data centre construction $105.2 billion SAAR (Wire, 1 to 2 Dec). Japan: Government to create data centre priority areas at power plant and substation sites for more than 10 GW of AI demand over five years; up to 55 GW of LNG in long-term auctions (Wire, 2 Dec). Malaysia: TNB and Google MoU on 24/7 clean power for Google&#x27;s campuses under CRESS (Wire, 1 Dec). South Korea: Pohang signs MoU with eight firms for a 260 MW AI data centre, KRW 3.2 trillion construction, June 2028 target (Wire, 1 Dec, single-source). Oman: Mubbadrah consortium plans up to 400 MW AI data centre with $3 billion initial investment (Wire, 1 Dec, single-source). Spain: Popular Party win puts the new data centre Royal Decree in doubt; SpainDC asks for repeal (Wire, 1 Dec, single-source). Mexico: Microsoft evaluating oil and gas investments to power Mexican data centres (Wire, 1 Dec, single-source).</description>
+    <guid isPermaLink="true">https://compute.world/brief#2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Meta is close to a five-year lease of about 375 MW of Google TPU capacity from Crux AI, the Blackstone-backed TPU neocloud run by ex-Google engineers, with a similar-sized Google Cloud deal also in the works, Bloomberg reports; both are put at tens of billions of dollars and are unsigned. Crux plans 500 MW in 2027 and has asked banks to lift its loan from $22 billion to $29 billion. That is Google silicon reaching a rival hyperscaler through third-party capacity, not only Google Cloud. Google separately committed $17 billion to a new Columbia County, Georgia campus. In Washington, Huang testified to Senate Banking on export controls while CNBC reports GPUs once meant for Chinese renters are being remarketed under the 19 November remote-access rules. Tape: 69 confirms, 0 ticks, 0 NEW. After two days of neocloud list hikes, nothing moved; Crusoe put B200 HGX back on its public list at $8.50, unchanged from 20 October. Countries: United States: Google $17 billion Columbia County, Georgia campus; Meta nears 375 MW five-year TPU lease from Crux AI (Bloomberg, single-source); New York undecided on whether its hyperscale moratorium covers Stream&#x27;s 500 MW Genesee site (Wire, 2 to 3 Dec). India: iPC MoU with Karnataka: Rs 84,014 crore, 2,250 MW Tumkur hyperscale campus, phase one 400 MW AI data centre (Wire, 2 Dec, single-source).</description>
   </item>
   <item>
     <title>H100 SXM · $4.59 on-demand</title>
     <link>https://compute.world/brief#lambda-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/lambda-h100-od</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 SXM: display $4.59 on-demand at Lambda as of 02 Dec 2026. Confirm vs 1 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/lambda-h100-od</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 SXM: display $4.59 on-demand at Lambda as of 03 Dec 2026. Confirm vs 2 Dec print</description>
   </item>
   <item>
     <title>B200 SXM6 · $7.69 on-demand</title>
     <link>https://compute.world/brief#lambda-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/lambda-b200-od</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 02 Dec 2026. Confirm vs 1 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/lambda-b200-od</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 03 Dec 2026. Confirm vs 2 Dec print</description>
   </item>
   <item>
     <title>H100 HGX · $8.07 on-demand</title>
     <link>https://compute.world/brief#coreweave-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/coreweave-h100-od</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 02 Dec 2026. Confirm vs 1 Dec print; node $64.56</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/coreweave-h100-od</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 03 Dec 2026. Confirm vs 2 Dec print; node $64.56</description>
   </item>
   <item>
     <title>B200 HGX · $14.38 on-demand</title>
     <link>https://compute.world/brief#coreweave-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/coreweave-b200-od</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 02 Dec 2026. Confirm vs 1 Dec print; node $115.04</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/coreweave-b200-od</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 03 Dec 2026. Confirm vs 2 Dec print; node $115.04</description>
   </item>
   <item>
     <title>H100 HGX · $4.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/crusoe-h100-od</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 02 Dec 2026. Tick vs 1 Dec print $3.90 (+15.4%); Crusoe&#x27;s posted 1 Dec rate is now the current column</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/crusoe-h100-od</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 03 Dec 2026. Confirm vs 2 Dec print</description>
   </item>
   <item>
     <title>H200 HGX · $5.40 on-demand</title>
     <link>https://compute.world/brief#crusoe-h200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/crusoe-h200-od</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 02 Dec 2026. Tick vs 1 Dec print $4.29 (+25.9%); Crusoe&#x27;s posted 1 Dec rate is now the current column</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/crusoe-h200-od</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 03 Dec 2026. Confirm vs 2 Dec print</description>
+  </item>
+  <item>
+    <title>B200 HGX · $8.50 on-demand</title>
+    <link>https://compute.world/brief#crusoe-b200-od</link>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/crusoe-b200-od</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 03 Dec 2026. Back on Crusoe&#x27;s public list after weeks at Contact sales; same as last public print $8.50 on 20 Oct 2026</description>
   </item>
   <item>
     <title>B300 HGX · $9.90 on-demand</title>
     <link>https://compute.world/brief#crusoe-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/crusoe-b300-od</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 02 Dec 2026. Tick vs 1 Dec print $8.96 (+10.5%); Crusoe&#x27;s posted 1 Dec rate is now the current column</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/crusoe-b300-od</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 03 Dec 2026. Confirm vs 2 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $6.17 spot</title>
     <link>https://compute.world/brief#do-b300-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/do-b300-spot</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 02 Dec 2026. Confirm vs 1 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/do-b300-spot</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 03 Dec 2026. Confirm vs 2 Dec print</description>
   </item>
   <item>
     <title>MI355X · $4.50 spot</title>
     <link>https://compute.world/brief#do-mi355x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/do-mi355x-spot</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI355X: display $4.50 spot at DigitalOcean as of 02 Dec 2026. Confirm vs 1 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/do-mi355x-spot</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI355X: display $4.50 spot at DigitalOcean as of 03 Dec 2026. Confirm vs 2 Dec print</description>
   </item>
   <item>
     <title>MI350X · $3.00 spot</title>
     <link>https://compute.world/brief#do-mi350x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/do-mi350x-spot</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI350X: display $3.00 spot at DigitalOcean as of 02 Dec 2026. Confirm vs 1 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/do-mi350x-spot</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI350X: display $3.00 spot at DigitalOcean as of 03 Dec 2026. Confirm vs 2 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $16.146 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-b300</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/aws-cb-b300</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 02 Dec 2026. Confirm vs 1 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/aws-cb-b300</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 03 Dec 2026. Confirm vs 2 Dec print</description>
   </item>
   <item>
     <title>Vera Rubin NVL72 · $28.93 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-vera-rubin</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-02/aws-cb-vera-rubin</guid>
-    <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 02 Dec 2026. Confirm vs 1 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia); P7 GA posted 1 Dec</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-03/aws-cb-vera-rubin</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 03 Dec 2026. Confirm vs 2 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
   </item>
 </channel></rss>
