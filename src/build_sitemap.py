@@ -21,8 +21,12 @@ stamps lastmod from the file the URL actually serves:
   silicon / brief / wire artifact dates. rank-history as_of is not used:
   the weekday rank job writes a new snapshot date even when no row changed.
 - country profile: last rank-row change, or a newer Wire signal on that page
-- chip profile: last price change on a venue/term series, or last rank-row
-  change. A repeated scrape of the same price does not move lastmod.
+- chip profile: newest full as_of among that chip's sourced prints (the
+  display print and each quote in silicon.json), and never later than the
+  tape build day (updated, else snapshot). A same-price confirm that
+  advances as_of moves lastmod. A chip whose newest print is older keeps
+  that day. Price-change and rank-change dates apply only when no print
+  has a full date. Today's date is not used.
 - undated HTML: git commit date of that file
 
 Does not invent prices, ranks, or copy. Does not stamp today's date onto a
@@ -259,6 +263,42 @@ def wire_country_days(wire):
     return last
 
 
+def chip_print_days(chip):
+    """Full dates on the sourced prints a chip page renders.
+
+    The lead row is the display print. Each quote is another row. A
+    month-only stamp such as 2026-04 is not a sitemap day. Rank snapshots
+    and price-history ticks are not prints.
+    """
+    if not isinstance(chip, dict):
+        return []
+    days = []
+    disp = iso_day((chip.get("display") or {}).get("as_of"))
+    if disp:
+        days.append(disp)
+    for quote in chip.get("quotes") or []:
+        if not isinstance(quote, dict):
+            continue
+        day = iso_day(quote.get("as_of") or quote.get("date"))
+        if day:
+            days.append(day)
+    return days
+
+
+def cap_build_day(day, build):
+    """A lastmod cannot claim a change after the build that produced the page."""
+    if day and build and day > build:
+        return build
+    return day or ""
+
+
+def tape_build_day(silicon):
+    """Day the silicon pages were built from. Not a lastmod by itself."""
+    if not isinstance(silicon, dict):
+        return ""
+    return iso_day(silicon.get("updated")) or iso_day(silicon.get("snapshot"))
+
+
 def profile_days(root=None):
     """Path -> lastmod for /country/{slug}/ and /silicon/{slug}/ only."""
     root = root or ROOT
@@ -270,6 +310,7 @@ def profile_days(root=None):
     days = {}
     if not isinstance(silicon, dict):
         silicon = {}
+    build = tape_build_day(silicon)
     price_chg = chip_price_change_days(hist if isinstance(hist, dict) else {})
     rank_si = rank_change_days(
         ranks if isinstance(ranks, dict) else {},
@@ -281,13 +322,15 @@ def profile_days(root=None):
         slug = chip_slug(cid, chip.get("vendor"))
         if not slug:
             continue
-        cands = [price_chg.get(cid), rank_si.get(cid)]
-        if not any(cands):
-            disp = (chip.get("display") or {}).get("as_of")
-            cands.append(iso_day(disp))
-            for quote in chip.get("quotes") or []:
-                cands.append(iso_day(quote.get("as_of") or quote.get("date")))
-        best = max((d for d in cands if d), default="")
+        # The page prints these as_of dates. A later rank snapshot or an
+        # unchanged price series must not hide an older print, and must not
+        # hold a reprinted as_of on the first snapshot day.
+        printed = chip_print_days(chip)
+        best = max(printed, default="")
+        if not best:
+            cands = [price_chg.get(cid), rank_si.get(cid)]
+            best = max((d for d in cands if d), default="")
+        best = cap_build_day(best, build)
         if best:
             days[f"/silicon/{slug}/"] = best
     rank_co = rank_change_days(
