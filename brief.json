@@ -1,21 +1,51 @@
 {
-  "updated": "2026-12-03",
-  "title": "Compute brief - 3 December 2026",
-  "description": "Meta is close to leasing about 375 MW of Google TPU capacity from Blackstone-backed Crux AI for five years, Bloomberg reports, as Google commits $17 billion to a Georgia campus and Huang faces the Senate on export controls. Wire: Google Columbia County $17 billion, Meta and Crux AI TPU lease, iPC 2,250 MW Karnataka MoU, New York moratorium and Stream's 500 MW site. Tape: 69 confirms, 0 ticks, 0 NEW; Crusoe B200 back on list at $8.50.",
-  "og_kicker": "TPUs go neocloud.",
-  "lede": "Meta is close to a five-year lease of about 375 MW of Google TPU capacity from Crux AI, the Blackstone-backed TPU neocloud run by ex-Google engineers, with a similar-sized Google Cloud deal also in the works, Bloomberg reports; both are put at tens of billions of dollars and are unsigned. Crux plans 500 MW in 2027 and has asked banks to lift its loan from $22 billion to $29 billion. That is Google silicon reaching a rival hyperscaler through third-party capacity, not only Google Cloud. Google separately committed $17 billion to a new Columbia County, Georgia campus. In Washington, Huang testified to Senate Banking on export controls while CNBC reports GPUs once meant for Chinese renters are being remarketed under the 19 November remote-access rules. Tape: 69 confirms, 0 ticks, 0 NEW. After two days of neocloud list hikes, nothing moved; Crusoe put B200 HGX back on its public list at $8.50, unchanged from 20 October.",
+  "updated": "2026-12-04",
+  "title": "Compute brief - 4 December 2026",
+  "description": "The WSJ says OpenAI ended November near $50 billion annualized revenue, almost 20% below its fourth-quarter target, and Nvidia is set to delay its 10-Q again; neocloud and chip stocks fell hard. Wire: AirTrunk $20 billion and 900 MW in Japan, Sweden pauses 50 MW-plus grid decisions, China giants shift Nvidia budgets home, Zankore loan stalls in Indonesia, OpenAI Jalapeño 300 MW talks. Tape: 69 confirms, 0 ticks, 0 NEW.",
+  "og_kicker": "Demand gets audited.",
+  "lede": "The Wall Street Journal reports OpenAI ended November with about $50 billion of annualized revenue, flat since September and almost 20% below its internal fourth-quarter target, against roughly $750 billion of projected compute spending through 2030. CoreWeave and Nebius fell more than 8% and Nvidia, AMD and Broadcom slid, with Nvidia also hit by a Semafor report that its 10-Q will be delayed again after Huang's Senate hearing. The financing side is tightening too: Reuters says banks have stalled syndication of Indonesian neocloud Zankore's $3.1 billion GPU loan over US licence questions, while Tencent, Alibaba and ByteDance move part of 2027 Nvidia budgets to domestic chips. Supply keeps coming: AirTrunk plans about $20 billion and 900 MW in Japan, while Sweden's grid operator froze new 50 MW-plus connection decisions until mid-2027. Tape: 69 confirms, 0 ticks, 0 NEW. Public GPU list prices did not move on the selloff.",
   "countries": [
     {
-      "id": "usa-google-crux-ny",
+      "id": "usa-openai-demand",
       "name": "United States",
       "slug": "united-states",
-      "note": "Google $17 billion Columbia County, Georgia campus; Meta nears 375 MW five-year TPU lease from Crux AI (Bloomberg, single-source); New York undecided on whether its hyperscale moratorium covers Stream's 500 MW Genesee site (Wire, 2 to 3 Dec)."
+      "note": "OpenAI near $50 billion annualized revenue, almost 20% below Q4 target (WSJ, single-source); OpenAI in talks for about 300 MW of Jalapeño chips at SB Energy's Freebird site (The Information, single-source) (Wire, 1 to 4 Dec)."
     },
     {
-      "id": "ind-ipc-karnataka",
-      "name": "India",
-      "slug": "india",
-      "note": "iPC MoU with Karnataka: Rs 84,014 crore, 2,250 MW Tumkur hyperscale campus, phase one 400 MW AI data centre (Wire, 2 Dec, single-source)."
+      "id": "jpn-airtrunk",
+      "name": "Japan",
+      "slug": "japan",
+      "note": "AirTrunk plans about $20 billion for around 900 MW: Osaka 130 MW-plus, Greater Tokyo 360 MW-plus, 400 MW first phase in a GX regional cluster; first capacity from 2029 (Wire, 4 Dec)."
+    },
+    {
+      "id": "swe-svk-pause",
+      "name": "Sweden",
+      "slug": "sweden",
+      "note": "Svenska kraftnät pauses new connection decisions for loads of 50 MW or more until 30 June 2027; exceptions for users bringing matching generation (Wire, 3 Dec)."
+    },
+    {
+      "id": "chn-budget-shift",
+      "name": "China",
+      "slug": "china",
+      "note": "Tencent, Alibaba and ByteDance shifting part of 2027 Nvidia budgets to domestic chips; Tencent weighing up to half of a 30 billion yuan plan (Reuters, single-source) (Wire, 2 Dec)."
+    },
+    {
+      "id": "idn-zankore",
+      "name": "Indonesia",
+      "slug": "indonesia",
+      "note": "Syndication of Zankore's up to $3.1 billion GPU loan stalled as lenders ask about US chip licences (Reuters, single-source) (Wire, 4 Dec)."
+    },
+    {
+      "id": "esp-supreme-court",
+      "name": "Spain",
+      "slug": "spain",
+      "note": "Supreme Court admits appeals against Royal Decree 1032/2026 and opens interim-measure proceedings; decree stays in force (Wire, 3 Dec, single-source)."
+    },
+    {
+      "id": "bra-serpro",
+      "name": "Brazil",
+      "slug": "brazil",
+      "note": "Serpro plans R$3 billion for Brasília and São Paulo data centres by 2028; about 60% of its processing runs abroad today (Wire, 3 Dec, single-source)."
     }
   ],
   "silicon": [
@@ -25,10 +55,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -36,10 +66,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -47,10 +77,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print; node $64.56"
+      "note": "Confirm vs 3 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -58,10 +88,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print; node $115.04"
+      "note": "Confirm vs 3 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -69,10 +99,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -80,10 +110,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -91,10 +121,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Back on Crusoe's public list after weeks at Contact sales; same as last public print $8.50 on 20 Oct 2026"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -102,10 +132,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -113,10 +143,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -124,10 +154,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -135,10 +165,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -146,10 +176,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print"
+      "note": "Confirm vs 3 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -157,37 +187,37 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 2 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 3 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
-      "id": "huang-senate",
-      "name": "Huang before Senate Banking",
-      "note": "Export control oversight hearing 3 December; watch for any change to remote-access KYC rules or Megaspeed findings."
+      "id": "nvidia-10q",
+      "name": "Nvidia 10-Q",
+      "note": "Semafor says the filing due 4 December will be delayed; watch for an NT 10-Q and any added export-control or restatement disclosure."
+    },
+    {
+      "id": "openai-demand",
+      "name": "OpenAI revenue and compute commitments",
+      "note": "Watch for any response to the WSJ report, the reduced up to $20 billion raise, and whether lessors or neoclouds with OpenAI exposure reprice debt."
+    },
+    {
+      "id": "asia-licences",
+      "name": "US licences for Southeast Asian neoclouds",
+      "note": "Zankore's undrawn $3.1 billion facility is the test case; watch for the first licence approvals or cancellations under the 19 November rules."
     },
     {
       "id": "crux-meta-sign",
       "name": "Meta and Crux AI signing",
-      "note": "Watch for a signed 375 MW TPU lease, the parallel Google Cloud deal, and Crux's loan upsizing from $22 billion to $29 billion."
-    },
-    {
-      "id": "coreweave-meta-loan",
-      "name": "CoreWeave Meta-backed loan",
-      "note": "Books on the $4.3 billion GPU loan drew over $8 billion of orders (Bloomberg); watch final spread versus SOFR+325bp launch."
-    },
-    {
-      "id": "neocloud-list-followers",
-      "name": "Who follows CoreWeave and Crusoe",
-      "note": "Lambda H100 $4.59 and B200 $7.69 and DigitalOcean held again today; a third public list step-up would make this a market move."
+      "note": "Still unsigned 375 MW TPU lease and the parallel Google Cloud deal (Bloomberg, 2 Dec)."
     },
     {
       "id": "broadcom-dec9",
       "name": "Broadcom results 9 December",
-      "note": "Q4 FY2026 after the close; custom XPU and Google TPU volume commentary. Oracle follows on 14 December."
+      "note": "Q4 FY2026 after the close; custom XPU, Google TPU and OpenAI Jalapeño commentary. Oracle follows on 14 December."
     },
     {
       "id": "ercot-dec10",
@@ -197,49 +227,59 @@
   ],
   "sources": [
     {
-      "name": "DCD: Meta negotiating 375 MW TPU lease with Crux AI (Bloomberg report)",
-      "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+      "name": "CNBC: OpenAI trails Q4 revenue target, WSJ reports",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
       "note": "Lead and Wire: United States (single-source)."
     },
     {
-      "name": "Google: Columbia County, Georgia investment",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
-      "note": "Wire: United States."
+      "name": "Yahoo Finance: OpenAI revenue worries rattle AI trade",
+      "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+      "note": "Lead context: stock moves and $750 billion compute projection."
     },
     {
-      "name": "CNBC: Google to invest $17 billion in Georgia",
-      "url": "https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html",
-      "note": "Wire: United States."
+      "name": "Reuters via Investing.com: Nvidia likely to delay quarterly report, Semafor reports",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539",
+      "note": "Lead and watch context."
     },
     {
-      "name": "PTI via ThePrint: iPC MoU with Karnataka",
-      "url": "https://theprint.in/india/ipc-signs-mou-with-karnataka-for-rs-91000-crore-investment-in-data-centres-green-hydrogen/3115643/",
-      "note": "Wire: India (single-source)."
+      "name": "Reuters via Investing.com: US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+      "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
+      "note": "Wire: Indonesia (single-source)."
     },
     {
-      "name": "The Guardian: New York moratorium and Stream's 500 MW site",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
+      "name": "Reuters via SCMP: Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips",
+      "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+      "note": "Wire: China (single-source)."
+    },
+    {
+      "name": "AirTrunk: about $20 billion for new developments in Japan",
+      "url": "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
+      "note": "Wire: Japan."
+    },
+    {
+      "name": "Svenska kraftnät: large connection decisions paused",
+      "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/",
+      "note": "Wire: Sweden."
+    },
+    {
+      "name": "DCD: OpenAI in talks with SB Energy for 300 MW Jalapeño deployment (The Information report)",
+      "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
       "note": "Wire: United States (single-source)."
     },
     {
-      "name": "CNBC: How the US crackdown on China is reshaping the market for Nvidia's chips",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
-      "note": "Lead context."
+      "name": "DCD: Spain's Supreme Court admits appeals against the data centre decree",
+      "url": "https://www.datacenterdynamics.com/en/news/the-supreme-court-grants-appeals-against-the-data-center-decree/",
+      "note": "Wire: Spain (single-source)."
     },
     {
-      "name": "Senate Banking: Huang written testimony",
-      "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
-      "note": "Watch context."
+      "name": "DCD: Serpro to invest R$3 billion in two data centres",
+      "url": "https://www.datacenterdynamics.com/en/news/serpro-will-invest-3-billion-in-two-new-data-centers-by-2028/",
+      "note": "Wire: Brazil (single-source)."
     },
     {
-      "name": "Marvell Q3 FY2027 results",
-      "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
-      "note": "Signal context."
-    },
-    {
-      "name": "Crusoe Cloud pricing (live re-read 3 Dec 2026)",
+      "name": "Crusoe Cloud pricing (live re-read 4 Dec 2026)",
       "url": "https://www.crusoe.ai/cloud/pricing",
-      "note": "Single on-demand column now: H100 $4.50, H200 $5.40, B300 $9.90 confirm; B200 HGX $8.50 back on list."
+      "note": "H100 $4.50, H200 $5.40, B200 $8.50, B300 $9.90 confirm."
     },
     {
       "name": "Lambda Cloud pricing",

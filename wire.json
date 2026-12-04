@@ -1,6 +1,163 @@
 {
   "items": [
     {
+      "id": "japan-airtrunk-20bn-900mw-osaka-130mw-greater-tokyo-360mw-gx-regional-400mw-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Japan: AirTrunk plans about $20 billion of new data centres adding around 900 MW, including a 400 MW GX regional cluster",
+      "summary": "AirTrunk, owned by Blackstone and CPP Investments, said on 4 December (Sydney time) it plans to invest about $20 billion (about 3 trillion yen) in three new Japanese developments adding around 900 MW of IT capacity: an Osaka campus of more than 130 MW (about $4 billion), a Greater Tokyo campus of more than 360 MW (about $10 billion), and a regional cluster with a local partner in one of METI's GX Strategic Regions, whose first 400 MW phase is about $6 billion. Osaka and Greater Tokyo are in planning with initial capacity from 2029; the regional site and partner are not yet named. AirTrunk says its Japan platform would then exceed seven campuses and 1.4 GW, with total Japan investment above $29 billion. Country conversion: a single operator pledging close to 1 GW in Japan and putting a 400 MW first phase into the government's regional power-led siting scheme.",
+      "url": "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
+      "source": "AirTrunk press release, 4 Dec 2026; DCD, 4 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "JPN"
+      ],
+      "flags": "🇯🇵",
+      "tags": [
+        "Build",
+        "Capital",
+        "Energy"
+      ],
+      "score": 34
+    },
+    {
+      "id": "sweden-svenska-kraftnat-pauses-50mw-plus-connection-decisions-until-2027-06-30-data-centres-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Sweden: Svenska kraftnät pauses new grid connection decisions for loads of 50 MW or more until 30 June 2027",
+      "summary": "Sweden's transmission operator Svenska kraftnät said on 3 December it will issue no new preliminary decisions, connection decisions or material changes to offered connection agreements for loads of 50 MW or more until 30 June 2027, citing sharply rising demand led by large data centres. Signed agreements, reserved capacity and queue positions are unaffected, and it will still grant connections to large users that bring matching new generation in the same area. During the pause it will study whether large loads should be required to drive investment in new generation and whether a national capacity check is needed. DCD, citing reports, puts about 2.75 GW of requests directly affected and a further 6.9 GW at risk of delay, with data centres about 8 GW of a 26 GW queue. Country conversion: Sweden follows Denmark in freezing large-load grid access, so new Nordic AI capacity now needs its own generation.",
+      "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/",
+      "source": "Svenska kraftnät, 3 Dec 2026; DCD, 4 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "SWE"
+      ],
+      "flags": "🇸🇪",
+      "tags": [
+        "Energy",
+        "Policy",
+        "Stall"
+      ],
+      "score": 33
+    },
+    {
+      "id": "china-tencent-alibaba-bytedance-shift-2027-nvidia-budgets-to-domestic-chips-tencent-up-to-half-of-rmb30bn-2026-12-02",
+      "date": "2026-12-02",
+      "title": "China: Tencent, Alibaba and ByteDance shift part of 2027 Nvidia budgets to domestic chips after US remote-access curbs, Reuters reports",
+      "summary": "Reuters reported on 2 December, citing four people familiar with the matter, that Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and overseas computing services to domestic alternatives after the US rules effective 19 November tightened Chinese access to Nvidia compute in overseas data centres. Tencent, which had planned to spend at least 30 billion yuan on Nvidia chips in 2027, is considering moving as much as half to Chinese suppliers; Alibaba and ByteDance have not settled amounts. Named beneficiaries include Huawei, Enflame, Alibaba's T-Head, Cambricon and ByteDance's own chip unit, but domestic supply is constrained by SMIC capacity and foundry limits, and Tencent's overall AI spending is expected to decline. Caveat: single-sourced to Reuters; amounts not final. Country conversion: Chinese AI capex moves from rented offshore Nvidia capacity toward supply-limited domestic silicon.",
+      "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+      "source": "Reuters via SCMP, 2 Dec 2026; Investing.com, 2 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "CHN"
+      ],
+      "flags": "🇨🇳",
+      "tags": [
+        "Silicon",
+        "Export controls",
+        "Capital"
+      ],
+      "score": 34
+    },
+    {
+      "id": "indonesia-zankore-3-1bn-gpu-loan-syndication-stalled-us-licence-questions-banks-tighten-asia-dc-lending-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Indonesia: lenders stall syndication of Zankore's $3.1 billion GPU loan over US chip licence questions, Reuters reports",
+      "summary": "Reuters reported on 4 December, citing four people, that the US chip rules effective 19 November, which require licences for certain advanced chip exports to Indonesia, Malaysia, Singapore, Thailand and Brazil, have led banks to scrutinise Asian AI infrastructure borrowers and delay syndications. Lenders including Citigroup, ING, Natixis and UOB are asking Indonesian neocloud Zankore, developed by Indosat Ooredoo Hutchison, Nokia and Nvidia, whether chips can legally be shipped to and used in Indonesia; syndication of its up to $3.1 billion term loan signed in September has stalled and the facility is undrawn. Lenders are also questioning whether PaleBlueDot needs a licence for a South Korean site meant to serve Xiaohongshu. Dealogic shows Asia Pacific data centre borrowing at $36.9 billion this year to 2 December, up 45%. Caveat: single-sourced; the companies did not comment. Country conversion: Indonesia's flagship Nvidia neocloud financing is on hold pending US licensing.",
+      "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
+      "source": "Reuters, 4 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "IDN"
+      ],
+      "flags": "🇮🇩",
+      "tags": [
+        "Capital",
+        "Export controls",
+        "Stall"
+      ],
+      "score": 32
+    },
+    {
+      "id": "usa-openai-sb-energy-talks-300mw-jalapeno-chips-freebird-milam-county-high-teens-financing-2026-12-01",
+      "date": "2026-12-01",
+      "title": "US: OpenAI in talks to deploy about 300 MW of its Jalapeño chips at SB Energy's Freebird site in Texas, The Information reports",
+      "summary": "The Information reported on 1 December that OpenAI is in talks with SoftBank's SB Energy to install about 300 MW of its Broadcom-designed Jalapeño inference chips in a data centre it would lease from SB Energy at the 1.2 GW Freebird Stargate site in Milam County, Texas. SB Energy is in talks with lenders to borrow billions of dollars for the build-out at interest rates discussed in the high teens, not yet final, and the report said this is not the only site under discussion. Reuters could not verify the report and the companies did not comment. Caveat: talks only, single-sourced. Country conversion: the first reported multi-hundred-MW US home for OpenAI's own silicon, financed at high-yield rates.",
+      "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+      "source": "The Information via Reuters, 1 Dec 2026; DCD, 3 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Silicon",
+        "Build",
+        "Capital"
+      ],
+      "score": 31
+    },
+    {
+      "id": "usa-openai-50bn-annualized-revenue-nearly-20pct-below-q4-target-wsj-ai-trade-selloff-2026-12-04",
+      "date": "2026-12-04",
+      "title": "US: OpenAI ended November near $50 billion annualized revenue, almost 20% below its fourth-quarter target, WSJ reports",
+      "summary": "The Wall Street Journal reported on 4 December that OpenAI ended November with about $50 billion of annualized revenue, roughly unchanged from end-September and almost 20% below its internal fourth-quarter target, after a muted reception for GPT-6.2 (via CNBC). The FT reported on 1 December that OpenAI cut its latest fundraising target to up to $20 billion at a $1.25 trillion valuation. Yahoo Finance notes OpenAI has projected about $750 billion of compute spending through 2030. CoreWeave and Nebius fell more than 8% and Nvidia, AMD and Broadcom fell sharply on 4 December, with Nvidia also hit by a Semafor report that its 10-Q will be delayed again. Caveat: single-sourced to the WSJ; OpenAI did not comment to CNBC. Country conversion: the largest US compute buyer's revenue is flat against its contracted build-out, which puts neocloud and lessor credit in focus.",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "source": "WSJ via CNBC, 4 Dec 2026; Yahoo Finance, 4 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Demand",
+        "Capital"
+      ],
+      "score": 35
+    },
+    {
+      "id": "spain-supreme-court-admits-merlin-aragon-spaindc-appeals-royal-decree-1032-2026-interim-measures-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Spain: Supreme Court admits Merlin, Aragon and SpainDC appeals against data centre Royal Decree 1032/2026",
+      "summary": "DCD Spain reported on 3 December that Spain's Supreme Court has agreed to hear appeals by Merlin Properties, the Government of Aragon and the Spanish data centre association SpainDC against Royal Decree 1032/2026, which adds power and environmental obligations for data centres, and has opened separate proceedings on requests for interim suspension, giving the caretaker government a deadline to respond. The decree remains in force meanwhile: applications still under review have three months, and permitted but unconnected projects six months, to show compliance or risk losing authorisations. Caveat: admission is procedural, not a ruling on legality. Country conversion: Spanish grid-pending projects face compliance clocks while an injunction ruling is pending.",
+      "url": "https://www.datacenterdynamics.com/en/news/the-supreme-court-grants-appeals-against-the-data-center-decree/",
+      "source": "DCD Spain, 3 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "ESP"
+      ],
+      "flags": "🇪🇸",
+      "tags": [
+        "Policy",
+        "Stall"
+      ],
+      "score": 27
+    },
+    {
+      "id": "brazil-serpro-r3bn-two-data-centres-brasilia-12mw-sao-paulo-2028-60pct-processing-offshore-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Brazil: state-owned Serpro plans R$3 billion for two new data centres in Brasília and São Paulo by 2028",
+      "summary": "Serpro president Wilton Mota told Folha de S.Paulo that the federal data processing company will invest R$3 billion (about $537 million) of its own funds in two data centres in Brasília and São Paulo, due to operate by 2028, to carry the consumption tax reform systems and cut reliance on overseas processing (DCD, 3 Dec). The Brasília facility is under construction at 12 MW, six times the current site. Mota said about 60% of Serpro's processing, especially AI workloads, currently runs outside Brazil, that its sovereign cloud uses Huawei equipment, and that it is negotiating with Google and evaluating Magalu. Caveat: interview-based, single-sourced. Country conversion: Brazil's state IT arm moving tax and AI processing onshore.",
+      "url": "https://www.datacenterdynamics.com/en/news/serpro-will-invest-3-billion-in-two-new-data-centers-by-2028/",
+      "source": "Folha de S.Paulo via DCD, 3 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "BRA"
+      ],
+      "flags": "🇧🇷",
+      "tags": [
+        "Sovereign",
+        "Build"
+      ],
+      "score": 25
+    },
+    {
       "id": "usa-google-17bn-columbia-county-georgia-data-centre-campus-450-jobs-2026-12-02",
       "date": "2026-12-02",
       "title": "US: Google commits $17 billion to a new data centre campus in Columbia County, Georgia",
@@ -6117,6 +6274,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-03",
-  "note": "Wire refresh 2026-12-03: added usa-google-17bn-columbia-county-georgia-data-centre-campus-450-jobs-2026-12-02, usa-meta-nears-375mw-5yr-google-tpu-lease-crux-ai-blackstone-plus-google-cloud-deal-bloomberg-2026-12-02, india-ipc-karnataka-mou-rs91000cr-tumkur-hyperscale-2250mw-phase1-400mw-ai-2026-12-02, usa-new-york-stream-genesee-500mw-hyperscale-moratorium-applicability-undecided-tonawanda-suit-2026-12-03. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; Crusoe B200 HGX back on the public list at $8.50 per GPU-hour, unchanged from its last public print on 20 Oct."
+  "updated": "2026-12-04",
+  "note": "Wire refresh 2026-12-04: added japan-airtrunk-20bn-900mw-osaka-130mw-greater-tokyo-360mw-gx-regional-400mw-2026-12-04, sweden-svenska-kraftnat-pauses-50mw-plus-connection-decisions-until-2027-06-30-data-centres-2026-12-03, china-tencent-alibaba-bytedance-shift-2027-nvidia-budgets-to-domestic-chips-tencent-up-to-half-of-rmb30bn-2026-12-02, indonesia-zankore-3-1bn-gpu-loan-syndication-stalled-us-licence-questions-banks-tighten-asia-dc-lending-2026-12-04, usa-openai-sb-energy-talks-300mw-jalapeno-chips-freebird-milam-county-high-teens-financing-2026-12-01, usa-openai-50bn-annualized-revenue-nearly-20pct-below-q4-target-wsj-ai-trade-selloff-2026-12-04, spain-supreme-court-admits-merlin-aragon-spaindc-appeals-royal-decree-1032-2026-interim-measures-2026-12-03, brazil-serpro-r3bn-two-data-centres-brasilia-12mw-sao-paulo-2028-60pct-processing-offshore-2026-12-03. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices held through the 4 Dec AI stock selloff."
 }
