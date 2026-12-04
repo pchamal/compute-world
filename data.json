@@ -997,7 +997,7 @@
    "rf": 0.85,
    "rz": 66,
    "dl": 1,
-   "rw": "China: China Telecom says its 285B-parameter Xing4.1 model was pre-trained e…"
+   "rw": "China: Tencent, Alibaba and ByteDance shift part of 2027 Nvidia budgets to d…"
   },
   {
    "n": "Japan",
@@ -1047,7 +1047,7 @@
    "rf": 0.85,
    "rz": 65,
    "dl": 1,
-   "rw": "Japan: Government will create priority areas steering data centres to power …"
+   "rw": "Japan: AirTrunk plans about $20 billion of new data centres adding around 90…"
   },
   {
    "n": "South Korea",
@@ -1547,7 +1547,7 @@
    "rf": 0.72,
    "rz": 43,
    "dl": 1,
-   "rw": "Indonesia: Komdigi sets three responses to US AI chip licence rule, tells da…"
+   "rw": "Indonesia: lenders stall syndication of Zankore's $3.1 billion GPU loan over…"
   },
   {
    "n": "Philippines",
@@ -3495,9 +3495,9 @@
    "pue": "~1.1-1.25",
    "note": "+4 GW via uprating (AFRY); EcoDataCenter/Mistral lease",
    "rf": 1.0,
-   "rz": 44,
+   "rz": 39,
    "dl": 1,
-   "rw": "Finland, Estonia, Latvia, Sweden: Nokia, Nscale, Telia, Verda and Skeleton f…"
+   "rw": "Sweden: Svenska kraftnät pauses new grid connection decisions for loads of 5…"
   },
   {
    "n": "Finland",
@@ -3845,9 +3845,9 @@
    "pue": "~1.2-1.4",
    "note": "Iberian solar + cables",
    "rf": 0.85,
-   "rz": 56,
+   "rz": 54,
    "dl": 1,
-   "rw": "Spain: Popular Party election win puts the new data centre decree in doubt; …"
+   "rw": "Spain: Supreme Court admits Merlin, Aragon and SpainDC appeals against data …"
   },
   {
    "n": "Portugal",
@@ -4647,7 +4647,7 @@
    "rf": 0.95,
    "rz": 71,
    "dl": 1,
-   "rw": "US: New York has not decided whether its hyperscale moratorium covers Stream…"
+   "rw": "US: OpenAI ended November near $50 billion annualized revenue, almost 20% be…"
   },
   {
    "n": "Canada",
@@ -5197,7 +5197,7 @@
    "rf": 0.55,
    "rz": 57,
    "dl": 1,
-   "rw": "US: BIS rule makes advanced AI chips to Indonesia, Malaysia, Singapore, Thai…"
+   "rw": "Brazil: state-owned Serpro plans R$3 billion for two new data centres in Bra…"
   },
   {
    "n": "Paraguay",
