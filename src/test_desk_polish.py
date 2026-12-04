@@ -277,6 +277,132 @@ class SitemapLastmod(unittest.TestCase):
             self.assertEqual(urls[path]["lastmod"], built_html_day(ROOT, rel), path)
             self.assertIn("changefreq", urls[path])
 
+    def test_chip_lastmod_is_newest_print_not_the_rank_snapshot(self):
+        import json
+        import tempfile
+        from build_sitemap import cap_build_day, chip_print_days, profile_days
+
+        self.assertEqual(
+            chip_print_days({
+                "display": {"as_of": "2026-12-04"},
+                "quotes": [
+                    {"as_of": "2026-08-18"},
+                    {"as_of": "2026-04"},
+                    {"date": "2026-07-29"},
+                ],
+            }),
+            ["2026-12-04", "2026-08-18", "2026-07-29"],
+        )
+        self.assertEqual(cap_build_day("2026-12-20", "2026-12-04"), "2026-12-04")
+        self.assertEqual(cap_build_day("2026-07-29", "2026-12-04"), "2026-07-29")
+        self.assertEqual(cap_build_day("2026-08-18", ""), "2026-08-18")
+
+        silicon = {
+            "updated": "2026-12-04",
+            "chips": [
+                {
+                    "id": "huawei-ascend-910c",
+                    "vendor": "Huawei",
+                    "display": {"as_of": "2026-07-29"},
+                    "quotes": [{"as_of": "2026-07-29"}],
+                },
+                {
+                    "id": "amazon-trainium2",
+                    "vendor": "Amazon",
+                    "display": {"as_of": "2026-12-04"},
+                    "quotes": [{"as_of": "2026-08-18"}],
+                },
+                {
+                    "id": "amd-future",
+                    "vendor": "AMD",
+                    "display": {"as_of": "2026-12-20"},
+                    "quotes": [{"as_of": "2026-08-18"}],
+                },
+                {
+                    "id": "nvidia-nodate",
+                    "vendor": "NVIDIA",
+                    "display": {},
+                    "quotes": [{"as_of": "2026-04"}],
+                },
+            ],
+        }
+        hist = {
+            "points": [
+                {"date": "2026-08-19", "chip": "huawei-ascend-910c", "venue": "SMM", "term": "1y", "price": 1.59},
+                {"date": "2026-09-01", "chip": "huawei-ascend-910c", "venue": "SMM", "term": "1y", "price": 1.70},
+                {"date": "2026-11-02", "chip": "nvidia-nodate", "venue": "Lambda", "term": "on-demand", "price": 3.00},
+            ]
+        }
+        ranks = {
+            "snapshots": [{
+                "index": "silicon",
+                "date": "2026-08-19",
+                "rows": [{
+                    "id": "huawei-ascend-910c",
+                    "rank": 1, "score": 1, "display_usd": 1.59,
+                    "venue": "SMM", "term": "1y", "liquidity": 1, "demand": 1, "frontier": 1,
+                }],
+            }]
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, obj in (
+                ("silicon.json", silicon),
+                ("silicon-history.json", hist),
+                ("rank-history.json", ranks),
+            ):
+                with open(os.path.join(tmp, name), "w", encoding="utf-8") as fh:
+                    json.dump(obj, fh)
+            days = profile_days(tmp)
+        # An older print stays, even when rank history and a later price tick exist.
+        self.assertEqual(days["/silicon/ascend-910c/"], "2026-07-29")
+        # The display print the page leads with, not the older quote row.
+        self.assertEqual(days["/silicon/trainium2/"], "2026-12-04")
+        # A print after the tape build is clamped to the build day, not today.
+        self.assertEqual(days["/silicon/future/"], "2026-12-04")
+        # No full print date: last real price change, not the build day.
+        self.assertEqual(days["/silicon/nodate/"], "2026-11-02")
+
+    def test_committed_chip_lastmod_matches_prints(self):
+        import json
+        from build_sitemap import (
+            cap_build_day, chip_print_days, content_dates, parse_sitemap, tape_build_day,
+        )
+        from desk_data import chip_slug
+        from seo import public_path
+
+        with open(os.path.join(ROOT, "silicon.json"), encoding="utf-8") as fh:
+            silicon = json.load(fh)
+        days = content_dates(ROOT)
+        build = tape_build_day(silicon)
+        self.assertEqual(days["/silicon"], build)
+        self.assertRegex(build, r"^\d{4}-\d{2}-\d{2}$")
+        expected = {}
+        for chip in silicon.get("chips") or []:
+            slug = chip_slug(chip.get("id"), chip.get("vendor"))
+            path = f"/silicon/{slug}/"
+            best = cap_build_day(max(chip_print_days(chip), default=""), build)
+            self.assertTrue(best, path)
+            self.assertEqual(days[path], best, path)
+            self.assertLessEqual(days[path], build, path)
+            expected[path] = best
+        # Honest old prints. The tape build day must not replace them.
+        self.assertEqual(expected["/silicon/ascend-910c/"], "2026-07-29")
+        self.assertEqual(expected["/silicon/wse3/"], "2026-08-18")
+        self.assertEqual(expected["/silicon/lpu/"], "2026-08-18")
+        for slug in (
+            "mi300x", "mi325x", "trainium2", "tpu-v6e-trillium",
+            "tpu-v5p", "tpu-v7-ironwood", "mi355x", "mi350x",
+        ):
+            self.assertEqual(days[f"/silicon/{slug}/"], build, slug)
+            self.assertNotEqual(days[f"/silicon/{slug}/"], "2026-08-19", slug)
+        # The index page shows the tape snapshot, which is the newest print.
+        self.assertGreaterEqual(days["/silicon"], max(expected.values()))
+        with open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8") as fh:
+            urls = {public_path(u["loc"]): u for u in parse_sitemap(fh.read())}
+        self.assertEqual(urls["/silicon"]["lastmod"], days["/silicon"])
+        for path, day in expected.items():
+            self.assertEqual(urls[path]["lastmod"], day, path)
+
 
 class NotFound(unittest.TestCase):
     def test_unknown_paths_are_a_real_404(self):
