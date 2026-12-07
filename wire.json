@@ -1,6 +1,204 @@
 {
   "items": [
     {
+      "id": "usa-coreweave-3bn-jane-street-equity-4-3bn-ddtl-says-backlog-funded-through-2027-2026-12-07",
+      "date": "2026-12-07",
+      "title": "United States: CoreWeave prices $3 billion equity sold to Jane Street and a $4.3 billion term loan, says its backlog is funded through 2027",
+      "summary": "CoreWeave said on 7 December it priced a $3 billion offering of 7 million Class A shares and 43 million pre-funded warrants at $60, plus 50 million detachable warrants exercisable at $95, all purchased from the underwriters by Jane Street; the $60 price and $95 strike are 25% and 98% premiums to the 4 December close. It also raised about $650 million through its at-the-market program in Q4, expects more than $1.5 billion of additional prepayment from a new customer (total prepayments and deposits over the three months after Q3 results above $10.5 billion), and priced a $4.3 billion delayed draw term loan at SOFR plus 300 basis points. CoreWeave says this covers parent-level capital for its existing backlog through 2027 and reiterated 2026 guidance of $13.0 to $13.3 billion revenue and $37 to $39 billion capex. The offering is expected to close 9 December. Country conversion: the largest US neocloud closes its 2027 funding gap on the same day a Bloomberg Intelligence forecast cut 2027 to 2030 neocloud spending by about 40%.",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx",
+      "source": "CoreWeave press release, 7 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Neocloud",
+        "Capital",
+        "Finance"
+      ],
+      "score": 35
+    },
+    {
+      "id": "uk-advanced-market-commitment-146-8m-fractile-olix-lumai-ai-chips-for-airr-supercomputer-2026-12-07",
+      "date": "2026-12-07",
+      "title": "United Kingdom: government commits £146.8 million to buy AI chips from Fractile, OLIX and Lumai under a first Advanced Market Commitment",
+      "summary": "The Department for Business and Trade and AI Minister Kanishka Narayan announced contracts worth £146.8 million (about $191 million) with three British AI hardware companies, Fractile, OLIX and Lumai, under what the government calls a first-of-its-kind Advanced Market Commitment in which the state buys hardware early. The hardware is to be incorporated into the £750 million AI supercomputing system of the AI Research Resource, which DCD reports will sit in Edinburgh; the government says the support will create more than 450 jobs. Only Lumai (Iris optical servers) has begun early deployments; Fractile and OLIX have both received Sovereign AI fund investment. The GOV.UK release is dated 7 December and refers to the announcement as 6 December. Country conversion: the UK is using public procurement to put domestic, non-GPU AI silicon into its sovereign compute estate.",
+      "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+      "source": "GOV.UK (DBT, Cabinet Office), 7 Dec 2026; DCD, 7 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "GBR"
+      ],
+      "flags": "🇬🇧",
+      "tags": [
+        "Sovereign",
+        "Silicon",
+        "Policy"
+      ],
+      "score": 33
+    },
+    {
+      "id": "usa-tsmc-arizona-fab5-groundbreaking-south-campus-265bn-commitment-vs-white-house-365bn-2026-12-04",
+      "date": "2026-12-04",
+      "title": "United States: TSMC breaks ground on its fifth Arizona fab and dedicates a South Campus; company says its commitment stays $265 billion, White House says $365 billion",
+      "summary": "TSMC held a groundbreaking for its fifth advanced fab in Phoenix on 4 December and dedicated an expanded South Campus, giving a unified 2,000-acre North and South footprint that it says will make 4nm, 3nm, 2nm and A14 with on-site advanced packaging; President Trump, Commerce Secretary Lutnick and the CEOs or chairs of AMD, Apple, Broadcom and Qualcomm attended. C.C. Wei referred to a further $100 billion and the President said the total was $365 billion, but a TSMC spokesperson later said the $100 billion was already inside the $265 billion previously announced; a White House official maintained $365 billion (Investing.com, citing Reuters). Caveat: the headline investment figure is disputed between the company and the administration; the groundbreaking itself is confirmed by TSMC. Trump also said companies not building in the US could face a 200% duty in two years. Country conversion: leading-edge logic plus packaging capacity onshore in the US moves another phase forward.",
+      "url": "https://pr.tsmc.com/english/news/3358",
+      "source": "TSMC press release, 4 Dec 2026; Reuters via Investing.com, 4 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Silicon",
+        "Foundry",
+        "Build"
+      ],
+      "score": 33
+    },
+    {
+      "id": "india-adani-rs1-trillion-telangana-data-centres-1-5gw-five-years-adaniconnex-2026-12-07",
+      "date": "2026-12-07",
+      "title": "India: Adani Group plans about ₹1 trillion over five years for 1.5 GW of data centres in Telangana",
+      "summary": "Jeet Adani, director of Adani Airport Holdings, told the Invest Telangana Global Summit 2026 on 7 December that the group plans capital investment of about ₹1 trillion (₹1 lakh crore) in its data centre business in Telangana over the next five years through AdaniConneX, its 50:50 joint venture with EQT-owned EdgeConneX, targeting about 1.5 GW of capacity built around renewable power. He cited the existing 406 MW Shadnagar campus serving a hyperscale customer. This follows reports of an Adani and Microsoft AI data centre project in Dholera, Gujarat, and adds to the group's stated 5 GW, $100 billion by 2035 national target and its Visakhapatnam campus with Google. Caveat: summit pledge; no phasing, customers or power contracts disclosed. Country conversion: Telangana gets a GW-scale private pledge after setting a 5 GW state target in late November.",
+      "url": "https://www.business-standard.com/companies/news/adani-group-to-invest-rs-1-trillion-in-telangana-data-centres-126120700666_1.html",
+      "source": "Business Standard, 7 Dec 2026; The Economic Times, 7 Dec 2026; IANS, 7 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "IND"
+      ],
+      "flags": "🇮🇳",
+      "tags": [
+        "Build",
+        "Capital",
+        "Energy"
+      ],
+      "score": 32
+    },
+    {
+      "id": "usa-pennsylvania-first-grid-consent-orders-amazon-three-sites-qts-salem-300m-ratepayer-commitment-2026-12-04",
+      "date": "2026-12-04",
+      "title": "United States: Pennsylvania signs its first binding GRID consent orders with Amazon (three sites) and QTS, including $300 million from Amazon for ratepayers",
+      "summary": "Pennsylvania's Department of Environmental Protection executed four Consent Orders and Agreements on 4 December under Governor Shapiro's GRID requirements (Executive Order 2026-05): Amazon Data Services for Falls Township (Bucks), Kline Township (Schuylkill) and Salem Township (Luzerne), and QTS for Salem Township. Both companies must pay the full cost of new generation, transmission and distribution serving their projects; the Kline (Amazon) and Salem (QTS) sites will be served by new generation rather than the existing grid; clean energy must reach 32% of supply at all four sites by 2036; and violations carry $25,000 a day. Because Amazon's Salem and Falls sites had PPAs signed before the order, Amazon adds $300 million over five years to lower PECO and PPL customer bills. DEP will now review permits for these projects on a rolling basis. Country conversion: a large US state turns data centre power cost allocation into enforceable, per-project contracts.",
+      "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+      "source": "Pennsylvania DEP, 4 Dec 2026; Philadelphia Inquirer, 4 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Policy",
+        "Energy",
+        "Build"
+      ],
+      "score": 31
+    },
+    {
+      "id": "usa-texas-puc-approves-el-paso-electric-366mw-mccloud-gas-plant-for-meta-el-paso-campus-2026-12-03",
+      "date": "2026-12-03",
+      "title": "United States: Texas PUC approves El Paso Electric's 366 MW McCloud gas plant to serve Meta's El Paso data centre, with Meta paying the full cost",
+      "summary": "El Paso Electric said on 3 December the Public Utility Commission of Texas approved its 366 MW McCloud Generation Facility, to be built next to Meta's Northeast El Paso data centre and to begin operating in 2027, with Meta responsible for the full cost of the plant and the infrastructure needed to serve the campus; existing customers will not pay to build or operate it. ERock (Enchanted Rock) will provide the generators as bridge power. DCD, citing local reports, puts the plant at about $500 million and 813 natural gas generators, says it covers only part of a campus expected to need more than 1 GW, and notes the Meta and BlackRock joint venture ($2.3 billion from Meta, $4.9 billion from BlackRock funds) that will own the campus, with capacity from 2028. Country conversion: another US hyperscale campus gets dedicated on-site gas with costs ring-fenced from ratepayers.",
+      "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
+      "source": "El Paso Electric, 3 Dec 2026; El Paso Matters, 3 Dec 2026; DCD, 7 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Energy",
+        "Build",
+        "Policy"
+      ],
+      "score": 29
+    },
+    {
+      "id": "usa-nscale-ipo-postponed-to-march-2027-valuation-gap-monarch-west-virginia-anthropic-financing-2026-12-07",
+      "date": "2026-12-07",
+      "title": "United States: Nscale pushes its IPO to March 2027 as investors value it well below target, with its West Virginia campus for Anthropic still to be financed",
+      "summary": "Electronics Weekly, citing Bloomberg, reported on 7 December that London-based neocloud Nscale has postponed its planned NYSE IPO to March 2027 after prospective investors suggested a valuation of $16 billion to $19 billion against hopes of more than $30 billion. The report says Nscale needs to raise about $30 billion of debt and equity to complete its Monarch campus in West Virginia, built for Anthropic under a six-year, $44.6 billion agreement that Anthropic can terminate if financing or delivery slips; Nscale posted $318 million of revenue and a $1.7 billion loss in the first nine months of 2026, and about 6% of a reported $106 billion contracted book is live. Caveat: single-sourced to Bloomberg; Nscale has not confirmed the new timetable. Country conversion: financing, not demand, is now the gating item on a multi-GW US AI campus.",
+      "url": "https://www.electronicsweekly.com/news/business/nscale-postpones-ipo-to-q1-2027-2026-12/",
+      "source": "Bloomberg via Electronics Weekly, 7 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Neocloud",
+        "Capital",
+        "Stall"
+      ],
+      "score": 28
+    },
+    {
+      "id": "norway-statsforvalteren-voids-sirdal-ertsmyra-plan-change-greenscale-tonstad-datapark-300mw-2026-11-10",
+      "date": "2026-11-10",
+      "title": "Norway: Agder county governor voids Sirdal's plan change for GreenScale's 300 MW Tonstad DataPark, forcing a full planning process",
+      "summary": "Statsforvalteren i Agder upheld complaints on 10 November and annulled Sirdal municipality's 31 October 2024 amendment to the Ertsmyra detailed zoning plan that allowed a data centre, ruling that the change needed an ordinary planning process and a project-level impact assessment covering power use, fan noise, emissions, backup fuel storage and waste heat, rather than the simplified procedure used. The site is GreenScale's Tonstad DataPark, which DCD (reporting the decision on 7 December) describes as an up to 2.4 billion euro, four-building campus with 300 MW of grid capacity and first capacity once slated for 2027; GreenScale, launched by DTCP, says it remains committed. The governor said it took no position on whether a data centre should be built. Caveat: the delay length is not stated; DCD cites reports of several months. Country conversion: a Norwegian hyperscale site goes back to the start of planning.",
+      "url": "https://www.statsforvalteren.no/nb/agder/nyheter/2026/11/opphever-vedtak-om-datasenter-pa-ertsmyra/",
+      "source": "Statsforvalteren i Agder, 10 Nov 2026; DCD, 7 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "NOR"
+      ],
+      "flags": "🇳🇴",
+      "tags": [
+        "Policy",
+        "Stall",
+        "Build"
+      ],
+      "score": 27
+    },
+    {
+      "id": "malaysia-amazon-20yr-cress-ppa-solarvest-brookfield-114mwac-solar-storage-negeri-sembilan-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Malaysia: Amazon signs a 20-year CRESS power purchase agreement for a 114 MWac solar and storage project in Negeri Sembilan",
+      "summary": "DCD reported on 4 December that Amazon Data Services signed a 20-year PPA, with two five-year extension options, for power from a 114 MWac solar farm and battery storage project in Negeri Sembilan being developed by Vesfiel Angelim, a joint venture of Solarvest (51%) and Brookfield (49%). Supply is expected to start at the end of 2029 under Malaysia's Corporate Renewable Energy Supply Scheme (CRESS), which lets companies buy renewable power directly from independent producers over the grid for a system access charge. Value and contracted capacity were not disclosed, and the EPCC contract is still under negotiation. Amazon Data Services Malaysia has a two-building campus in development in the state. Caveat: single trade-press source. Country conversion: Malaysia's CRESS channel is now carrying hyperscaler data centre power.",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
+      "source": "DCD, 4 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "MYS"
+      ],
+      "flags": "🇲🇾",
+      "tags": [
+        "Energy",
+        "Policy"
+      ],
+      "score": 22
+    },
+    {
+      "id": "india-amazon-434mw-sunsure-wind-and-hybrid-ppas-karnataka-vijayapura-tumakuru-2026-12-07",
+      "date": "2026-12-07",
+      "title": "India: Amazon signs PPAs for 434 MW of wind and wind-solar hybrid power from Sunsure Energy in Karnataka",
+      "summary": "DCD reported on 7 December, citing Sunsure Energy, that Amazon signed PPAs for 434 MW from two projects under development in Karnataka: 234 MW from Sunsure's 300 MW ISTS-connected wind project in Vijayapura district (commercial operation targeted September 2027) and 200 MW from a 300 MW wind-solar hybrid project in Tumakuru (June 2028). It follows Amazon's plan for $7 billion of renewable projects in India by 2030. Caveat: single trade-press source plus the developer's LinkedIn post; Amazon has not published terms. Country conversion: more contracted power for Amazon's Indian cloud build, sited in the state where iPC just signed a Tumakuru hyperscale MoU.",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-inks-434mw-ppa-with-sunsure-energy-in-india/",
+      "source": "DCD, 7 Dec 2026; Sunsure Energy (LinkedIn)",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "IND"
+      ],
+      "flags": "🇮🇳",
+      "tags": [
+        "Energy",
+        "Build"
+      ],
+      "score": 22
+    },
+    {
       "id": "japan-airtrunk-20bn-900mw-osaka-130mw-greater-tokyo-360mw-gx-regional-400mw-2026-12-04",
       "date": "2026-12-04",
       "title": "Japan: AirTrunk plans about $20 billion of new data centres adding around 900 MW, including a 400 MW GX regional cluster",
@@ -6274,6 +6472,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-04",
-  "note": "Wire refresh 2026-12-04: added japan-airtrunk-20bn-900mw-osaka-130mw-greater-tokyo-360mw-gx-regional-400mw-2026-12-04, sweden-svenska-kraftnat-pauses-50mw-plus-connection-decisions-until-2027-06-30-data-centres-2026-12-03, china-tencent-alibaba-bytedance-shift-2027-nvidia-budgets-to-domestic-chips-tencent-up-to-half-of-rmb30bn-2026-12-02, indonesia-zankore-3-1bn-gpu-loan-syndication-stalled-us-licence-questions-banks-tighten-asia-dc-lending-2026-12-04, usa-openai-sb-energy-talks-300mw-jalapeno-chips-freebird-milam-county-high-teens-financing-2026-12-01, usa-openai-50bn-annualized-revenue-nearly-20pct-below-q4-target-wsj-ai-trade-selloff-2026-12-04, spain-supreme-court-admits-merlin-aragon-spaindc-appeals-royal-decree-1032-2026-interim-measures-2026-12-03, brazil-serpro-r3bn-two-data-centres-brasilia-12mw-sao-paulo-2028-60pct-processing-offshore-2026-12-03. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices held through the 4 Dec AI stock selloff."
+  "updated": "2026-12-07",
+  "note": "Wire refresh 2026-12-07: added usa-coreweave-3bn-jane-street-equity-4-3bn-ddtl-says-backlog-funded-through-2027-2026-12-07, uk-advanced-market-commitment-146-8m-fractile-olix-lumai-ai-chips-for-airr-supercomputer-2026-12-07, usa-tsmc-arizona-fab5-groundbreaking-south-campus-265bn-commitment-vs-white-house-365bn-2026-12-04, india-adani-rs1-trillion-telangana-data-centres-1-5gw-five-years-adaniconnex-2026-12-07, usa-pennsylvania-first-grid-consent-orders-amazon-three-sites-qts-salem-300m-ratepayer-commitment-2026-12-04, usa-texas-puc-approves-el-paso-electric-366mw-mccloud-gas-plant-for-meta-el-paso-campus-2026-12-03, usa-nscale-ipo-postponed-to-march-2027-valuation-gap-monarch-west-virginia-anthropic-financing-2026-12-07, norway-statsforvalteren-voids-sirdal-ertsmyra-plan-change-greenscale-tonstad-datapark-300mw-2026-11-10, malaysia-amazon-20yr-cress-ppa-solarvest-brookfield-114mwac-solar-storage-negeri-sembilan-2026-12-04, india-amazon-434mw-sunsure-wind-and-hybrid-ppas-karnataka-vijayapura-tumakuru-2026-12-07. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged while SemiAnalysis reported B300 and GB300 contract rents eased about 10% in November."
 }
