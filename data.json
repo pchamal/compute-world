@@ -997,7 +997,7 @@
    "rf": 0.85,
    "rz": 66,
    "dl": 1,
-   "rw": "China: Tencent, Alibaba and ByteDance shift part of 2027 Nvidia budgets to d…"
+   "rw": "Taiwan: economy ministry joins US probe of AI server transshipment to China …"
   },
   {
    "n": "Japan",
@@ -1047,7 +1047,7 @@
    "rf": 0.85,
    "rz": 65,
    "dl": 1,
-   "rw": "Japan: AirTrunk plans about $20 billion of new data centres adding around 90…"
+   "rw": "Japan: Takaichi orders about 15 GW of power infrastructure for more than 10 …"
   },
   {
    "n": "South Korea",
@@ -1097,7 +1097,7 @@
    "rf": 0.95,
    "rz": 74,
    "dl": 1,
-   "rw": "Korea: Pohang signs an investment MoU with eight companies for a 260 MW AI d…"
+   "rw": "United States: SK Hynix's Solidigm drops its $45 billion two-fab NAND plan i…"
   },
   {
    "n": "Taiwan",
@@ -1147,7 +1147,7 @@
    "rf": 0.95,
    "rz": 59,
    "dl": 1,
-   "rw": "US: TSMC files for a proposed 2nm fab in Brazos County, Texas"
+   "rw": "Taiwan: economy ministry joins US probe of AI server transshipment to China …"
   },
   {
    "n": "Mongolia",
@@ -1647,7 +1647,7 @@
    "rf": 1.0,
    "rz": 40,
    "dl": 1,
-   "rw": "Singapore: DPM Gan says Nvidia shipment halt not verified, reviews anti-dive…"
+   "rw": "Portugal: Singapore's DayOne plans a €5 billion, 440 MW campus at the former…"
   },
   {
    "n": "Papua New Guinea",
@@ -3895,9 +3895,9 @@
    "pue": "~1.2-1.4",
    "note": "Sines hub",
    "rf": 0.85,
-   "rz": 45,
+   "rz": 52,
    "dl": 1,
-   "rw": "Portugal: Fortitude Capital plans 202 MW Hermes AI campus in Sines"
+   "rw": "Portugal: Singapore's DayOne plans a €5 billion, 440 MW campus at the former…"
   },
   {
    "n": "Italy",
@@ -4647,7 +4647,7 @@
    "rf": 0.95,
    "rz": 71,
    "dl": 1,
-   "rw": "United States: CoreWeave prices $3 billion equity sold to Jane Street and a …"
+   "rw": "United States: Data Center Coalition makes six conduct standards, including …"
   },
   {
    "n": "Canada",
