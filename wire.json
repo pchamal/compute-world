@@ -1,6 +1,151 @@
 {
   "items": [
     {
+      "id": "taiwan-moea-joins-us-ai-server-transshipment-probe-nvidia-re-evaluates-taiwan-controlled-shipments-taiex-down-5pct-2026-12-07",
+      "date": "2026-12-07",
+      "title": "Taiwan: economy ministry joins US probe of AI server transshipment to China as Nvidia re-evaluates controlled shipments in Taiwan; TAIEX falls 5.1%",
+      "summary": "Taiwan's economy ministry said late on 6 December it is cooperating with US authorities investigating possible illegal transshipment of AI servers to China through third countries, that several cases have already entered judicial investigation, and that it is studying wider export control measures. Nvidia's 4 December Form 12b-25 says it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules, alongside a board investigation that is reviewing possible export control violations and material weaknesses in internal control; the 10-Q is due by 9 December. Taiwan's benchmark index closed down 5.1% on 7 December on fears about the shipment review; a local analyst told Reuters the impact is minor for Foxconn and Quanta, which ship directly to US clouds, but will be felt by smaller assemblers whose shipments are concentrated in Southeast Asia. Nvidia shares were down more than 6% late on 7 December (CNBC). Country conversion: Taiwan's server assembly channel now sits inside a joint US enforcement review, with the shipment volume at stake not disclosed.",
+      "url": "https://www.reuters.com/5f374b32b07b/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
+      "source": "Reuters, 7 Dec 2026; NVIDIA Form 12b-25, 4 Dec 2026; CNBC, 7 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "TWN",
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇹🇼",
+      "tags": [
+        "Export controls",
+        "Silicon",
+        "Servers"
+      ],
+      "score": 36
+    },
+    {
+      "id": "usa-solidigm-sk-hynix-drops-45bn-marcy-new-york-nand-fab-dalian-export-licences-2026-12-04",
+      "date": "2026-12-04",
+      "title": "United States: SK Hynix's Solidigm drops its $45 billion two-fab NAND plan in Marcy, New York after Dalian equipment licences stall",
+      "summary": "New York Governor Kathy Hochul's office confirmed on 4 December that Solidigm, SK Hynix's US subsidiary, will not pursue its planned NAND memory campus in Marcy, New York; Oneida County said the option-to-lease on the site was terminated and officials were told on 3 December. Reuters reported the plan was about $45 billion for two NAND fabs, potentially rising to about $100 billion, and was conditional on US licences to ship American chipmaking tools to SK Hynix's Dalian, China plant, whose sales were to fund the US build; the licences had still not been granted, and a source also cited a slowing NAND market. Hochul's office blamed the Trump administration for not clearing a path. Solidigm says it is exploring NAND fab sites around the world and no decision has been made; an SK Hynix official told The Elec the US plan was not entirely abandoned. The county executive also noted a federal tax credit expires at year end. Country conversion: export controls on China tooling just cost the US its largest proposed memory fab.",
+      "url": "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html",
+      "source": "Reuters via CNBC, 4 Dec 2026; Nikkei Asia (Reuters), 5 Dec 2026; The Elec, Dec 2026; DCD, 7 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "KOR",
+        "CHN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Silicon",
+        "Stall",
+        "Export controls",
+        "Memory"
+      ],
+      "score": 34
+    },
+    {
+      "id": "japan-growth-strategy-15gw-power-for-10gw-plus-ai-data-centres-in-five-years-20gw-by-fy2035-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Japan: Takaichi orders about 15 GW of power infrastructure for more than 10 GW of AI data centre demand within five years; draft plan targets 20 GW by FY2035",
+      "summary": "At the 11th Japan Growth Strategy Council on 8 December, Prime Minister Sanae Takaichi instructed Minister Ryosei Akazawa to secure about 15 GW of power infrastructure over the next five years to realise more than 10 GW of AI data centre investment demand, through site guidance and integrated new generation and grid build, on the premise of local coexistence, and ordered the Growth Strategy implementation plan finalised within the year. Reuters, citing the draft plan, reports a target of more than 20 GW of additional AI data centre capacity by fiscal 2035 (from 3 to 4 GW today), with supporting power rising to about 30 GW by fiscal 2035; investment and budget figures are still being finalised. JLL Japan said power supply is the key issue, with grid connections taking years in some areas. Country conversion: Japan puts a number on the 2 December GX priority-area policy.",
+      "url": "https://www.kantei.go.jp/jp/105/actions/202612/08seichyou.html",
+      "source": "Prime Minister's Office of Japan, 8 Dec 2026; Reuters, 8 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "JPN"
+      ],
+      "flags": "🇯🇵",
+      "tags": [
+        "Policy",
+        "Energy",
+        "Build"
+      ],
+      "score": 33
+    },
+    {
+      "id": "usa-applied-digital-1-49bn-notes-delta-forge-1-150mw-terawulf-5-25bn-hawesville-notes-junk-market-reopens-2026-12-07",
+      "date": "2026-12-07",
+      "title": "United States: Applied Digital launches $1.49 billion of secured notes for a 150 MW Louisiana building as TeraWulf readies about $5.25 billion, reopening the data centre junk bond market",
+      "summary": "Applied Digital said on 7 December its subsidiary APLD ComputeCo 4 intends to offer $1.49 billion of senior secured notes due 2031 to build a 150 MW (critical IT) data centre building at its Delta Forge 1 campus in Boyce, Louisiana and repay a 20 November bridge loan, with an Applied Digital completion guarantee. Bloomberg, as reported by Investing.com, says the building is leased to Meta and Goldman Sachs leads the deal, and that TeraWulf plans to sell roughly $5.25 billion of notes as soon as this week for its Hawesville, Kentucky campus leased to Anthropic, with Google backstopping about $19 billion of the lease commitments; TeraWulf terms are not final and that leg is single-source. Together the two deals total about $6.7 billion. Country conversion: US neocloud and campus builders are back in the high-yield market on the same day Bloomberg Intelligence's 40% cut to its neocloud spending forecast was reported.",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/167/applied-digital-announces-proposed-offering-of-1-49",
+      "source": "Applied Digital press release, 7 Dec 2026; Investing.com (Bloomberg report), 7 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Neocloud",
+        "Capital",
+        "Finance"
+      ],
+      "score": 31
+    },
+    {
+      "id": "portugal-dayone-5bn-euro-440mw-pego-abrantes-campus-first-phase-2029-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Portugal: Singapore's DayOne plans a €5 billion, 440 MW campus at the former Pego coal plant site in Abrantes, first phase in 2029",
+      "summary": "DayOne said late on 7 December it will invest €5 billion ($5.43 billion) in a three-phase, 440 MW colocation campus on 82 hectares of industrial land next to the Pego power station in Abrantes, Portugal's last coal plant, closed in 2021. Construction is set to start in 2027 with the first phase online in 2029; DayOne says it has renewable supply under long-term agreements and will use closed-loop or waterless cooling, with about 450 permanent jobs. No end user has been named, and DayOne has not said how much capacity the first phase brings. Reuters notes industry group Portugal DC estimated on 4 December the country could draw €26 billion of data centre investment by 2032 and reach 2 GW, excluding this project. Country conversion: another large foreign developer commits to Portugal on renewable power, with the hyperscale tenant still unnamed.",
+      "url": "https://www.streetinsider.com/Reuters/Singapores+DayOne+joins+Portugals+data+centre+boom+with+%245.4+billion+project/27447013.html",
+      "source": "Reuters, 8 Dec 2026; DCD, 8 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "PRT",
+        "SGP"
+      ],
+      "flags": "🇵🇹",
+      "tags": [
+        "Build",
+        "Capital"
+      ],
+      "score": 28
+    },
+    {
+      "id": "usa-data-center-coalition-mandatory-standards-no-ndas-water-disclosure-build-bring-buy-power-meta-ends-ndas-2026-12-08",
+      "date": "2026-12-08",
+      "title": "United States: Data Center Coalition makes six conduct standards, including no NDAs with local officials and build, bring or buy power, a condition of membership; Meta ends its NDAs",
+      "summary": "WIRED reported on 8 December that the board of the Data Center Coalition, whose more than 50 members include Meta, Amazon, Google, Microsoft, QTS, Equinix and Vantage, voted on six standards members must sign to stay in the group, its first such pledges in seven years: water use commitments and disclosure of annual water use, no NDAs with local officials, minimising traffic, sound and lighting impacts, and a promise to build, bring or buy power. The board judges adherence and may count disclosure to state regulators as sufficient. Separately Meta told The New York Times it has terminated active NDAs with state and local governments across its data centre sites (The Verge, 8 Dec). Country conversion: after midterms fought partly over data centres, the US industry lobby moves to self-regulate siting conduct.",
+      "url": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
+      "source": "WIRED, 8 Dec 2026; The Verge (citing The New York Times), 8 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Policy",
+        "Community",
+        "Water"
+      ],
+      "score": 27
+    },
+    {
+      "id": "usa-texas-ercot-only-6-of-465-data-centre-projects-agree-to-public-disclosure-report-due-dec-10-2026-12-03",
+      "date": "2026-12-03",
+      "title": "United States: only 6 of 465 Texas data centre projects agree to let ERCOT publish their power, water and noise data; aggregate report due 10 December",
+      "summary": "ERCOT told the Texas PUC on 3 December that developers of only six projects had agreed to let it publish project-level answers from the audit Governor Greg Abbott ordered in August for data centres of 25 MW or more seeking interconnection (433 of 465 projects had responded by 5 November, including all 245 of 75 MW or more). ERCOT plans to drop the latitude and longitude request, extend the deadline, publish an aggregated report on 10 December and discuss it with regulators on 17 December. Governor-elect Gina Hinojosa, who takes office in January, has promised to pause data centre approvals until the Legislature passes new rules; DCD notes ERCOT is studying more than 474 GW of connection requests, about 90% data centre load. Country conversion: Texas, the largest US interconnection queue, enters its 2027 session with almost no project-level disclosure.",
+      "url": "https://www.texastribune.org/2026/12/03/texas-data-centers-water-electricty-noise-information/",
+      "source": "Texas Tribune, 3 Dec 2026; DCD, 8 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Policy",
+        "Energy",
+        "Water"
+      ],
+      "score": 26
+    },
+    {
       "id": "usa-coreweave-3bn-jane-street-equity-4-3bn-ddtl-says-backlog-funded-through-2027-2026-12-07",
       "date": "2026-12-07",
       "title": "United States: CoreWeave prices $3 billion equity sold to Jane Street and a $4.3 billion term loan, says its backlog is funded through 2027",
@@ -6472,6 +6617,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-07",
-  "note": "Wire refresh 2026-12-07: added usa-coreweave-3bn-jane-street-equity-4-3bn-ddtl-says-backlog-funded-through-2027-2026-12-07, uk-advanced-market-commitment-146-8m-fractile-olix-lumai-ai-chips-for-airr-supercomputer-2026-12-07, usa-tsmc-arizona-fab5-groundbreaking-south-campus-265bn-commitment-vs-white-house-365bn-2026-12-04, india-adani-rs1-trillion-telangana-data-centres-1-5gw-five-years-adaniconnex-2026-12-07, usa-pennsylvania-first-grid-consent-orders-amazon-three-sites-qts-salem-300m-ratepayer-commitment-2026-12-04, usa-texas-puc-approves-el-paso-electric-366mw-mccloud-gas-plant-for-meta-el-paso-campus-2026-12-03, usa-nscale-ipo-postponed-to-march-2027-valuation-gap-monarch-west-virginia-anthropic-financing-2026-12-07, norway-statsforvalteren-voids-sirdal-ertsmyra-plan-change-greenscale-tonstad-datapark-300mw-2026-11-10, malaysia-amazon-20yr-cress-ppa-solarvest-brookfield-114mwac-solar-storage-negeri-sembilan-2026-12-04, india-amazon-434mw-sunsure-wind-and-hybrid-ppas-karnataka-vijayapura-tumakuru-2026-12-07. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged while SemiAnalysis reported B300 and GB300 contract rents eased about 10% in November."
+  "updated": "2026-12-08",
+  "note": "Wire refresh 2026-12-08: added taiwan-moea-joins-us-ai-server-transshipment-probe-nvidia-re-evaluates-taiwan-controlled-shipments-taiex-down-5pct-2026-12-07, usa-solidigm-sk-hynix-drops-45bn-marcy-new-york-nand-fab-dalian-export-licences-2026-12-04, japan-growth-strategy-15gw-power-for-10gw-plus-ai-data-centres-in-five-years-20gw-by-fy2035-2026-12-08, usa-applied-digital-1-49bn-notes-delta-forge-1-150mw-terawulf-5-25bn-hawesville-notes-junk-market-reopens-2026-12-07, portugal-dayone-5bn-euro-440mw-pego-abrantes-campus-first-phase-2029-2026-12-08, usa-data-center-coalition-mandatory-standards-no-ndas-water-disclosure-build-bring-buy-power-meta-ends-ndas-2026-12-08, usa-texas-ercot-only-6-of-465-data-centre-projects-agree-to-public-disclosure-report-due-dec-10-2026-12-03. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a second session."
 }

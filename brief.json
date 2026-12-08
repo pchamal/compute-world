@@ -1,51 +1,45 @@
 {
-  "updated": "2026-12-07",
-  "title": "Compute brief - 7 December 2026",
-  "description": "SemiAnalysis says B300 and GB300 contract rents eased about 10% in November, Bloomberg Intelligence cut its 2027 to 2030 neocloud spending forecast about 40%, and CoreWeave answered with $3 billion of Jane Street equity and a $4.3 billion term loan. Wire: UK buys domestic AI chips, Adani 1.5 GW in Telangana, TSMC Arizona fab 5, Pennsylvania GRID orders, Nscale IPO delayed. Tape: 69 confirms, 0 ticks, 0 NEW.",
-  "og_kicker": "Rents ease, money arrives.",
-  "lede": "SemiAnalysis says contract rents for Nvidia B300 and GB300 eased about 10% month on month in November, the first monthly drop it has seen for many contracts, as sub-three-year supply finally clears at volume; Elon Musk replied that large, well-networked blocks are still getting more expensive while small clusters fall. Bloomberg Intelligence cut its 2027 to 2030 neocloud spending forecast to $754.8 billion from $1.27 trillion on financing, permitting and power limits. CoreWeave answered on Monday with a $3 billion equity sale to Jane Street at a 25% premium plus a $4.3 billion term loan, and says its backlog is funded through 2027, while Nscale's IPO slips to March 2027 on a valuation gap. Nvidia filed a late notice for its 10-Q with new material weaknesses; the filing is due by 9 December. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move.",
+  "updated": "2026-12-08",
+  "title": "Compute brief - 8 December 2026",
+  "description": "Taiwan joins a US probe of AI server transshipment and its market falls 5.1% as Nvidia re-evaluates controlled shipments in Taiwan; SK Hynix's Solidigm drops its $45 billion New York NAND fab over stalled China tool licences; Applied Digital and TeraWulf bring about $6.7 billion of data centre junk bonds. Wire: Japan 15 GW of power for AI data centres, DayOne 440 MW in Portugal, Data Center Coalition standards, ERCOT disclosure. Tape: 69 confirms, 0 ticks, 0 NEW.",
+  "og_kicker": "Export controls bite both ways.",
+  "lede": "Export controls are now moving supply, not just headlines. Taiwan's economy ministry says it is working with US authorities on illegal transshipment of AI servers to China, and the TAIEX closed down 5.1% on Monday after Nvidia's late-filing notice said it is re-evaluating certain shipments of controlled products in Taiwan; Nvidia's 10-Q is due by 9 December. The same regime cost the US a memory fab: SK Hynix's Solidigm dropped its planned $45 billion, two-fab NAND campus in Marcy, New York after US licences to send tools to its Dalian plant stalled. Capital keeps flowing to contracted capacity: Applied Digital launched $1.49 billion of secured notes for a 150 MW Louisiana building, and TeraWulf is readying about $5.25 billion for its Anthropic-leased Kentucky campus (Bloomberg). Japan put a number on power, ordering about 15 GW of grid and generation for more than 10 GW of AI data centre demand within five years, and Brussels named AWS and Azure the first cloud gatekeepers under the Digital Markets Act. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move.",
   "countries": [
     {
-      "id": "usa-neocloud-capital",
-      "name": "United States",
-      "slug": "united-states",
-      "note": "CoreWeave $3 billion Jane Street equity and $4.3 billion term loan, backlog funded through 2027; Nscale IPO pushed to March 2027 (Bloomberg, single-source); TSMC breaks ground on Arizona fab 5; Pennsylvania signs first GRID consent orders with Amazon and QTS; Texas PUC approves 366 MW gas for Meta El Paso (Wire, 3 to 7 Dec)."
+      "id": "twn-transshipment",
+      "name": "Taiwan",
+      "slug": "taiwan",
+      "note": "Economy ministry cooperating with US authorities on AI server transshipment to China, several cases under judicial investigation; Nvidia re-evaluating controlled shipments in Taiwan; TAIEX down 5.1% on 7 Dec (Wire, 7 Dec)."
     },
     {
-      "id": "gbr-amc",
-      "name": "United Kingdom",
-      "slug": "united-kingdom",
-      "note": "Government commits £146.8 million to buy AI chips from Fractile, OLIX and Lumai for the £750 million AI Research Resource supercomputer (Wire, 7 Dec)."
+      "id": "usa-fab-and-bonds",
+      "name": "United States",
+      "slug": "united-states",
+      "note": "Solidigm drops its $45 billion Marcy, New York NAND fab; Applied Digital $1.49 billion notes for 150 MW at Delta Forge 1 and TeraWulf about $5.25 billion (single-source); Data Center Coalition mandates no NDAs and build, bring or buy power; only 6 of 465 Texas projects agree to ERCOT disclosure (Wire, 3 to 8 Dec)."
+    },
+    {
+      "id": "jpn-15gw",
+      "name": "Japan",
+      "slug": "japan",
+      "note": "Takaichi orders about 15 GW of power infrastructure for more than 10 GW of AI data centre demand in five years; draft plan targets more than 20 GW by fiscal 2035 (Wire, 8 Dec)."
+    },
+    {
+      "id": "prt-dayone",
+      "name": "Portugal",
+      "slug": "portugal",
+      "note": "DayOne plans €5 billion for a 440 MW campus at the former Pego coal plant, first phase 2029 (Wire, 8 Dec)."
     },
     {
       "id": "ind-adani-telangana",
       "name": "India",
       "slug": "india",
-      "note": "Adani plans about ₹1 trillion for 1.5 GW of data centres in Telangana over five years; Amazon signs 434 MW of Sunsure wind and hybrid PPAs in Karnataka (Wire, 7 Dec)."
+      "note": "Adani plans about ₹1 trillion for 1.5 GW of data centres in Telangana over five years (Wire, 7 Dec)."
     },
     {
-      "id": "nor-tonstad",
-      "name": "Norway",
-      "slug": "norway",
-      "note": "Agder county governor voided Sirdal's plan change for GreenScale's 300 MW Tonstad DataPark; a full planning process with impact assessment is now required (Wire, decision 10 Nov, reported 7 Dec)."
-    },
-    {
-      "id": "mys-cress",
-      "name": "Malaysia",
-      "slug": "malaysia",
-      "note": "Amazon signs a 20-year CRESS PPA for a 114 MWac Solarvest and Brookfield solar and storage project in Negeri Sembilan (Wire, 4 Dec, single-source)."
-    },
-    {
-      "id": "jpn-airtrunk",
-      "name": "Japan",
-      "slug": "japan",
-      "note": "AirTrunk plans about $20 billion for around 900 MW across Osaka, Greater Tokyo and a GX regional cluster (Wire, 4 Dec)."
-    },
-    {
-      "id": "swe-svk-pause",
-      "name": "Sweden",
-      "slug": "sweden",
-      "note": "Svenska kraftnät pauses new connection decisions for loads of 50 MW or more until 30 June 2027 (Wire, 3 Dec)."
+      "id": "gbr-amc",
+      "name": "United Kingdom",
+      "slug": "united-kingdom",
+      "note": "Government commits £146.8 million to buy AI chips from Fractile, OLIX and Lumai (Wire, 7 Dec)."
     }
   ],
   "silicon": [
@@ -55,10 +49,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -66,10 +60,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -77,10 +71,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print; node $64.56"
+      "note": "Confirm vs 7 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -88,10 +82,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print; node $115.04"
+      "note": "Confirm vs 7 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -99,10 +93,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -110,10 +104,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -121,10 +115,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -132,10 +126,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -143,10 +137,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -154,10 +148,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -165,10 +159,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -176,10 +170,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print"
+      "note": "Confirm vs 7 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -187,69 +181,49 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 4 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 7 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
       "id": "nvidia-10q",
       "name": "Nvidia 10-Q by 9 December",
-      "note": "The NT 10-Q cites an independent board investigation and material weaknesses in internal control; watch the filing for export-control findings and any customer or revenue disclosure."
-    },
-    {
-      "id": "gpu-rents",
-      "name": "GPU contract rents vs list prices",
-      "note": "SemiAnalysis sees B300 and GB300 contract rents down about 10% in November; public on-demand lists at Lambda, CoreWeave, Crusoe and DigitalOcean have not moved. Watch whether list prices follow in December."
+      "note": "Watch for findings on the Taiwan shipment review, export-control violations and any customer or revenue disclosure."
     },
     {
       "id": "broadcom-dec9",
       "name": "Broadcom results 9 December",
-      "note": "Custom XPU, Google TPU and OpenAI Jalapeño commentary. Oracle follows on 14 December."
+      "note": "Guided Q4 AI semiconductor revenue of $21.7 billion; Hock Tan said at the TSMC Arizona groundbreaking he asked for more capacity. Oracle reports 14 December."
     },
     {
-      "id": "coreweave-close",
-      "name": "CoreWeave offering close 9 December",
-      "note": "Jane Street purchase of $3 billion of stock and warrants; watch for the new customer behind the more than $1.5 billion prepayment."
+      "id": "pjm-bra",
+      "name": "PJM 2029/30 capacity auction",
+      "note": "Opens this week; the market monitor says data centre load could add $5 billion to $10 billion in capacity costs, and consumer advocates asked FERC to delay it."
     },
     {
       "id": "ercot-dec10",
-      "name": "ERCOT data centre reports",
-      "note": "Batch Zero and community impact reports due 10 December."
+      "name": "ERCOT data centre audit report 10 December",
+      "note": "Aggregated report due 10 December, PUC discussion 17 December; watch how many projects agree to project-level disclosure."
     },
     {
-      "id": "tariff-200",
-      "name": "Chip tariff threat",
-      "note": "Trump said at the TSMC groundbreaking that companies not building in the US could face a 200% duty in two years; watch Korean memory makers' US plant decisions."
+      "id": "dma-cloud",
+      "name": "EU cloud gatekeeper compliance",
+      "note": "AWS and Azure have six months from 8 December to comply with DMA obligations; Reuters reports Amazon plans to challenge."
+    },
+    {
+      "id": "lutnick-dec17",
+      "name": "Lutnick before Senate Banking 17 December",
+      "note": "Commerce export-control enforcement on Megaspeed; Micron reports the same day."
     }
   ],
   "sources": [
     {
-      "name": "SemiAnalysis thread: GPU rental contract prices for B300s and GB300s eased 10% MoM in November",
-      "url": "https://threadreaderapp.com/thread/2128883383258239007.html",
-      "note": "Lead (single-source index)."
-    },
-    {
-      "name": "Investing.com: Musk says large AI chip rental prices are rising as small-cluster rates fall",
-      "url": "https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000",
-      "note": "Lead context."
-    },
-    {
-      "name": "DCD: Bloomberg Intelligence revises neocloud spending forecasts down by 40%",
-      "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/",
-      "note": "Lead."
-    },
-    {
-      "name": "CoreWeave: financing strategy to fund existing backlog through 2027",
-      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx",
-      "note": "Lead and Wire: United States."
-    },
-    {
-      "name": "Electronics Weekly: Nscale postpones IPO to Q1 2027 (Bloomberg report)",
-      "url": "https://www.electronicsweekly.com/news/business/nscale-postpones-ipo-to-q1-2027-2026-12/",
-      "note": "Wire: United States (single-source)."
+      "name": "Reuters: Taiwan working with US to investigate transshipment of AI servers to China",
+      "url": "https://www.reuters.com/5f374b32b07b/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
+      "note": "Lead and Wire: Taiwan."
     },
     {
       "name": "SEC: Nvidia Form 12b-25 (NT 10-Q)",
@@ -257,52 +231,72 @@
       "note": "Lead and watch."
     },
     {
-      "name": "GOV.UK: British AI hardware pioneers backed with over £140 million",
-      "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
-      "note": "Wire: United Kingdom."
+      "name": "CNBC: Vance says Huang hearing shows Congress should strengthen export controls",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "note": "Lead context and watch."
     },
     {
-      "name": "TSMC: Celebrates Continued U.S. Expansion",
-      "url": "https://pr.tsmc.com/english/news/3358",
+      "name": "CNBC (Reuters): SK Hynix drops $45 billion factory plan in upstate New York",
+      "url": "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html",
+      "note": "Lead and Wire: United States."
+    },
+    {
+      "name": "Nikkei Asia (Reuters): SK Hynix drops plans for $45bn chip factory in New York",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-drops-plans-for-45bn-chip-factory-in-new-york",
+      "note": "Wire corroboration."
+    },
+    {
+      "name": "Applied Digital: proposed $1.49 billion senior secured notes for Delta Forge 1",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/167/applied-digital-announces-proposed-offering-of-1-49",
+      "note": "Lead and Wire: United States."
+    },
+    {
+      "name": "Investing.com: Data center firms return to junk-bond market with $6.7B in deals (Bloomberg report)",
+      "url": "https://www.investing.com/news/stock-market-news/data-center-firms-return-to-junkbond-market-with-67b-in-deals-5071599",
+      "note": "TeraWulf leg (single-source)."
+    },
+    {
+      "name": "Prime Minister's Office of Japan: 11th Japan Growth Strategy Council",
+      "url": "https://www.kantei.go.jp/jp/105/actions/202612/08seichyou.html",
+      "note": "Lead and Wire: Japan."
+    },
+    {
+      "name": "Reuters: Japan targets 20 GW of new AI data centre capacity by 2035",
+      "url": "https://www.streetinsider.com/Reuters/Japan+targets+20+GW+of+new+AI+data+centre+capacity+by+2035+under+growth+plan/27447148.html",
+      "note": "Wire: Japan."
+    },
+    {
+      "name": "European Commission: Amazon and Microsoft cloud services designated under the DMA",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+      "note": "Lead and watch."
+    },
+    {
+      "name": "Reuters: DayOne joins Portugal's data centre boom with $5.4 billion project",
+      "url": "https://www.streetinsider.com/Reuters/Singapores+DayOne+joins+Portugals+data+centre+boom+with+%245.4+billion+project/27447013.html",
+      "note": "Wire: Portugal."
+    },
+    {
+      "name": "WIRED: The Data Center Industry Promises It's Going to Do Better",
+      "url": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
       "note": "Wire: United States."
     },
     {
-      "name": "Investing.com: TSMC says Arizona investment remains at $265 billion",
-      "url": "https://www.investing.com/news/company-news/tsmc-says-arizona-investment-remains-at-265-billion-contradicting-trump-5068483",
-      "note": "Wire caveat."
+      "name": "Texas Tribune: ERCOT wants data centers to publicly disclose project details",
+      "url": "https://www.texastribune.org/2026/12/03/texas-data-centers-water-electricty-noise-information/",
+      "note": "Wire: United States and watch."
     },
     {
-      "name": "Business Standard: Adani Group to invest ₹1 trn in Telangana data centres",
-      "url": "https://www.business-standard.com/companies/news/adani-group-to-invest-rs-1-trillion-in-telangana-data-centres-126120700666_1.html",
-      "note": "Wire: India."
+      "name": "Latitude Media: PJM's most awkward capacity auction yet",
+      "url": "https://www.latitudemedia.com/news/pjms-most-awkward-capacity-auction-yet/",
+      "note": "Watch."
     },
     {
-      "name": "Pennsylvania DEP: binding GRID agreements with Amazon and QTS",
-      "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
-      "note": "Wire: United States."
+      "name": "Chosun Ilbo: Big Tech scrambles for TSMC wafers",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/07/WT6HRHSK7RAVPIBFVE4JWA2DBE/",
+      "note": "Context: TSMC says no more wafers to give out."
     },
     {
-      "name": "El Paso Electric: Texas regulators approve McCloud Generation Facility",
-      "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
-      "note": "Wire: United States."
-    },
-    {
-      "name": "Statsforvalteren i Agder: Opphever vedtak om datasenter på Ertsmyra",
-      "url": "https://www.statsforvalteren.no/nb/agder/nyheter/2026/11/opphever-vedtak-om-datasenter-pa-ertsmyra/",
-      "note": "Wire: Norway."
-    },
-    {
-      "name": "DCD: Amazon inks 20-year Malaysian solar and storage PPA",
-      "url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
-      "note": "Wire: Malaysia (single-source)."
-    },
-    {
-      "name": "DCD: Amazon inks 434MW PPA with Sunsure Energy in India",
-      "url": "https://www.datacenterdynamics.com/en/news/amazon-inks-434mw-ppa-with-sunsure-energy-in-india/",
-      "note": "Wire: India (single-source)."
-    },
-    {
-      "name": "Lambda Cloud pricing (live re-read 7 Dec 2026)",
+      "name": "Lambda Cloud pricing (live re-read 8 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 confirm."
     },
@@ -319,12 +313,17 @@
     {
       "name": "DigitalOcean GPU Droplets pricing",
       "url": "https://www.digitalocean.com/pricing/gpu-droplets",
-      "note": "Spot and on-demand confirm."
+      "note": "Spot, on-demand and 12-month reserved confirm."
+    },
+    {
+      "name": "Google Cloud TPU pricing",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "note": "v5e, v5p, Trillium and Ironwood confirm."
     },
     {
       "name": "AWS Capacity Blocks pricing",
       "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-      "note": "P6-B300 and Vera Rubin NVL72 $28.93 confirm."
+      "note": "P6-B300 $16.146 and Vera Rubin NVL72 $28.93 confirm."
     }
   ]
 }
