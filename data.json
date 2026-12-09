@@ -997,7 +997,7 @@
    "rf": 0.85,
    "rz": 66,
    "dl": 1,
-   "rw": "Taiwan: economy ministry joins US probe of AI server transshipment to China …"
+   "rw": "United States: DOJ unseals superseding indictment charging Shuwei 'Sam' Shao…"
   },
   {
    "n": "Japan",
@@ -1097,7 +1097,7 @@
    "rf": 0.95,
    "rz": 74,
    "dl": 1,
-   "rw": "United States: SK Hynix's Solidigm drops its $45 billion two-fab NAND plan i…"
+   "rw": "South Korea: Samsung agrees to buy US data centre cooling maker Modexus (for…"
   },
   {
    "n": "Taiwan",
@@ -1245,9 +1245,9 @@
    "pue": "~1.35-1.6",
    "note": "123 TWh/yr tech >75% tapped (EST-CF045); offshore wind south",
    "rf": 0.55,
-   "rz": 28,
-   "dl": 0,
-   "rw": "Contracted, awaiting steel"
+   "rz": 35,
+   "dl": 1,
+   "rw": "Vietnam: Dubai's Reech signs heads of terms for a $2.8 billion, 260 MW AI da…"
   },
   {
    "n": "Laos",
@@ -1647,7 +1647,7 @@
    "rf": 1.0,
    "rz": 40,
    "dl": 1,
-   "rw": "Portugal: Singapore's DayOne plans a €5 billion, 440 MW campus at the former…"
+   "rw": "United States: DOJ unseals superseding indictment charging Shuwei 'Sam' Shao…"
   },
   {
    "n": "Papua New Guinea",
@@ -1795,9 +1795,9 @@
    "pue": "~1.35-1.6",
    "note": "A:5 status Jul 2026 rule; Stargate UAE 1 GW/~$30B; 5 GW campus; the template",
    "rf": 0.95,
-   "rz": 54,
+   "rz": 57,
    "dl": 1,
-   "rw": "G42's Khazna and Core42 sign MoUs with Copelouzos to explore an AI factory i…"
+   "rw": "Vietnam: Dubai's Reech signs heads of terms for a $2.8 billion, 260 MW AI da…"
   },
   {
    "n": "Qatar",
@@ -3647,7 +3647,7 @@
    "rf": 0.95,
    "rz": 79,
    "dl": 1,
-   "rw": "United Kingdom: government commits £146.8 million to buy AI chips from Fract…"
+   "rw": "United Kingdom: Scotland's draft data centre framework only backs 'green' pr…"
   },
   {
    "n": "Ireland",
@@ -3795,9 +3795,9 @@
    "pue": "~1.2-1.4",
    "note": "FRA hub; nuclear phased out",
    "rf": 1.0,
-   "rz": 80,
+   "rz": 88,
    "dl": 1,
-   "rw": "Germany: Orrön Energy receives grid offers for 2.1 GW of data centre project…"
+   "rw": "Germany: Digital Realty buys a 65-acre former smelter site in Neuss for a ca…"
   },
   {
    "n": "Spain",
@@ -4647,7 +4647,7 @@
    "rf": 0.95,
    "rz": 71,
    "dl": 1,
-   "rw": "United States: Data Center Coalition makes six conduct standards, including …"
+   "rw": "South Korea: Samsung agrees to buy US data centre cooling maker Modexus (for…"
   },
   {
    "n": "Canada",
@@ -5197,7 +5197,7 @@
    "rf": 0.55,
    "rz": 57,
    "dl": 1,
-   "rw": "Brazil: state-owned Serpro plans R$3 billion for two new data centres in Bra…"
+   "rw": "Brazil: Cerebras takes 32.5 MW at Scala's Tamboré campus in São Paulo for it…"
   },
   {
    "n": "Paraguay",
