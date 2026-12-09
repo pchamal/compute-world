@@ -1,6 +1,172 @@
 {
   "items": [
     {
+      "id": "usa-doj-superseding-indictment-shao-megaspeed-nvidia-server-diversion-china-liaw-chang-2026-12-08",
+      "date": "2026-12-08",
+      "title": "United States: DOJ unseals superseding indictment charging Shuwei 'Sam' Shao with diverting Nvidia GPU servers to China on behalf of Megaspeed",
+      "summary": "The Justice Department said on 8 December a superseding indictment in the Southern District of New York charges Shuwei 'Sam' Shao, 52, a Chinese citizen who owns a company developing components for Chinese missile and radar systems, with conspiring with Yih-Shyan 'Wally' Liaw, a co-founder of a listed US server maker, and Ruei-Tsang 'Steven' Chang to divert servers with Nvidia GPUs to China for Singapore-based Megaspeed and its customers, including a conglomerate with ties to the Chinese military. Liaw and Chang were first charged in March 2026 over about $2.5 billion of diverted servers; prosecutors allege orders of 1,000 servers were placed through a Japanese company and a Southeast Asian company after the manufacturer put Megaspeed on a compliance hold in February 2025. Shao and Chang are fugitives; Liaw awaits trial. Commerce's BIS led the investigation. The US attorney told ABC News prosecutors have seen no evidence Nvidia was complicit, and Megaspeed said Shao was never its employee or authorised agent. Charges are allegations. Country conversion: US enforcement on AI server diversion has moved from Entity List additions to criminal charges against the Megaspeed channel.",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "source": "US Department of Justice, 8 Dec 2026; Reuters, 8 Dec 2026; AP, 8 Dec 2026; CBS News, 9 Dec 2026; ABC News, 8 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "CHN",
+        "SGP"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Silicon",
+        "Enforcement"
+      ],
+      "score": 40
+    },
+    {
+      "id": "usa-house-ndaa-text-chip-export-congress-oversight-chip-tracking-match-act-remote-access-licence-2026-12-08",
+      "date": "2026-12-08",
+      "title": "United States: House defense bill text would give Congress power over advanced chip exports, require chip tracking and fold in the MATCH Act",
+      "summary": "Reuters reported on 8 December that the text of the more than 4,000-page annual defense bill, which the House could vote on as soon as this week, includes measures giving Congress power over advanced chip exports, new requirements for businesses to track chips to combat smuggling, and a softened version of the MATCH Act pushing allies to restrict sales of chipmaking equipment to China. Former NSC official Chris McGuire told Reuters the bill would ban exports of Nvidia Blackwell chips to China for 18 months and require Commerce to set a licence requirement for remote access to AI chips; those provisions are his reading and the bill text was not independently reviewed here. China's foreign ministry objected on 9 December. Nvidia CEO Jensen Huang is due to testify in a closed House Intelligence Committee hearing on 10 December. The bill still needs House and Senate passage. Country conversion: chip export policy is moving from Commerce rules toward statute.",
+      "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+      "source": "Reuters via Investing.com, 8 to 9 Dec 2026",
+      "tier": 1,
+      "corroboration": "Single-source",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Policy",
+        "Silicon"
+      ],
+      "score": 38
+    },
+    {
+      "id": "south-korea-samsung-to-buy-modexus-modine-14-5bn-ai-data-centre-cooling-largest-korean-overseas-deal-2026-12-09",
+      "date": "2026-12-09",
+      "title": "South Korea: Samsung agrees to buy US data centre cooling maker Modexus (formerly Modine) for about $14.5 billion",
+      "summary": "Samsung Electronics said on 9 December (Korea time) it signed a definitive agreement to acquire 100% of NYSE-listed Modexus Solutions for an equity value of about $14.5 billion, or $267.35 a share in cash per Modexus, and will run it as a standalone subsidiary. Samsung says Modexus brings air and liquid cooling and chiller technology, 29 plants in 10 countries and a customer base centred on North American hyperscalers, pairing with FläktGroup in Europe, which it bought last year. Close is expected in mid-2027, subject to a two-thirds Modexus shareholder vote and regulatory approvals. CNBC reports it would be Samsung's largest acquisition, above the $8 billion Harman deal; Modexus had a market value of $10.88 billion on 8 December and rose more than 23% after hours, while Samsung shares fell about 2.5%. Country conversion: Korea's largest chipmaker is buying into the thermal layer of US AI data centres.",
+      "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "source": "Samsung Global Newsroom, 9 Dec 2026; Modexus Solutions press release, 8 Dec 2026; CNBC, 8 Dec 2026; Reuters, 9 Dec 2026; DCD, 9 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "KOR",
+        "USA"
+      ],
+      "flags": "🇰🇷",
+      "tags": [
+        "Cooling",
+        "M&A",
+        "Capital"
+      ],
+      "score": 34
+    },
+    {
+      "id": "uae-khazna-completes-first-200mw-uae-us-ai-campus-commissioning-microsoft-three-new-abu-dhabi-availability-zones-2026-12-08",
+      "date": "2026-12-08",
+      "title": "UAE: Khazna completes the first 200 MW of the UAE-US AI Campus and starts commissioning; Microsoft adds three Abu Dhabi Availability Zones",
+      "summary": "G42's Khazna Data Centers said at GITEX Global on 8 December that construction is complete on the two buildings delivering the first 200 MW of compute capacity at the UAE-US AI Campus in Abu Dhabi, which is now entering commissioning, with mobilisation for the next phase starting; its separate 100 MW Ajman facility expects customer handover over the coming months. The National describes the campus as a $30 billion project; it was announced in May 2025 as a 5 GW site. The same day Microsoft announced three new Availability Zones in its Abu Dhabi region, due for customers in the second half of 2027, taking the UAE to two regions and six zones, as part of its $15.2 billion UAE investment for 2023 to 2029. Semafor notes some Democratic lawmakers have pledged scrutiny of the UAE chip deal when Congress convenes in January. Country conversion: the first UAE-US campus capacity moves from construction to commissioning.",
+      "url": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus/",
+      "source": "Khazna press release, 8 Dec 2026; Microsoft Source EMEA, 8 Dec 2026; The National, 8 Dec 2026; Semafor, 8 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "ARE",
+        "USA"
+      ],
+      "flags": "🇦🇪",
+      "tags": [
+        "Build",
+        "Sovereign",
+        "Hyperscaler"
+      ],
+      "score": 32
+    },
+    {
+      "id": "uk-scotland-national-data-centre-framework-green-definition-ministers-call-in-large-applications-2026-12-08",
+      "date": "2026-12-08",
+      "title": "United Kingdom: Scotland's draft data centre framework only backs 'green' projects and ministers call in all live large applications",
+      "summary": "Scotland's Minister for Public Finance, Hannah Mary Goodlad, published the National Data Centre Framework draft policy statement for consultation and interim planning guidance on 8 December. Per BBC reporting of her statement, large projects will only be supported if they meet a 'green data centre' definition: exclusively renewable and low carbon energy, efficient design, minimal water use, heat reuse and strong social and economic benefits, and no prime agricultural, greenfield or flood-risk land. Ministers will call in all live planning applications for large data centres and expect no decisions until the six-month consultation ends; Goodlad said she expects this to significantly limit the number of large data centres built. At least 18 hyperscale projects are thought to be proposed in Scotland, including Chapelcross. A Public Benefits Framework will apply separately from planning. Country conversion: large Scottish approvals are effectively paused until the consultation closes, around mid-2027.",
+      "url": "https://www.bbc.com/news/articles/ckm2mp4rd49eo",
+      "source": "BBC News, 8 Dec 2026; Scottish Government letter to the Climate Action Committee, 8 Dec 2026; Scottish Parliament Official Report, 8 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "GBR"
+      ],
+      "flags": "🇬🇧",
+      "tags": [
+        "Policy",
+        "Planning",
+        "Energy"
+      ],
+      "score": 30
+    },
+    {
+      "id": "brazil-cerebras-32-5mw-scala-tambore-sao-paulo-first-brazil-inference-deployment-2026-12-07",
+      "date": "2026-12-07",
+      "title": "Brazil: Cerebras takes 32.5 MW at Scala's Tamboré campus in São Paulo for its first Brazilian inference deployment",
+      "summary": "Scala Data Centers and Cerebras Systems announced on 7 December an agreement to deploy Cerebras inference infrastructure with 32.5 MW of initial critical capacity at Scala's Tamboré campus in Barueri, Greater São Paulo, Cerebras' first data centre presence in Brazil, powered by certified renewable energy. Scala says Tamboré has 100 MW of operational IT capacity and up to 1 GW planned. Cerebras says it has secured about 700 gross MW for delivery by end 2027, with more than 75% of the capacity it brings online in 2027 outside the US. No financial terms or go-live date were disclosed. Country conversion: a US accelerator vendor commits inference capacity in Brazil rather than serving it from the US.",
+      "url": "https://www.cerebras.ai/press-release/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil",
+      "source": "Cerebras and Scala press release, 7 Dec 2026; DCD, 9 Dec 2026; IT Forum, 8 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "BRA",
+        "USA"
+      ],
+      "flags": "🇧🇷",
+      "tags": [
+        "Build",
+        "Inference",
+        "Silicon"
+      ],
+      "score": 26
+    },
+    {
+      "id": "germany-digital-realty-buys-65-acre-speira-neuss-site-up-to-264mw-campus-first-capacity-2031-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Germany: Digital Realty buys a 65-acre former smelter site in Neuss for a campus of up to 264 MW, first capacity in 2031",
+      "summary": "Digital Realty said on 8 December it acquired land next to Speira's Rheinwerk aluminium plant in Neuss, about 8 km from Düsseldorf, for a three-building campus of up to 264 MW serving AI, hyperscale, enterprise and local customers; the price was not disclosed. DCD reports first-phase construction is slated for early 2029 with initial capacity in 2031. Speira said the land, freed by decommissioning its former electrolysis plant, is no longer needed for its redevelopment. Country conversion: a large Rhine-Ruhr site, but a five-year path to first power.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3416961/0/en/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus.html",
+      "source": "Digital Realty press release, 8 Dec 2026; Speira newsroom, 8 Dec 2026; DCD, 8 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "DEU"
+      ],
+      "flags": "🇩🇪",
+      "tags": [
+        "Build",
+        "Colocation",
+        "Energy"
+      ],
+      "score": 24
+    },
+    {
+      "id": "vietnam-reech-heads-of-terms-260mw-2-8bn-ai-data-centre-kn-industrial-city-dong-nai-viettel-opens-two-2026-12-09",
+      "date": "2026-12-09",
+      "title": "Vietnam: Dubai's Reech signs heads of terms for a $2.8 billion, 260 MW AI data centre in Dong Nai; Viettel opens two data centres",
+      "summary": "Dubai-based Reech Corporations Group said on 9 December its Nodelis Global Data Centers platform signed heads of terms with KN Industrial City for a potential $2.8 billion, 260 MW AI data centre at KNIC Nam Long Thanh Industrial City in Dong Nai province (Reuters, DCD, w.media); the agreement is preliminary and no tenant, financing or schedule was disclosed. Separately, DCD reports military-owned Viettel opened the An Khanh (Hanoi) and Hoang Hoa Tham (Ho Chi Minh City) data centres for AI workloads and signed an MoU for sovereign AI deployment. Country conversion: Vietnam adds a Gulf-backed AI campus proposal alongside state carrier capacity; the Reech deal is not yet binding.",
+      "url": "https://www.dealstreetasia.com/stories/dubai-reech-vietnam-ai-data-centre-503535",
+      "source": "Reuters via DealStreetAsia and ETCIO, 9 Dec 2026; DCD, 9 Dec 2026; w.media, 9 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "VNM",
+        "ARE"
+      ],
+      "flags": "🇻🇳",
+      "tags": [
+        "Build",
+        "Sovereign"
+      ],
+      "score": 22
+    },
+    {
       "id": "taiwan-moea-joins-us-ai-server-transshipment-probe-nvidia-re-evaluates-taiwan-controlled-shipments-taiex-down-5pct-2026-12-07",
       "date": "2026-12-07",
       "title": "Taiwan: economy ministry joins US probe of AI server transshipment to China as Nvidia re-evaluates controlled shipments in Taiwan; TAIEX falls 5.1%",
@@ -6617,6 +6783,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-08",
-  "note": "Wire refresh 2026-12-08: added taiwan-moea-joins-us-ai-server-transshipment-probe-nvidia-re-evaluates-taiwan-controlled-shipments-taiex-down-5pct-2026-12-07, usa-solidigm-sk-hynix-drops-45bn-marcy-new-york-nand-fab-dalian-export-licences-2026-12-04, japan-growth-strategy-15gw-power-for-10gw-plus-ai-data-centres-in-five-years-20gw-by-fy2035-2026-12-08, usa-applied-digital-1-49bn-notes-delta-forge-1-150mw-terawulf-5-25bn-hawesville-notes-junk-market-reopens-2026-12-07, portugal-dayone-5bn-euro-440mw-pego-abrantes-campus-first-phase-2029-2026-12-08, usa-data-center-coalition-mandatory-standards-no-ndas-water-disclosure-build-bring-buy-power-meta-ends-ndas-2026-12-08, usa-texas-ercot-only-6-of-465-data-centre-projects-agree-to-public-disclosure-report-due-dec-10-2026-12-03. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a second session."
+  "updated": "2026-12-09",
+  "note": "Wire refresh 2026-12-09: added usa-doj-superseding-indictment-shao-megaspeed-nvidia-server-diversion-china-liaw-chang-2026-12-08, usa-house-ndaa-text-chip-export-congress-oversight-chip-tracking-match-act-remote-access-licence-2026-12-08, south-korea-samsung-to-buy-modexus-modine-14-5bn-ai-data-centre-cooling-largest-korean-overseas-deal-2026-12-09, uae-khazna-completes-first-200mw-uae-us-ai-campus-commissioning-microsoft-three-new-abu-dhabi-availability-zones-2026-12-08, uk-scotland-national-data-centre-framework-green-definition-ministers-call-in-large-applications-2026-12-08, brazil-cerebras-32-5mw-scala-tambore-sao-paulo-first-brazil-inference-deployment-2026-12-07, germany-digital-realty-buys-65-acre-speira-neuss-site-up-to-264mw-campus-first-capacity-2031-2026-12-08, vietnam-reech-heads-of-terms-260mw-2-8bn-ai-data-centre-kn-industrial-city-dong-nai-viettel-opens-two-2026-12-09. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a third session (AWS page read via fallback fetch)."
 }

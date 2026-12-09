@@ -1,45 +1,51 @@
 {
-  "updated": "2026-12-08",
-  "title": "Compute brief - 8 December 2026",
-  "description": "Taiwan joins a US probe of AI server transshipment and its market falls 5.1% as Nvidia re-evaluates controlled shipments in Taiwan; SK Hynix's Solidigm drops its $45 billion New York NAND fab over stalled China tool licences; Applied Digital and TeraWulf bring about $6.7 billion of data centre junk bonds. Wire: Japan 15 GW of power for AI data centres, DayOne 440 MW in Portugal, Data Center Coalition standards, ERCOT disclosure. Tape: 69 confirms, 0 ticks, 0 NEW.",
-  "og_kicker": "Export controls bite both ways.",
-  "lede": "Export controls are now moving supply, not just headlines. Taiwan's economy ministry says it is working with US authorities on illegal transshipment of AI servers to China, and the TAIEX closed down 5.1% on Monday after Nvidia's late-filing notice said it is re-evaluating certain shipments of controlled products in Taiwan; Nvidia's 10-Q is due by 9 December. The same regime cost the US a memory fab: SK Hynix's Solidigm dropped its planned $45 billion, two-fab NAND campus in Marcy, New York after US licences to send tools to its Dalian plant stalled. Capital keeps flowing to contracted capacity: Applied Digital launched $1.49 billion of secured notes for a 150 MW Louisiana building, and TeraWulf is readying about $5.25 billion for its Anthropic-leased Kentucky campus (Bloomberg). Japan put a number on power, ordering about 15 GW of grid and generation for more than 10 GW of AI data centre demand within five years, and Brussels named AWS and Azure the first cloud gatekeepers under the Digital Markets Act. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move.",
+  "updated": "2026-12-09",
+  "title": "Compute brief - 9 December 2026",
+  "description": "The Justice Department charges a Chinese CEO with diverting Nvidia servers to China for Megaspeed as House defense bill text moves chip export limits toward statute; Samsung agrees to buy cooling maker Modexus for $14.5 billion; Scotland pauses large data centre approvals. Wire: UAE-US campus first 200 MW in commissioning, Cerebras 32.5 MW in Brazil, Digital Realty 264 MW in Neuss, Reech 260 MW in Vietnam. Tape: 69 confirms, 0 ticks, 0 NEW.",
+  "og_kicker": "Enforcement gets a docket.",
+  "lede": "Export control enforcement moved into court. A superseding indictment unsealed in New York on 8 December charges Chinese businessman Shuwei 'Sam' Shao with conspiring with a US server maker's co-founder to divert Nvidia GPU servers to China for Singapore's Megaspeed and its customers; prosecutors say they have seen no evidence Nvidia was complicit. The same day, House defense bill text would give Congress power over advanced chip exports, require chip tracking and fold in a softened MATCH Act (Reuters), with a House vote possible this week, Jensen Huang due before House Intelligence on 10 December and Nvidia's delayed 10-Q due today. Capital is reaching past the chip: Samsung agreed to buy US cooling maker Modexus for about $14.5 billion, its largest deal, while Scotland said it will back only 'green' large data centres and called in every live large application. Delivery continued elsewhere: Khazna put the first 200 MW of the UAE-US AI Campus into commissioning and Cerebras took 32.5 MW in São Paulo. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a third session.",
   "countries": [
     {
-      "id": "twn-transshipment",
-      "name": "Taiwan",
-      "slug": "taiwan",
-      "note": "Economy ministry cooperating with US authorities on AI server transshipment to China, several cases under judicial investigation; Nvidia re-evaluating controlled shipments in Taiwan; TAIEX down 5.1% on 7 Dec (Wire, 7 Dec)."
-    },
-    {
-      "id": "usa-fab-and-bonds",
+      "id": "usa-megaspeed-indictment",
       "name": "United States",
       "slug": "united-states",
-      "note": "Solidigm drops its $45 billion Marcy, New York NAND fab; Applied Digital $1.49 billion notes for 150 MW at Delta Forge 1 and TeraWulf about $5.25 billion (single-source); Data Center Coalition mandates no NDAs and build, bring or buy power; only 6 of 465 Texas projects agree to ERCOT disclosure (Wire, 3 to 8 Dec)."
+      "note": "DOJ superseding indictment charges Shuwei Shao over Nvidia server diversion for Megaspeed; House defense bill text adds congressional power over chip exports, chip tracking and the MATCH Act (single-source, Reuters) (Wire, 8 Dec)."
     },
     {
-      "id": "jpn-15gw",
-      "name": "Japan",
-      "slug": "japan",
-      "note": "Takaichi orders about 15 GW of power infrastructure for more than 10 GW of AI data centre demand in five years; draft plan targets more than 20 GW by fiscal 2035 (Wire, 8 Dec)."
+      "id": "kor-samsung-modexus",
+      "name": "South Korea",
+      "slug": "south-korea",
+      "note": "Samsung agrees to buy Modexus (formerly Modine) for about $14.5 billion, close mid-2027 (Wire, 9 Dec)."
     },
     {
-      "id": "prt-dayone",
-      "name": "Portugal",
-      "slug": "portugal",
-      "note": "DayOne plans €5 billion for a 440 MW campus at the former Pego coal plant, first phase 2029 (Wire, 8 Dec)."
+      "id": "are-khazna-200mw",
+      "name": "UAE",
+      "slug": "uae",
+      "note": "First 200 MW of the UAE-US AI Campus enters commissioning; Microsoft adds three Abu Dhabi Availability Zones for H2 2027 (Wire, 8 Dec)."
     },
     {
-      "id": "ind-adani-telangana",
-      "name": "India",
-      "slug": "india",
-      "note": "Adani plans about ₹1 trillion for 1.5 GW of data centres in Telangana over five years (Wire, 7 Dec)."
-    },
-    {
-      "id": "gbr-amc",
+      "id": "gbr-scotland-framework",
       "name": "United Kingdom",
       "slug": "united-kingdom",
-      "note": "Government commits £146.8 million to buy AI chips from Fractile, OLIX and Lumai (Wire, 7 Dec)."
+      "note": "Scotland's draft framework backs only 'green' large data centres; ministers call in live large applications pending a six-month consultation (Wire, 8 Dec)."
+    },
+    {
+      "id": "bra-cerebras",
+      "name": "Brazil",
+      "slug": "brazil",
+      "note": "Cerebras takes 32.5 MW at Scala's Tamboré campus, its first Brazil deployment (Wire, 7 Dec)."
+    },
+    {
+      "id": "deu-neuss",
+      "name": "Germany",
+      "slug": "germany",
+      "note": "Digital Realty buys a Neuss site for up to 264 MW, first capacity 2031 (Wire, 8 Dec)."
+    },
+    {
+      "id": "vnm-reech",
+      "name": "Vietnam",
+      "slug": "vietnam",
+      "note": "Reech signs heads of terms for a $2.8 billion, 260 MW AI data centre in Dong Nai; Viettel opens two data centres (Wire, 9 Dec)."
     }
   ],
   "silicon": [
@@ -49,10 +55,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -60,10 +66,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -71,10 +77,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print; node $64.56"
+      "note": "Confirm vs 8 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -82,10 +88,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print; node $115.04"
+      "note": "Confirm vs 8 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -93,10 +99,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -104,10 +110,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -115,10 +121,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -126,10 +132,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -137,10 +143,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -148,10 +154,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -159,10 +165,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -170,10 +176,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print"
+      "note": "Confirm vs 8 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -181,122 +187,117 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 7 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 8 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
       "id": "nvidia-10q",
-      "name": "Nvidia 10-Q by 9 December",
-      "note": "Watch for findings on the Taiwan shipment review, export-control violations and any customer or revenue disclosure."
+      "name": "Nvidia 10-Q due 9 December",
+      "note": "Not on EDGAR as of 07:54 PT. Watch the Taiwan shipment review, the board investigation of export control matters, material weaknesses and any revenue or customer disclosure."
     },
     {
       "id": "broadcom-dec9",
-      "name": "Broadcom results 9 December",
-      "note": "Guided Q4 AI semiconductor revenue of $21.7 billion; Hock Tan said at the TSMC Arizona groundbreaking he asked for more capacity. Oracle reports 14 December."
+      "name": "Broadcom results 9 December after the close",
+      "note": "Guided Q4 revenue of about $34.8 billion with $21.7 billion of AI semiconductor revenue; the Q1 FY27 AI guide is the number to watch against its roughly $115 billion FY27 target. Call 5:00 pm ET."
+    },
+    {
+      "id": "huang-hsci-dec10",
+      "name": "Huang before House Intelligence 10 December",
+      "note": "Closed-door hearing (Reuters); House vote on the defense bill with chip provisions could come this week."
+    },
+    {
+      "id": "ercot-dec10",
+      "name": "ERCOT data centre report 10 December",
+      "note": "Aggregated report due 10 December, PUC discussion 17 December; only 6 of 465 projects agreed to project-level disclosure."
     },
     {
       "id": "pjm-bra",
       "name": "PJM 2029/30 capacity auction",
-      "note": "Opens this week; the market monitor says data centre load could add $5 billion to $10 billion in capacity costs, and consumer advocates asked FERC to delay it."
-    },
-    {
-      "id": "ercot-dec10",
-      "name": "ERCOT data centre audit report 10 December",
-      "note": "Aggregated report due 10 December, PUC discussion 17 December; watch how many projects agree to project-level disclosure."
-    },
-    {
-      "id": "dma-cloud",
-      "name": "EU cloud gatekeeper compliance",
-      "note": "AWS and Azure have six months from 8 December to comply with DMA obligations; Reuters reports Amazon plans to challenge."
+      "note": "Bidding opened 9 December and closes 15 December; results after 4 pm ET on 22 December. Price cap $337.83/MW-day."
     },
     {
       "id": "lutnick-dec17",
       "name": "Lutnick before Senate Banking 17 December",
-      "note": "Commerce export-control enforcement on Megaspeed; Micron reports the same day."
+      "note": "Commerce export control enforcement after the Megaspeed indictment; Micron reports the same day, Oracle on 14 December."
     }
   ],
   "sources": [
     {
-      "name": "Reuters: Taiwan working with US to investigate transshipment of AI servers to China",
-      "url": "https://www.reuters.com/5f374b32b07b/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
-      "note": "Lead and Wire: Taiwan."
+      "name": "US DOJ: Three defendants charged in superseding indictment with conspiring to divert U.S. technology to China",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "note": "Lead and Wire: United States."
+    },
+    {
+      "name": "Reuters (via Investing.com): US House set to consider defense bill with new China chip restrictions",
+      "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+      "note": "Lead and Wire: United States (single-source)."
     },
     {
       "name": "SEC: Nvidia Form 12b-25 (NT 10-Q)",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "note": "Lead and watch."
+      "note": "Watch: 10-Q due 9 December."
     },
     {
-      "name": "CNBC: Vance says Huang hearing shows Congress should strengthen export controls",
-      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-      "note": "Lead context and watch."
+      "name": "Samsung Global Newsroom: Samsung Electronics to acquire Modexus Solutions",
+      "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "note": "Lead and Wire: South Korea."
     },
     {
-      "name": "CNBC (Reuters): SK Hynix drops $45 billion factory plan in upstate New York",
-      "url": "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html",
-      "note": "Lead and Wire: United States."
-    },
-    {
-      "name": "Nikkei Asia (Reuters): SK Hynix drops plans for $45bn chip factory in New York",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-drops-plans-for-45bn-chip-factory-in-new-york",
+      "name": "CNBC: Samsung shares fall after $14.5 billion Modexus buyout deal",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
       "note": "Wire corroboration."
     },
     {
-      "name": "Applied Digital: proposed $1.49 billion senior secured notes for Delta Forge 1",
-      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/167/applied-digital-announces-proposed-offering-of-1-49",
-      "note": "Lead and Wire: United States."
+      "name": "BBC: Number of large data centres in Scotland to be significantly limited",
+      "url": "https://www.bbc.com/news/articles/ckm2mp4rd49eo",
+      "note": "Lead and Wire: United Kingdom."
     },
     {
-      "name": "Investing.com: Data center firms return to junk-bond market with $6.7B in deals (Bloomberg report)",
-      "url": "https://www.investing.com/news/stock-market-news/data-center-firms-return-to-junkbond-market-with-67b-in-deals-5071599",
-      "note": "TeraWulf leg (single-source)."
+      "name": "Scottish Government: letter to the Climate Action Committee on the National Data Centre Framework",
+      "url": "https://www.parliament.scot/-/media/files/committees/session-7/climate-action-committee/correspondence/2026/inquiry-into-environmental-impacts-of-hyperscale-data-centres/20261208_mpf_nationalframework.pdf",
+      "note": "Primary for the Scotland item."
     },
     {
-      "name": "Prime Minister's Office of Japan: 11th Japan Growth Strategy Council",
-      "url": "https://www.kantei.go.jp/jp/105/actions/202612/08seichyou.html",
-      "note": "Lead and Wire: Japan."
+      "name": "Khazna: G42 completes major construction milestone at UAE-US AI Campus",
+      "url": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus/",
+      "note": "Lead and Wire: UAE."
     },
     {
-      "name": "Reuters: Japan targets 20 GW of new AI data centre capacity by 2035",
-      "url": "https://www.streetinsider.com/Reuters/Japan+targets+20+GW+of+new+AI+data+centre+capacity+by+2035+under+growth+plan/27447148.html",
-      "note": "Wire: Japan."
+      "name": "Microsoft: three new Availability Zones in the UAE",
+      "url": "https://news.microsoft.com/source/emea/2026/12/microsoft-strengthens-long-term-commitment-to-the-uae-with-three-new-availability-zones/",
+      "note": "Wire: UAE."
     },
     {
-      "name": "European Commission: Amazon and Microsoft cloud services designated under the DMA",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-      "note": "Lead and watch."
+      "name": "Cerebras and Scala: first AI inference deployment in Brazil",
+      "url": "https://www.cerebras.ai/press-release/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil",
+      "note": "Lead and Wire: Brazil."
     },
     {
-      "name": "Reuters: DayOne joins Portugal's data centre boom with $5.4 billion project",
-      "url": "https://www.streetinsider.com/Reuters/Singapores+DayOne+joins+Portugals+data+centre+boom+with+%245.4+billion+project/27447013.html",
-      "note": "Wire: Portugal."
+      "name": "Digital Realty: Rhine-Ruhr land acquisition in Neuss",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3416961/0/en/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus.html",
+      "note": "Wire: Germany."
     },
     {
-      "name": "WIRED: The Data Center Industry Promises It's Going to Do Better",
-      "url": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
-      "note": "Wire: United States."
+      "name": "Reuters (via DealStreetAsia): Dubai's Reech signs preliminary deal for $2.8 billion Vietnam AI data centre",
+      "url": "https://www.dealstreetasia.com/stories/dubai-reech-vietnam-ai-data-centre-503535",
+      "note": "Wire: Vietnam."
     },
     {
-      "name": "Texas Tribune: ERCOT wants data centers to publicly disclose project details",
-      "url": "https://www.texastribune.org/2026/12/03/texas-data-centers-water-electricty-noise-information/",
-      "note": "Wire: United States and watch."
-    },
-    {
-      "name": "Latitude Media: PJM's most awkward capacity auction yet",
-      "url": "https://www.latitudemedia.com/news/pjms-most-awkward-capacity-auction-yet/",
+      "name": "American Public Power Association: PJM capacity auction for 2029/2030 opens",
+      "url": "https://www.publicpower.org/periodical/article/pjm-capacity-auction-20292030-delivery-year-opens",
       "note": "Watch."
     },
     {
-      "name": "Chosun Ilbo: Big Tech scrambles for TSMC wafers",
-      "url": "https://www.chosun.com/english/industry-en/2026/12/07/WT6HRHSK7RAVPIBFVE4JWA2DBE/",
-      "note": "Context: TSMC says no more wafers to give out."
+      "name": "CoreWeave: pricing of a $3.0 billion equity offering",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-the-Pricing-of-a-3-0-Billion-Equity-Offering/",
+      "note": "Context: offering expected to close 9 December."
     },
     {
-      "name": "Lambda Cloud pricing (live re-read 8 Dec 2026)",
+      "name": "Lambda Cloud pricing (live re-read 9 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 confirm."
     },
@@ -323,7 +324,7 @@
     {
       "name": "AWS Capacity Blocks pricing",
       "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-      "note": "P6-B300 $16.146 and Vera Rubin NVL72 $28.93 confirm."
+      "note": "P6-B300 $16.146 and Vera Rubin NVL72 $28.93 confirm (read via fallback fetch); page says next price update January 2027."
     }
   ]
 }
