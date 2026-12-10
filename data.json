@@ -347,7 +347,7 @@
    "rf": 0.72,
    "rz": 59,
    "dl": 1,
-   "rw": "India: Adani Group plans about ₹1 trillion over five years for 1.5 GW of dat…"
+   "rw": "India: Resolven signs an MoU with Telangana for a 1,050 MW data centre backe…"
   },
   {
    "n": "Pakistan",
@@ -997,7 +997,7 @@
    "rf": 0.85,
    "rz": 66,
    "dl": 1,
-   "rw": "United States: DOJ unseals superseding indictment charging Shuwei 'Sam' Shao…"
+   "rw": "Taiwan: Nvidia's delayed 10-Q says fines over Taiwan deliveries of controlle…"
   },
   {
    "n": "Japan",
@@ -1147,7 +1147,7 @@
    "rf": 0.95,
    "rz": 59,
    "dl": 1,
-   "rw": "Taiwan: economy ministry joins US probe of AI server transshipment to China …"
+   "rw": "Taiwan: Nvidia's delayed 10-Q says fines over Taiwan deliveries of controlle…"
   },
   {
    "n": "Mongolia",
@@ -3395,9 +3395,9 @@
    "pue": "~1.1-1.25",
    "note": "Stargate Norway Narvik 230MW+; reservoir hydro; DC registration law filters loads",
    "rf": 1.0,
-   "rz": 49,
+   "rz": 56,
    "dl": 1,
-   "rw": "Norway: Agder county governor voids Sirdal's plan change for GreenScale's 30…"
+   "rw": "Norway: Nscale signs for the right to acquire the North Sea Energy Park data…"
   },
   {
    "n": "Iceland",
@@ -3647,7 +3647,7 @@
    "rf": 0.95,
    "rz": 79,
    "dl": 1,
-   "rw": "United Kingdom: Scotland's draft data centre framework only backs 'green' pr…"
+   "rw": "Norway: Nscale signs for the right to acquire the North Sea Energy Park data…"
   },
   {
    "n": "Ireland",
@@ -3795,9 +3795,9 @@
    "pue": "~1.2-1.4",
    "note": "FRA hub; nuclear phased out",
    "rf": 1.0,
-   "rz": 88,
+   "rz": 90,
    "dl": 1,
-   "rw": "Germany: Digital Realty buys a 65-acre former smelter site in Neuss for a ca…"
+   "rw": "Bulgaria: 'Titan', a 1.05 GW AI data centre at Stryama near Plovdiv, advance…"
   },
   {
    "n": "Spain",
@@ -3945,9 +3945,9 @@
    "pue": "~1.2-1.4",
    "note": "Larderello geothermal",
    "rf": 0.72,
-   "rz": 34,
-   "dl": 0,
-   "rw": "No live signals yet"
+   "rz": 40,
+   "dl": 1,
+   "rw": "Italy: Adriatic DC scales the first phase of its 1 GW Bari AI campus to a 50…"
   },
   {
    "n": "Greece",
@@ -4245,9 +4245,9 @@
    "pue": "~1.2-1.4",
    "note": "",
    "rf": 0.72,
-   "rz": 27,
-   "dl": 0,
-   "rw": "No live signals yet"
+   "rz": 34,
+   "dl": 1,
+   "rw": "Bulgaria: 'Titan', a 1.05 GW AI data centre at Stryama near Plovdiv, advance…"
   },
   {
    "n": "Serbia",
@@ -4647,7 +4647,7 @@
    "rf": 0.95,
    "rz": 71,
    "dl": 1,
-   "rw": "South Korea: Samsung agrees to buy US data centre cooling maker Modexus (for…"
+   "rw": "Taiwan: Nvidia's delayed 10-Q says fines over Taiwan deliveries of controlle…"
   },
   {
    "n": "Canada",
