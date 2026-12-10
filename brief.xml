@@ -2,104 +2,104 @@
 <rss version="2.0"><channel>
   <title>The daily tape · compute.world</title>
   <link>https://compute.world/brief</link>
-  <description>Export control enforcement moved into court. A superseding indictment unsealed in New York on 8 December charges Chinese businessman Shuwei &#x27;Sam&#x27; Shao with conspiring with a US server maker&#x27;s co-founder to divert Nvidia GPU servers to China for Singapore&#x27;s Megaspeed and its customers; prosecutors say they have seen no evidence Nvidia was complicit. The same day, House defense bill text would give Congress power over advanced chip exports, require chip tracking and fold in a softened MATCH Act (Reuters), with a House vote possible this week, Jensen Huang due before House Intelligence on 10 December and Nvidia&#x27;s delayed 10-Q due today. Capital is reaching past the chip: Samsung agreed to buy US cooling maker Modexus for about $14.5 billion, its largest deal, while Scotland said it will back only &#x27;green&#x27; large data centres and called in every live large application. Delivery continued elsewhere: Khazna put the first 200 MW of the UAE-US AI Campus into commissioning and Cerebras took 32.5 MW in São Paulo. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a third session.</description>
+  <description>Demand and financing split on the same day. Broadcom reported $22.3 billion of AI semiconductor revenue for its fiscal fourth quarter, guided $26.0 billion for the next and raised its FY2027 AI guide to $125 billion, while Nscale began ramping down work at its Monarch campus in West Virginia, built for Anthropic, because project financing is not secured; it expects to close in the first quarter of 2027. Nvidia&#x27;s delayed 10-Q, filed on 9 December, says fines over Taiwan deliveries of controlled products to one customer are &#x27;reasonably possible and could be material&#x27;, and lists $32 billion of neocloud cloud service commitments that only take effect if partners secure financing and deliver capacity. Taiwan&#x27;s economy ministry says it is in contact with Nvidia, and Jensen Huang faces a closed House Intelligence hearing today. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a fourth session.</description>
   <language>en</language>
   <item>
-    <title>Compute brief - 9 December 2026</title>
+    <title>Compute brief - 10 December 2026</title>
     <link>https://compute.world/brief</link>
-    <guid isPermaLink="true">https://compute.world/brief#2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Export control enforcement moved into court. A superseding indictment unsealed in New York on 8 December charges Chinese businessman Shuwei &#x27;Sam&#x27; Shao with conspiring with a US server maker&#x27;s co-founder to divert Nvidia GPU servers to China for Singapore&#x27;s Megaspeed and its customers; prosecutors say they have seen no evidence Nvidia was complicit. The same day, House defense bill text would give Congress power over advanced chip exports, require chip tracking and fold in a softened MATCH Act (Reuters), with a House vote possible this week, Jensen Huang due before House Intelligence on 10 December and Nvidia&#x27;s delayed 10-Q due today. Capital is reaching past the chip: Samsung agreed to buy US cooling maker Modexus for about $14.5 billion, its largest deal, while Scotland said it will back only &#x27;green&#x27; large data centres and called in every live large application. Delivery continued elsewhere: Khazna put the first 200 MW of the UAE-US AI Campus into commissioning and Cerebras took 32.5 MW in São Paulo. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a third session. Countries: United States: DOJ superseding indictment charges Shuwei Shao over Nvidia server diversion for Megaspeed; House defense bill text adds congressional power over chip exports, chip tracking and the MATCH Act (single-source, Reuters) (Wire, 8 Dec). South Korea: Samsung agrees to buy Modexus (formerly Modine) for about $14.5 billion, close mid-2027 (Wire, 9 Dec). UAE: First 200 MW of the UAE-US AI Campus enters commissioning; Microsoft adds three Abu Dhabi Availability Zones for H2 2027 (Wire, 8 Dec). United Kingdom: Scotland&#x27;s draft framework backs only &#x27;green&#x27; large data centres; ministers call in live large applications pending a six-month consultation (Wire, 8 Dec). Brazil: Cerebras takes 32.5 MW at Scala&#x27;s Tamboré campus, its first Brazil deployment (Wire, 7 Dec). Germany: Digital Realty buys a Neuss site for up to 264 MW, first capacity 2031 (Wire, 8 Dec). Vietnam: Reech signs heads of terms for a $2.8 billion, 260 MW AI data centre in Dong Nai; Viettel opens two data centres (Wire, 9 Dec).</description>
+    <guid isPermaLink="true">https://compute.world/brief#2026-12-10</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Demand and financing split on the same day. Broadcom reported $22.3 billion of AI semiconductor revenue for its fiscal fourth quarter, guided $26.0 billion for the next and raised its FY2027 AI guide to $125 billion, while Nscale began ramping down work at its Monarch campus in West Virginia, built for Anthropic, because project financing is not secured; it expects to close in the first quarter of 2027. Nvidia&#x27;s delayed 10-Q, filed on 9 December, says fines over Taiwan deliveries of controlled products to one customer are &#x27;reasonably possible and could be material&#x27;, and lists $32 billion of neocloud cloud service commitments that only take effect if partners secure financing and deliver capacity. Taiwan&#x27;s economy ministry says it is in contact with Nvidia, and Jensen Huang faces a closed House Intelligence hearing today. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a fourth session. Countries: Taiwan: Nvidia 10-Q: review of Taiwan deliveries of controlled products to one customer, fines &#x27;reasonably possible and could be material&#x27;; Taiwan-headquartered customers $30.3 billion of $115.8 billion quarterly revenue; economy ministry in contact with Nvidia (Wire, 9 Dec). United States: Nscale pauses Monarch construction in West Virginia pending financing, expected Q1 2027; Broadcom raises FY2027 AI revenue guide to $125 billion (Wire, 9 Dec). Belgium: Wallonia refuses Google&#x27;s revised Écaussinnes plan after power need rose from 62 MW to 160 MW; 20 days to appeal (Wire, 8 Dec). India: Resolven signs a 1,050 MW data centre MoU with Telangana (Wire, 9 Dec). Bulgaria: 1.05 GW &#x27;Titan&#x27; AI data centre near Plovdiv advances; Brinell Compute to take over the project company (single-source, Capital.bg) (Wire, 10 Dec). Norway: Nscale signs for the right to acquire the North Sea Energy Park project in Bjerkreim, up to 360 MW (single-source, DCD) (Wire, 10 Dec). Italy: Adriatic DC says the first phase of its 1 GW Bari campus now has a 500 MW Terna connection; construction targeted Q3 2027 (single-source, DCD) (Wire, 9 Dec).</description>
   </item>
   <item>
     <title>H100 SXM · $4.59 on-demand</title>
     <link>https://compute.world/brief#lambda-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/lambda-h100-od</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 SXM: display $4.59 on-demand at Lambda as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/lambda-h100-od</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 SXM: display $4.59 on-demand at Lambda as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>B200 SXM6 · $7.69 on-demand</title>
     <link>https://compute.world/brief#lambda-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/lambda-b200-od</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/lambda-b200-od</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>H100 HGX · $8.07 on-demand</title>
     <link>https://compute.world/brief#coreweave-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/coreweave-h100-od</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 09 Dec 2026. Confirm vs 8 Dec print; node $64.56</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/coreweave-h100-od</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 10 Dec 2026. Confirm vs 9 Dec print; node $64.56</description>
   </item>
   <item>
     <title>B200 HGX · $14.38 on-demand</title>
     <link>https://compute.world/brief#coreweave-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/coreweave-b200-od</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 09 Dec 2026. Confirm vs 8 Dec print; node $115.04</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/coreweave-b200-od</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 10 Dec 2026. Confirm vs 9 Dec print; node $115.04</description>
   </item>
   <item>
     <title>H100 HGX · $4.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/crusoe-h100-od</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/crusoe-h100-od</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>H200 HGX · $5.40 on-demand</title>
     <link>https://compute.world/brief#crusoe-h200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/crusoe-h200-od</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/crusoe-h200-od</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>B200 HGX · $8.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/crusoe-b200-od</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/crusoe-b200-od</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $9.90 on-demand</title>
     <link>https://compute.world/brief#crusoe-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/crusoe-b300-od</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/crusoe-b300-od</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $6.17 spot</title>
     <link>https://compute.world/brief#do-b300-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/do-b300-spot</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/do-b300-spot</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>MI355X · $4.50 spot</title>
     <link>https://compute.world/brief#do-mi355x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/do-mi355x-spot</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI355X: display $4.50 spot at DigitalOcean as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/do-mi355x-spot</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI355X: display $4.50 spot at DigitalOcean as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>MI350X · $3.00 spot</title>
     <link>https://compute.world/brief#do-mi350x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/do-mi350x-spot</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI350X: display $3.00 spot at DigitalOcean as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/do-mi350x-spot</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI350X: display $3.00 spot at DigitalOcean as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $16.146 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-b300</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/aws-cb-b300</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 09 Dec 2026. Confirm vs 8 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/aws-cb-b300</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 10 Dec 2026. Confirm vs 9 Dec print</description>
   </item>
   <item>
     <title>Vera Rubin NVL72 · $28.93 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-vera-rubin</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-09/aws-cb-vera-rubin</guid>
-    <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 09 Dec 2026. Confirm vs 8 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-10/aws-cb-vera-rubin</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 10 Dec 2026. Confirm vs 9 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
   </item>
 </channel></rss>
