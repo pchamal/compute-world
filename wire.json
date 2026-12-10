@@ -1,6 +1,174 @@
 {
   "items": [
     {
+      "id": "taiwan-nvidia-10q-reviews-taiwan-deliveries-one-customer-fines-reasonably-possible-could-be-material-moea-in-contact-2026-12-09",
+      "date": "2026-12-09",
+      "title": "Taiwan: Nvidia's delayed 10-Q says fines over Taiwan deliveries of controlled products to one customer are 'reasonably possible and could be material'; economy ministry says it is in contact with Nvidia",
+      "summary": "Nvidia filed its delayed Form 10-Q for the quarter ended 25 October on 9 December (EDGAR acceptance 4:41 pm ET). It says it continues to review certain Taiwan deliveries of controlled products involving one customer, will self-report any violation, and believes potential fines and penalties are 'reasonably possible and could be material'; it cannot yet estimate a loss or range. The filing reports quarterly revenue of $115.8 billion, of which Taiwan-headquartered customers were $30.3 billion and China including Hong Kong $11.05 billion, says Nvidia is no longer shipping H200 into China and is not pursuing licences for a successor, discloses material weaknesses in internal control, and lists $32 billion of neocloud cloud service commitments that take effect only if partners secure financing and deliver capacity. Taiwan's economy ministry said on 10 December it is in contact with Nvidia and that a preliminary assessment suggests the case may relate to reports of Taiwanese AI servers transshipped to China via a third location (Reuters). Nvidia did not name the customer; media reports have identified Gigabyte, whose chairman said on 10 December the company follows export rules and its contracts bar transshipment, and Gigabyte said it had received no notice from Nvidia. Country conversion: Taiwan's server channel is now named in a US filing as a potential penalty source, with the size not estimable.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "NVIDIA Form 10-Q, 9 Dec 2026; Reuters, 10 Dec 2026; Focus Taiwan (CNA), 10 Dec 2026; Bloomberg Law, 10 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "TWN",
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇹🇼",
+      "tags": [
+        "Export controls",
+        "Silicon",
+        "Servers"
+      ],
+      "score": 38
+    },
+    {
+      "id": "usa-nscale-pauses-monarch-west-virginia-anthropic-campus-construction-financing-q1-2027-anyscale-deal-scrapped-2026-12-09",
+      "date": "2026-12-09",
+      "title": "United States: Nscale begins a managed ramp-down at its Monarch campus in West Virginia, built for Anthropic, until project financing closes, expected Q1 2027; Anyscale deal scrapped",
+      "summary": "Nscale said late on 9 December it is beginning a managed ramp-down of work at the Monarch Compute Campus in Mason County, West Virginia, with work expected to temporarily pause while it addresses project financing; it said full financing is not yet secured, current market conditions are causing it to take more time, and construction will resume after financing closes, expected in the first quarter of 2027. Reuters says the campus carries more than $69 billion of planned capital investment and is central to Nscale's $45 billion compute deal with Anthropic; DCD says the 2,250-acre site has potential for up to 8 GW with a 2 GW first phase targeted for the first half of 2028. The same day Nscale and Anyscale ended their $1.65 billion all-stock acquisition in favour of a partnership. Reuters reports CoreWeave, Nebius and Iren shares fell 3% to 4% on 10 December and Aker 5%. Country conversion: the largest announced US neocloud campus for a frontier lab has stopped converting to capacity pending financing.",
+      "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953",
+      "source": "Nscale statement, 9 Dec 2026; Reuters, 9-10 Dec 2026; Bloomberg, 10 Dec 2026; DCD, 10 Dec 2026; WV MetroNews, 9 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "GBR"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Neocloud",
+        "Stall",
+        "Capital",
+        "Build"
+      ],
+      "score": 34
+    },
+    {
+      "id": "usa-broadcom-q4-fy26-ai-semis-22-3bn-q1-guide-26bn-fy27-ai-guide-raised-to-125bn-2026-12-09",
+      "date": "2026-12-09",
+      "title": "United States: Broadcom reports $22.3 billion of Q4 AI semiconductor revenue, guides $26.0 billion for Q1 and raises its FY2027 AI revenue guide to $125 billion",
+      "summary": "Broadcom reported on 9 December fourth-quarter revenue of $35.4 billion for the quarter ended 1 November, up 97% year on year, with AI semiconductor revenue of $22.3 billion, up 245%, above its own $21.7 billion guide; custom accelerator (XPU) revenue grew 270% and was about 75% of AI revenue (earnings call). It guided first-quarter FY2027 revenue of about $38.7 billion and AI semiconductor revenue of $26.0 billion, and on the call Hock Tan raised the FY2027 AI revenue guide to $125 billion from $115 billion. Country conversion: custom silicon demand for US hyperscalers and labs is still accelerating, the opposite read to the neocloud financing strain the same week.",
+      "url": "https://www.broadcom.com/company/news/financial-releases/64871",
+      "source": "Broadcom press release, 9 Dec 2026; Broadcom Q4 FY26 earnings call (Investing.com transcript), 9 Dec 2026; CNBC, 9 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Silicon",
+        "Demand",
+        "Hyperscaler"
+      ],
+      "score": 30
+    },
+    {
+      "id": "belgium-wallonia-refuses-google-ecaussinnes-feluy-revised-single-building-62-to-160mw-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Belgium: Wallonia refuses Google's revised Écaussinnes (Feluy) data centre permit after power need rose from 62 MW to 160 MW, the second Walloon setback in two weeks",
+      "summary": "Wallonia's planning officials refused on 8 December, and notified Google on 9 December, an application by Google's Belgian subsidiary to replace three data centre buildings permitted in 2024 at the Feluy business park in Écaussinnes with a single building (Brussels Times/Belga, AFP, Euronews). The region said the revision would seal 13 of 21 hectares and raise required power from 62 MW to 160 MW, and asked Google for a comprehensive plan for all its Walloon sites; Sudinfo reports the existing permit for three smaller buildings remains valid. Google has 20 days to appeal to the regional planning minister. It follows the halt of Google's Farciennes construction in late November, with a court hearing due in January. Country conversion: Wallonia is now gating Google's capacity growth site by site rather than approving MW increases mid-application.",
+      "url": "https://www.brusselstimes.com/belgium/2442802/wallonia-rejects-building-permit-google-data-centre-hainaut/",
+      "source": "Brussels Times (Belga), 9 Dec 2026; AFP, 9 Dec 2026; Euronews, 9 Dec 2026; RTBF, 9 Dec 2026; Sudinfo, 9 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "BEL",
+        "USA"
+      ],
+      "flags": "🇧🇪",
+      "tags": [
+        "Policy",
+        "Stall",
+        "Hyperscaler",
+        "Planning"
+      ],
+      "score": 28
+    },
+    {
+      "id": "india-resolven-1050mw-data-centre-mou-telangana-ctu-connected-renewables-2026-12-09",
+      "date": "2026-12-09",
+      "title": "India: Resolven signs an MoU with Telangana for a 1,050 MW data centre backed by CTU-connected renewable power",
+      "summary": "Renewable developer Resolven said on 9 December it signed a memorandum of understanding with the Government of Telangana to develop a data centre targeting 1,050 MW of IT capacity, with power from CTU-connected renewable energy (Energetica India, ETDatacenters, w.media). No investment figure, site, tenant or schedule was confirmed in the reports reviewed. Telangana is targeting 5 GW of data centre capacity. Country conversion: another gigawatt-scale MoU in Telangana; MoUs are non-binding and conversion depends on land, grid and anchor tenants.",
+      "url": "https://w.media/resolven-targets-1-05-gw-with-first-data-center-in-telangana/",
+      "source": "Energetica India, 9 Dec 2026; ETDatacenters, 10 Dec 2026; w.media, 10 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "IND"
+      ],
+      "flags": "🇮🇳",
+      "tags": [
+        "Build",
+        "Energy",
+        "Policy"
+      ],
+      "score": 22
+    },
+    {
+      "id": "bulgaria-titan-1-05gw-ai-data-centre-stryama-plovdiv-brinell-compute-to-acquire-project-company-2026-12-10",
+      "date": "2026-12-10",
+      "title": "Bulgaria: 'Titan', a 1.05 GW AI data centre at Stryama near Plovdiv, advances as Germany's Brinell Compute prepares to take over the project company",
+      "summary": "Capital.bg reported on 10 December that an investment notice for the 1.05 GW 'Titan' AI data centre at Stryama, Rakovski municipality, near Plovdiv was filed by Industrial Zone Stryama, ultimately owned by Sienit Holding (developer of the Trakia Economic Zone), and that Germany's Brinell Compute is expected to take ownership within weeks; the government signed a memorandum of intent with Brinell in January. Capital cites the grid operator ESO's chief executive saying data centre connection requests in Bulgaria now total about 15 GW, roughly twice the country's power demand. Financing, grid connection and construction start are not publicly documented (SeeNews, TWN). Caveat: single outlet's reporting, picked up by SeeNews and bTV. Country conversion: Bulgaria's first gigawatt-scale AI site is moving through permitting, but without disclosed capital or power.",
+      "url": "https://www.capital.bg/biznes/energetika/2026/12/10/4990241_purva_gigafabrika_za_ai_v_bulgariia_proektut_titan_do/",
+      "source": "Capital.bg, 10 Dec 2026; SeeNews, 10 Dec 2026; bTV, 10 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "BGR",
+        "DEU"
+      ],
+      "flags": "🇧🇬",
+      "tags": [
+        "Build",
+        "Grid",
+        "Planning"
+      ],
+      "score": 20
+    },
+    {
+      "id": "norway-nscale-right-to-acquire-north-sea-energy-park-bjerkreim-up-to-360mw-2026-12-10",
+      "date": "2026-12-10",
+      "title": "Norway: Nscale signs for the right to acquire the North Sea Energy Park data centre project in Bjerkreim, up to 360 MW",
+      "summary": "DCD reported on 10 December, citing Rogaland county, that Nscale signed an agreement giving it the right to acquire the North Sea Energy Park project in Bjerkreim, owned by Hetlandsskogen, Dalane Energi and the municipality, planned for a campus of up to 360 MW on 264 hectares zoned for data centres and energy-intensive industry; the project is in the grid connection queue and no timeline was given. It lands the same week Nscale paused its West Virginia campus for financing. Country conversion: an option on Norwegian capacity, not a commitment; grid queue position is the gating item.",
+      "url": "https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway/",
+      "source": "DCD, 10 Dec 2026, citing Rogaland county",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "NOR",
+        "GBR"
+      ],
+      "flags": "🇳🇴",
+      "tags": [
+        "Neocloud",
+        "Build",
+        "Grid"
+      ],
+      "score": 20
+    },
+    {
+      "id": "italy-adriatic-dc-1gw-bari-puglia-first-phase-grid-raised-to-500mw-terna-construction-q3-2027-2026-12-09",
+      "date": "2026-12-09",
+      "title": "Italy: Adriatic DC scales the first phase of its 1 GW Bari AI campus to a 500 MW grid connection it says is secured with Terna, construction targeted for Q3 2027",
+      "summary": "Adriatic DC told DCD on 9 December that its 1 GW AI campus on the 22-hectare former Manifattura Tabacchi site in Bari, Puglia, designed on Nvidia's DSX reference, has had its first-phase grid connection scaled from 200 MW to 500 MW, secured with Terna, with a further link to an existing 800 MW gas plant nearby for bridge and backup power. It applied in August for a single authorisation under Italy's Special Economic Zone fast track and plans to start construction in Q3 2027, subject to permission and anchor customers; the roughly EUR 2 billion figure covers the full campus and no capital is committed. Caveat: developer claims, single outlet. Country conversion: southern Italy gets a grid-backed AI site, but it remains tenant-dependent.",
+      "url": "https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy/",
+      "source": "DCD, 9 Dec 2026, citing Adriatic DC",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "ITA"
+      ],
+      "flags": "🇮🇹",
+      "tags": [
+        "Build",
+        "Grid",
+        "Energy"
+      ],
+      "score": 20
+    },
+    {
       "id": "usa-doj-superseding-indictment-shao-megaspeed-nvidia-server-diversion-china-liaw-chang-2026-12-08",
       "date": "2026-12-08",
       "title": "United States: DOJ unseals superseding indictment charging Shuwei 'Sam' Shao with diverting Nvidia GPU servers to China on behalf of Megaspeed",
@@ -6783,6 +6951,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-09",
-  "note": "Wire refresh 2026-12-09: added usa-doj-superseding-indictment-shao-megaspeed-nvidia-server-diversion-china-liaw-chang-2026-12-08, usa-house-ndaa-text-chip-export-congress-oversight-chip-tracking-match-act-remote-access-licence-2026-12-08, south-korea-samsung-to-buy-modexus-modine-14-5bn-ai-data-centre-cooling-largest-korean-overseas-deal-2026-12-09, uae-khazna-completes-first-200mw-uae-us-ai-campus-commissioning-microsoft-three-new-abu-dhabi-availability-zones-2026-12-08, uk-scotland-national-data-centre-framework-green-definition-ministers-call-in-large-applications-2026-12-08, brazil-cerebras-32-5mw-scala-tambore-sao-paulo-first-brazil-inference-deployment-2026-12-07, germany-digital-realty-buys-65-acre-speira-neuss-site-up-to-264mw-campus-first-capacity-2031-2026-12-08, vietnam-reech-heads-of-terms-260mw-2-8bn-ai-data-centre-kn-industrial-city-dong-nai-viettel-opens-two-2026-12-09. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a third session (AWS page read via fallback fetch)."
+  "updated": "2026-12-10",
+  "note": "Wire refresh 2026-12-10: added taiwan-nvidia-10q-reviews-taiwan-deliveries-one-customer-fines-reasonably-possible-could-be-material-moea-in-contact-2026-12-09, usa-nscale-pauses-monarch-west-virginia-anthropic-campus-construction-financing-q1-2027-anyscale-deal-scrapped-2026-12-09, usa-broadcom-q4-fy26-ai-semis-22-3bn-q1-guide-26bn-fy27-ai-guide-raised-to-125bn-2026-12-09, belgium-wallonia-refuses-google-ecaussinnes-feluy-revised-single-building-62-to-160mw-2026-12-08, india-resolven-1050mw-data-centre-mou-telangana-ctu-connected-renewables-2026-12-09, bulgaria-titan-1-05gw-ai-data-centre-stryama-plovdiv-brinell-compute-to-acquire-project-company-2026-12-10, norway-nscale-right-to-acquire-north-sea-energy-park-bjerkreim-up-to-360mw-2026-12-10, italy-adriatic-dc-1gw-bari-puglia-first-phase-grid-raised-to-500mw-terna-construction-q3-2027-2026-12-09. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a fourth session."
 }
