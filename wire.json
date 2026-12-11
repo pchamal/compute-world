@@ -1,6 +1,129 @@
 {
   "items": [
     {
+      "id": "usa-ercot-batch-zero-234-of-252-large-loads-qualify-18-projects-11gw-out-rowan-pauses-400mw-temple-2026-12-10",
+      "date": "2026-12-10",
+      "title": "United States: ERCOT's Batch Zero audit clears 234 of 252 large loads (155.6 GW) and drops 18 projects (about 11.2 GW); Rowan pauses its 400 MW Temple, Texas campus",
+      "summary": "ERCOT published its Batch Zero Eligibility Verification Report on 10 December, ordered after Governor Abbott's 3 August letter, finding that 234 of 252 proposed large-load facilities (155,555 MW of 166,798 MW) met the criteria for their selected interconnection paths; the other 18, about 11,243 MW by the reported totals, are disqualified from Batch Zero. ERCOT did not name them. It also published a Data Center State and Community Impact Report built on responses from developers of more than 400 data centre and crypto-mining sites. The same day Rowan Digital Infrastructure chief executive Charley Daitch told Bloomberg it is pausing work on Project Stampede, a 400 MW data centre in Temple, Texas, until the PUC reviews a complaint Rowan filed about the process; Bloomberg calls it the second major US campus pause after Nscale's in West Virginia. Country conversion: Texas is now sorting its queue, and roughly 7% of requested Batch Zero load has lost its path to the grid.",
+      "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+      "source": "ERCOT news release, 10 Dec 2026; Bloomberg News (via Bloomberg Law), 10-11 Dec 2026; Tom's Hardware, 11 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Grid",
+        "Build",
+        "Policy"
+      ],
+      "score": 34
+    },
+    {
+      "id": "usa-house-rejects-ndaa-rule-197-224-match-act-ai-overwatch-chip-security-act-provisions-stall-2026-12-10",
+      "date": "2026-12-10",
+      "title": "United States: House rejects the rule for the NDAA 197-224, stalling the MATCH Act, AI Overwatch Act and Chip Security Act chip export provisions",
+      "summary": "The House voted 197-224 on 10 December against H.Res. 1691, the rule to bring up the National Defense Authorization Act (Roll Call 351); The Hill reports a group of conservative Republicans blocked it along with the FISA Section 702 reauthorisation. The NDAA carries language from the MATCH Act, the AI Overwatch Act and the Chip Security Act, which would add export restrictions on AI chips, chipmaking equipment and remote access to compute (CNBC). The House could rework and retry the bill or take up a Senate version, but this Congress ends on 3 January. Country conversion: the statutory tightening of US chip exports that looked likely after the Megaspeed indictment is now uncertain for 2026.",
+      "url": "https://clerk.house.gov/evs/2026/roll351",
+      "source": "House Clerk Roll Call 351, 10 Dec 2026; CNBC, 10 Dec 2026; The Hill, 10 Dec 2026; Politico, 10 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Policy",
+        "Silicon"
+      ],
+      "score": 28
+    },
+    {
+      "id": "usa-nvidia-huang-hsci-to-retain-ownership-of-systems-for-regional-cloud-providers-end-to-end-compliance-2026-12-10",
+      "date": "2026-12-10",
+      "title": "United States: Huang tells House Intelligence Nvidia will keep ownership of its newest systems supplied to regional cloud providers, with inspections, location tracking and end-user disclosure",
+      "summary": "In his prepared statement for a closed House Intelligence Committee hearing on 10 December, Jensen Huang said that for regional (overseas) cloud providers Nvidia plans an 'end-to-end compliance business model': rather than selling chips to equipment makers, it would supply complete integrated systems and 'retain ownership of them for their entire useful life', with periodic physical inspections, fleet intelligence to verify each system's location, mandatory disclosure of end users, required Commerce licences before access, and intelligence sharing with the US government (Axios). He said 'a cloud provider cannot resell systems it does not own.' After the two-and-a-half-hour session Rep. Jim Himes called the affair a 'counterintelligence catastrophe' and Republicans Dan Crenshaw and Pat Fallon said their concerns remain (NPR). Caveat: the model is a stated plan; no terms, timing or financial treatment were given. Country conversion: Nvidia's offshore channel would shift from sales to Nvidia-owned leases, putting more of the overseas build on Nvidia's balance sheet.",
+      "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+      "source": "Axios, 10 Dec 2026 (prepared statement); NPR, 10 Dec 2026; The Guardian, 10 Dec 2026; CBS News, 10 Dec 2026",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA",
+        "SGP",
+        "CHN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Silicon",
+        "Neocloud"
+      ],
+      "score": 32
+    },
+    {
+      "id": "taiwan-tsmc-november-revenue-nt561-91bn-up-63-5pct-yoy-down-4-3pct-mom-ytd-nt5-05tn-2026-12-10",
+      "date": "2026-12-10",
+      "title": "Taiwan: TSMC November revenue NT$561.91 billion, up 63.5% year on year and down 4.3% from October's record",
+      "summary": "TSMC reported on 10 December consolidated November revenue of about NT$561.91 billion, down 4.3% from October and up 63.5% from November 2025; January to November revenue was NT$5,047.52 billion, up 45.3%. Focus Taiwan puts November at about US$17 billion and October's record at NT$586.89 billion. Country conversion: Taiwan's foundry output for AI customers is still compounding even as US neocloud campuses pause on financing and grid access.",
+      "url": "https://pr.tsmc.com/english/news/3361",
+      "source": "TSMC monthly revenue report, 10 Dec 2026; Focus Taiwan (CNA), 10 Dec 2026; Reuters, 10 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "TWN"
+      ],
+      "flags": "🇹🇼",
+      "tags": [
+        "Silicon",
+        "Foundry",
+        "Demand"
+      ],
+      "score": 26
+    },
+    {
+      "id": "australia-nsw-finalises-mandatory-new-renewables-matching-for-data-centres-15mw-plus-pay-own-network-upgrades-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Australia: New South Wales finalises rules making large data centres contract new renewables and storage and pay for their own network upgrades",
+      "summary": "The NSW Government announced on 11 December that it is making it mandatory for data centres to secure new renewable energy and pay for the network upgrades they need. DCD reports the rules apply to facilities of 15 MW or more drawing at least 5 MW from the grid; annual demand must be matched with new renewable and firming assets in the NSW market region, including at least 40% from wind and 25% from battery storage, under contracts of at least ten years signed before energisation, with the assets operational by the fourth year of commercial operation. Certificates from existing projects do not count, and sites must cut demand during grid stress. Country conversion: Australia's largest data centre state now prices new generation into every large build.",
+      "url": "https://www.nsw.gov.au/ministerial-releases/data-centre-reforms-finalised",
+      "source": "NSW Government ministerial release, 11 Dec 2026; DCD, 11 Dec 2026; AAP, 11 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "AUS"
+      ],
+      "flags": "🇦🇺",
+      "tags": [
+        "Energy",
+        "Grid",
+        "Policy"
+      ],
+      "score": 26
+    },
+    {
+      "id": "finland-government-bill-he-354-2026-grid-connection-priority-procedure-four-groups-data-centres-2026-12-10",
+      "date": "2026-12-10",
+      "title": "Finland: Government sends Parliament a bill (HE 354/2026) to ration congested grid connections through a four-group priority procedure aimed at large loads such as data centres",
+      "summary": "Finland's Ministry of Economic Affairs and Employment submitted HE 354/2026 to Parliament on 10 December, amending the Electricity Market Act so network operators must rank requests to connect consumption and storage to the transmission grid or high-voltage distribution network into four priority groups by purpose and power drawn. Critical functions, small sites and storage paired with renewables or EV charging get reserved capacity; large consumers in congested areas can move up by committing to new flexible generation, covering part of their demand with new generation, or extending an existing plant's life. Power plants and most households are outside scope, and the bill does not remove the right to connect (Baltic Wind). Country conversion: a Nordic data centre hub moves from first-come queues to rationed grid access.",
+      "url": "https://tem.fi/en/priority-procedure-for-electricity-network-connections",
+      "source": "Ministry of Economic Affairs and Employment of Finland, 10 Dec 2026; Parliament of Finland HE 354/2026 vp; Baltic Wind, 10 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "FIN"
+      ],
+      "flags": "🇫🇮",
+      "tags": [
+        "Grid",
+        "Policy",
+        "Energy"
+      ],
+      "score": 22
+    },
+    {
       "id": "taiwan-nvidia-10q-reviews-taiwan-deliveries-one-customer-fines-reasonably-possible-could-be-material-moea-in-contact-2026-12-09",
       "date": "2026-12-09",
       "title": "Taiwan: Nvidia's delayed 10-Q says fines over Taiwan deliveries of controlled products to one customer are 'reasonably possible and could be material'; economy ministry says it is in contact with Nvidia",
@@ -6951,6 +7074,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-10",
-  "note": "Wire refresh 2026-12-10: added taiwan-nvidia-10q-reviews-taiwan-deliveries-one-customer-fines-reasonably-possible-could-be-material-moea-in-contact-2026-12-09, usa-nscale-pauses-monarch-west-virginia-anthropic-campus-construction-financing-q1-2027-anyscale-deal-scrapped-2026-12-09, usa-broadcom-q4-fy26-ai-semis-22-3bn-q1-guide-26bn-fy27-ai-guide-raised-to-125bn-2026-12-09, belgium-wallonia-refuses-google-ecaussinnes-feluy-revised-single-building-62-to-160mw-2026-12-08, india-resolven-1050mw-data-centre-mou-telangana-ctu-connected-renewables-2026-12-09, bulgaria-titan-1-05gw-ai-data-centre-stryama-plovdiv-brinell-compute-to-acquire-project-company-2026-12-10, norway-nscale-right-to-acquire-north-sea-energy-park-bjerkreim-up-to-360mw-2026-12-10, italy-adriatic-dc-1gw-bari-puglia-first-phase-grid-raised-to-500mw-terna-construction-q3-2027-2026-12-09. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a fourth session."
+  "updated": "2026-12-11",
+  "note": "Wire refresh 2026-12-11: added usa-ercot-batch-zero-234-of-252-large-loads-qualify-18-projects-11gw-out-rowan-pauses-400mw-temple-2026-12-10, usa-house-rejects-ndaa-rule-197-224-match-act-ai-overwatch-chip-security-act-provisions-stall-2026-12-10, usa-nvidia-huang-hsci-to-retain-ownership-of-systems-for-regional-cloud-providers-end-to-end-compliance-2026-12-10, taiwan-tsmc-november-revenue-nt561-91bn-up-63-5pct-yoy-down-4-3pct-mom-ytd-nt5-05tn-2026-12-10, australia-nsw-finalises-mandatory-new-renewables-matching-for-data-centres-15mw-plus-pay-own-network-upgrades-2026-12-11, finland-government-bill-he-354-2026-grid-connection-priority-procedure-four-groups-data-centres-2026-12-10. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a fifth session."
 }
