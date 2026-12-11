@@ -2,104 +2,104 @@
 <rss version="2.0"><channel>
   <title>The daily tape · compute.world</title>
   <link>https://compute.world/brief</link>
-  <description>Demand and financing split on the same day. Broadcom reported $22.3 billion of AI semiconductor revenue for its fiscal fourth quarter, guided $26.0 billion for the next and raised its FY2027 AI guide to $125 billion, while Nscale began ramping down work at its Monarch campus in West Virginia, built for Anthropic, because project financing is not secured; it expects to close in the first quarter of 2027. Nvidia&#x27;s delayed 10-Q, filed on 9 December, says fines over Taiwan deliveries of controlled products to one customer are &#x27;reasonably possible and could be material&#x27;, and lists $32 billion of neocloud cloud service commitments that only take effect if partners secure financing and deliver capacity. Taiwan&#x27;s economy ministry says it is in contact with Nvidia, and Jensen Huang faces a closed House Intelligence hearing today. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a fourth session.</description>
+  <description>The gate on US capacity is now paperwork and power, not chips. ERCOT&#x27;s Batch Zero audit, published on 10 December, cleared 234 of 252 proposed large loads (155,555 MW) and disqualified 18 others, about 11.2 GW by its own totals; the same day Rowan paused its 400 MW Project Stampede in Temple, Texas, pending a PUC complaint, the second major US campus pause in two days after Nscale&#x27;s in West Virginia. In Washington, Jensen Huang told a closed House Intelligence hearing that Nvidia will supply overseas regional cloud providers with complete systems it keeps owning for their useful life, with inspections and location tracking, while the House rejected the NDAA rule 197-224, stalling the chip export provisions it carries. Supply is not the problem: TSMC&#x27;s November revenue rose 63.5% year on year to NT$561.91 billion. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a fifth session.</description>
   <language>en</language>
   <item>
-    <title>Compute brief - 10 December 2026</title>
+    <title>Compute brief - 11 December 2026</title>
     <link>https://compute.world/brief</link>
-    <guid isPermaLink="true">https://compute.world/brief#2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Demand and financing split on the same day. Broadcom reported $22.3 billion of AI semiconductor revenue for its fiscal fourth quarter, guided $26.0 billion for the next and raised its FY2027 AI guide to $125 billion, while Nscale began ramping down work at its Monarch campus in West Virginia, built for Anthropic, because project financing is not secured; it expects to close in the first quarter of 2027. Nvidia&#x27;s delayed 10-Q, filed on 9 December, says fines over Taiwan deliveries of controlled products to one customer are &#x27;reasonably possible and could be material&#x27;, and lists $32 billion of neocloud cloud service commitments that only take effect if partners secure financing and deliver capacity. Taiwan&#x27;s economy ministry says it is in contact with Nvidia, and Jensen Huang faces a closed House Intelligence hearing today. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a fourth session. Countries: Taiwan: Nvidia 10-Q: review of Taiwan deliveries of controlled products to one customer, fines &#x27;reasonably possible and could be material&#x27;; Taiwan-headquartered customers $30.3 billion of $115.8 billion quarterly revenue; economy ministry in contact with Nvidia (Wire, 9 Dec). United States: Nscale pauses Monarch construction in West Virginia pending financing, expected Q1 2027; Broadcom raises FY2027 AI revenue guide to $125 billion (Wire, 9 Dec). Belgium: Wallonia refuses Google&#x27;s revised Écaussinnes plan after power need rose from 62 MW to 160 MW; 20 days to appeal (Wire, 8 Dec). India: Resolven signs a 1,050 MW data centre MoU with Telangana (Wire, 9 Dec). Bulgaria: 1.05 GW &#x27;Titan&#x27; AI data centre near Plovdiv advances; Brinell Compute to take over the project company (single-source, Capital.bg) (Wire, 10 Dec). Norway: Nscale signs for the right to acquire the North Sea Energy Park project in Bjerkreim, up to 360 MW (single-source, DCD) (Wire, 10 Dec). Italy: Adriatic DC says the first phase of its 1 GW Bari campus now has a 500 MW Terna connection; construction targeted Q3 2027 (single-source, DCD) (Wire, 9 Dec).</description>
+    <guid isPermaLink="true">https://compute.world/brief#2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>The gate on US capacity is now paperwork and power, not chips. ERCOT&#x27;s Batch Zero audit, published on 10 December, cleared 234 of 252 proposed large loads (155,555 MW) and disqualified 18 others, about 11.2 GW by its own totals; the same day Rowan paused its 400 MW Project Stampede in Temple, Texas, pending a PUC complaint, the second major US campus pause in two days after Nscale&#x27;s in West Virginia. In Washington, Jensen Huang told a closed House Intelligence hearing that Nvidia will supply overseas regional cloud providers with complete systems it keeps owning for their useful life, with inspections and location tracking, while the House rejected the NDAA rule 197-224, stalling the chip export provisions it carries. Supply is not the problem: TSMC&#x27;s November revenue rose 63.5% year on year to NT$561.91 billion. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a fifth session. Countries: United States: ERCOT Batch Zero clears 234 of 252 large loads (155.6 GW), drops 18 (about 11.2 GW); Rowan pauses 400 MW Temple campus; Huang&#x27;s own-and-lease model for overseas regional clouds; House rejects NDAA rule 197-224 (Wire, 10 Dec). Taiwan: TSMC November revenue NT$561.91 billion, up 63.5% year on year, down 4.3% from October&#x27;s record; Jan to Nov up 45.3% (Wire, 10 Dec). Australia: NSW finalises rules: data centres of 15 MW or more must contract new renewables and storage and pay for their own network upgrades (Wire, 11 Dec). Finland: Government bill HE 354/2026 would ration congested grid connections through four priority groups; large loads can move up by bringing new generation (Wire, 10 Dec).</description>
   </item>
   <item>
     <title>H100 SXM · $4.59 on-demand</title>
     <link>https://compute.world/brief#lambda-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/lambda-h100-od</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 SXM: display $4.59 on-demand at Lambda as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/lambda-h100-od</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 SXM: display $4.59 on-demand at Lambda as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>B200 SXM6 · $7.69 on-demand</title>
     <link>https://compute.world/brief#lambda-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/lambda-b200-od</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/lambda-b200-od</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>H100 HGX · $8.07 on-demand</title>
     <link>https://compute.world/brief#coreweave-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/coreweave-h100-od</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 10 Dec 2026. Confirm vs 9 Dec print; node $64.56</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/coreweave-h100-od</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 11 Dec 2026. Confirm vs 10 Dec print; node $64.56</description>
   </item>
   <item>
     <title>B200 HGX · $14.38 on-demand</title>
     <link>https://compute.world/brief#coreweave-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/coreweave-b200-od</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 10 Dec 2026. Confirm vs 9 Dec print; node $115.04</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/coreweave-b200-od</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 11 Dec 2026. Confirm vs 10 Dec print; node $115.04</description>
   </item>
   <item>
     <title>H100 HGX · $4.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/crusoe-h100-od</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/crusoe-h100-od</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>H200 HGX · $5.40 on-demand</title>
     <link>https://compute.world/brief#crusoe-h200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/crusoe-h200-od</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/crusoe-h200-od</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>B200 HGX · $8.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/crusoe-b200-od</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/crusoe-b200-od</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $9.90 on-demand</title>
     <link>https://compute.world/brief#crusoe-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/crusoe-b300-od</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/crusoe-b300-od</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $6.17 spot</title>
     <link>https://compute.world/brief#do-b300-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/do-b300-spot</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/do-b300-spot</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>MI355X · $4.50 spot</title>
     <link>https://compute.world/brief#do-mi355x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/do-mi355x-spot</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI355X: display $4.50 spot at DigitalOcean as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/do-mi355x-spot</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI355X: display $4.50 spot at DigitalOcean as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>MI350X · $3.00 spot</title>
     <link>https://compute.world/brief#do-mi350x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/do-mi350x-spot</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI350X: display $3.00 spot at DigitalOcean as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/do-mi350x-spot</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI350X: display $3.00 spot at DigitalOcean as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $16.146 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-b300</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/aws-cb-b300</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 10 Dec 2026. Confirm vs 9 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/aws-cb-b300</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 11 Dec 2026. Confirm vs 10 Dec print</description>
   </item>
   <item>
     <title>Vera Rubin NVL72 · $28.93 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-vera-rubin</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-10/aws-cb-vera-rubin</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 10 Dec 2026. Confirm vs 9 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-11/aws-cb-vera-rubin</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 11 Dec 2026. Confirm vs 10 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
   </item>
 </channel></rss>
