@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 15:56 UTC",
+ "generated": "2026-12-12 05:53 UTC",
  "note": "Machine-gathered candidates. Human review required before any item enters wire.json.",
  "candidates": [
   {
@@ -99,10 +99,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Lawmakers propose a new $12.5 billion for air traffic control upgrades - FOX 10 Phoenix",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMGoxREpLV0xEOVhmVDgyUE5CV1NOT1ctLXcwQmViSlhJUkdXN2hEZG5SSm43Q1N3RWFpTG8tU2JsSWFTVkR3c2RCc0stZDZXY3J2ekFXSmhyNUIyRzZBTmVya3lMd1V0dmJsNEE2QlZQUmdaLWQwT1hhSkJ2djlWQjFCb3Z0QmhQSzBqQmFoSFNtTFNuTjY2YjVNUzdJUdIBowFBVV95cUxNOExqN3duTkVJRWYyNlBYVDdzX3F2UTM1UjgwUG9BSlZfV0w4TUstdWlQbWlFbnloYUQ1VGFLUWRQT1hEQWJKczF5ODMycE1RUGRJcE1wN3ZRSG5QNDBlT0RRTi1PekpTMmhhVnY3VkhOLW0tZTJVRlUzM0xXOEdudTNvVl9RTC0tRm8xeGF4VEw4d0pxUWVEUVdhOVBWLTl3ZkNn?oc=5",
-   "source": "FOX 10 Phoenix",
-   "date": "2026-12-09",
+   "title": "Government Reviews Additional $7.6 Billion Remittance for First U.S. Investment Project - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODFqbkhFVmg3TmNNNGVDWVZWSjVlLU9kbmxRZTFnTW5zNFZYcU01bDMxeGVqOXdpT0lLaGJyQ0ZKVy1rNFBUTFh1YjNpVUJ1S1lIUjh4RU5kMUt2R25PRWgtLUl6S1hkQ0ZkMTNLRzFsLWd2MW0taDRacms3eHVsYW9zTEQ1RzJZSV9SU01n?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-08",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -115,18 +115,6 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTDRXam13WDdsU2RkVWswWTB5bUU3NWhYZWdUbmk0RktoVzhfa24zMU1IVkVNOTNJakYxX0VJSVZWQ1pOaVJkU1I3R0Y0Qm9Dc0YyZXJmNUNQUHdwdVdqVmZ3Q3Y4bUZia0w3S1RSTDFhbnZNTUpBZGk2MnZWQU5jNDNCdzRobkFwckhLMGQxekpZMzJraVc4eXhLUGpwT3NScXN4Zm9HQ1VwcGxNWjBmVml6ejFrU0VyOEFWcDgtTzNicDhuVkdoN3FB0gHPAUFVX3lxTE5kem95aWRLRkkxSW9xVlpQLXE0Z1RJWXQwdTJwRE90YjltTE9RVFQxbVhOTklwaTIxNU9uSTQ0N0lPUjBuTEE3TWZ0ay1RbEFjOV94c3Z2Y3lmNUVjVnRRNnZ3MGk1X0w1anZjMl9lWC1xNFhNbGo5R3g2c1EtMy10Ri03WHI1QVJWVDBMczhLRnhDNXBTaVRLSnE1M19tWlpoSExzakRhbDh0bVJEZ2J5allVMng2bWhYb0tLRDQyNXhlWFR6UVNiQWYtMkptdw?oc=5",
    "source": "Hindustan Times",
    "date": "2026-12-09",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 73,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Government Reviews Additional $7.6 Billion Remittance for First U.S. Investment Project - 조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODFqbkhFVmg3TmNNNGVDWVZWSjVlLU9kbmxRZTFnTW5zNFZYcU01bDMxeGVqOXdpT0lLaGJyQ0ZKVy1rNFBUTFh1YjNpVUJ1S1lIUjh4RU5kMUt2R25PRWgtLUl6S1hkQ0ZkMTNLRzFsLWd2MW0taDRacms3eHVsYW9zTEQ1RzJZSV9SU01n?oc=5",
-   "source": "조선일보",
-   "date": "2026-12-08",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -159,9 +147,9 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub - Bloomberg.com",
+   "title": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmVCeFZ4cC1SNzF5VmdQdTg2QVFtTWI4bDlhb1FGSzF4V2QwWEROWFJhTl9OaXMxVXZ3NHp1UU5hUFFnWHByUXM4cWttVnJ3V3F4Yl96elVZbFg3TVNVRm1nU2t4cll6WDZnS2VIcF9pczFadUhTdDZIOWpmWHA3Rlg4WkJGZ2tocGFGd0Q1YVB4S0xuakZvX2hXSUhvVFZiSm9zdWpLbTN3cDR6dUNWazBR?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "date": "2026-12-09",
    "via": "gnews",
    "country_hint": "",
@@ -198,6 +186,18 @@
    "title": "Centuria commits further AU$80m to ResetData after AU$200m contract - ET Datacenters",
    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNQ19fNGlWV1plYkR5Q2JONHpSbVRpa1hWZzl4R1AxREdHQ2tFNzZPTW02QUJ1U2pMRHd1WGNSQkR0QUJVZm5LSHZPeVVQc29lbnhCQXVBREpYQ0pqNFlCVlVnSTR6QVhzUi1Oa1U5WV9EbUJINkRjcFRsZGdKTno5RjRTRWIxb2RtTTBqMWQtZ0ZKcW5YQ0JFeTVrQ2xJRkxEMjVkMHYyNzY3LWlkUFFFMXBqbmhuMzRRQzJoT3lNUmwtVWRtYnp4amc5eU1Cb0VfRjQ2NjhVdXhUQW9jT1RES3UySS1MdU40Uk5rekt1RUVFYS1KUk1CN0tWV3pETTA4V0F0aklGLXMzWTJfblF4NEI4N2R4S1JpaEJ3UNIB5gFBVV95cUxQZkxKUkxxdDlrT0pLM2U5U01Ua3E3T2FMcHN4VjN4enFlazZPY0w3cktxdHFvS25SR2JITEItN0tsMmxKend2M0ZYWjczZFcwSlBpbW9HTW5Xdm1lUHpNS3BXT0ozYkdzYnNIcVRlbzEwejFfTHNnZkR0R2tTVFhHWm1GUExyVmFFY0txSDFVbDhBLWd5UlRGZW40RE01QkNSYjl2U1FJNDJuQzNhbUczV1lXWUVXSWVsX3l1c0FEMWZKSkNEOGFrcXhoRWhjSUtNZEpXcEJ3WmZLaDVRT3N5NVRVeFlCQQ?oc=5",
    "source": "ET Datacenters",
+   "date": "2026-12-09",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 73,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Kazakh billionaire Timur Turlov orders $400 million in Nvidia chips for $2 billion AI hub - Billionaires.Africa",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOODJnbkZKQ3pkRkx4WTJaeG1TM3RkXzdDVDY2SWVaei14N2wwUUFhdGg1S0FFN1V6VzdfQmlQd3lSLVREZWFvT0VOSlNZU1l2Zkt2UW1XWUkxYnQ5X2NWTkZxNnYtZUozR1BCOGo4UFRwdk8wWWF3eTFsS3JYc24xSnVsdW5KZUJnLUhBeUw5bDFXa1JOU0d5SXZwV0Zkd2pBMjdhRFRsNHl6ZDhTamY4OThlVGdQUFVuNVFpTk1SdXVRak5JSjZPVE05WQ?oc=5",
+   "source": "Billionaires.Africa",
    "date": "2026-12-09",
    "via": "gnews",
    "country_hint": "",
@@ -267,30 +267,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Polarise plans to add roughly 150 megawatts of new AI capacity in Germany by the end of 2028 - Named “Hidden Champion” by the German AI Association - Via TT",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNanY1NEdONDhyN0tEWHJjaG1HOFN1ZmE1ZXZvam5PV1JlbnJ2dk9nUkhDRUY5R2hxODlXOThvZ3pWak9xa1RIRFRRdzIzMHJ6dUZpZm0yMDcwYktaaXpqYWRUSS1MeFRsQ080YjRoMlFzS1ZjajlJdFZMcWxfOWp0WGFOamlNdjBHT3h3ZXpDMnlyelRHYjNiZXhUQmVpVUM1N0NjcXc0LVNKWDFCdmZoTk1BNTBMOVZPRkhEeFFtSVYzNkczak5fNzFOb0drMVQ2U2E5bFliLUxpSENQa3FwV25MU3dJQzRhMVdYMG01ZlhMTk81ckhxMWs4cnkwR2E0ZmgxaHZlUWZLLVFzVmhWMjVSa0tsUHc3RDA4TEhhOGprelFwZ3E1dXoybEtJZmo4SnNvQ0MtOFU?oc=5",
-   "source": "Via TT",
-   "date": "2026-12-10",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Mistral AI Raises €3B, Reaches $24B Valuation - Channel Insider",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQk9NWkhpUUhCRzctc0NTOExlaGF5Y2FYVTJlX295ZzQyRmktdG1HR20tRm42WUFPbkk2OEhZYVFPZDZjd3B2di02YV9JWjM4X0FYb3JsUFY1bVgtWUc3NV9CaHZFc1hUdWR2TzcyOTBlbWlBaVVvY01aaUQ1NXVpcGQ0THlLdkl1Y2VsZTlfT2pEWFJELW1feQ?oc=5",
-   "source": "Channel Insider",
-   "date": "2026-12-07",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Centuria Capital Group to Lift ResetData Stake Following $204.5m AI Contract - TradingView",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUUtLX2JXMFZ1c3VteUsyV1Q5Z09RcEZDTnMxb2tVb2U5VTBDbzJJaGUxMlQ5UTFhd0ZacGg2TDZpWUl4NnEwTVA0eURMTi1FMEFCUWhkeHYxcUNvbXpNd3dPRGhrLVJxWGtqaVg5MU1TdmxDRHhXX3RWSnZvNTE0U0pDSmNRZkFwaFdrLWF3blZHNzV2ZTVVUENDblJQY2c1NHJKNHBlSWZPMElxckVPTU82WTNiNVlrN2Y2Q1k3NmlUSnU1RGhvY3hFeFFOU0st?oc=5",
    "source": "TradingView",
@@ -316,7 +292,7 @@
   },
   {
    "title": "Lai Ching-te unveils Taiwan Smart Nation Action Plan to spur US$100 billion in sovereign AI investment over 10 years - 联合早报",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2RQeXNybXRBME9TYTB4eEZ4UThFbFZLWE1QZzVJNDFjbkRLSTgxazdpSU9DUGZiSGNTbW5sbmRoSVpidHVEM3lBZFZKOUJxekdWMmduRi1SdVFRTk9zSHRmRk4zWmNCOEc4TTJjVHhRNzJzV2x5OFZxVjA4T3ktS0F1VHFBTHJFV0FKVkh6MmlsMUJJcG5xc2lHLUtGU2JFRFFudU1xSUVkU0RNWldzbDkxNW9kNGFpUG9RdEJaSXlFM3U4MlhjN1BIZnlxQjZqeURnQk00Yw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa1J4REFEMzJTSWpuanQwLWdSakJ0UTZPbGozZ24zZDgzaXVYaFlpTmVmYjNlck1CN3dyZkNkZXhOLXU4OTFlc1JhVmx3YUF0aVVwTlF1Q29FNHo4UFFESGRadHFfT1E3RmlhcTl5TmxaNE9HVmtQZVdaS04tci1McmdlTE94dS15R01mTWw1YWZZa2NSOC1YNXFRdlUxYlNaVF9wSHNXQzRHRXVvZ3dpYzROTlU5WTlZTHJSbk1pYzU3b0FQYTVNdkV1bXUyOGlkTllGdHQ2d0NfT3NtTUV4NnVZV1VObkZLeWwxekludS1YVHc?oc=5",
    "source": "联合早报",
    "date": "2026-12-11",
    "via": "gnews",
@@ -339,34 +315,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "US announces $15 million grant to boost Sri Lanka’s digital infrastructure, cybersecurity and AI - Newswire",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNk1jN3pPMXhudEN0QXB4OUlIbGRNS0g4RFpjNHdkU0xwNTJzeVBRWnZjY0YxYWV2OEhTMlNLbm9SclJDdURDMUNiMldCdmFSdUxMeU5UQW5IYUlJcC1ISzNXSl9XSWdGTFhORVdDakdqZjNHMVJIelNxa1lndmlDcC1QRExJeDltd3lzaUwzcWZxb2pKOVptMldUWllxS1FZYlJuODVYT1hGc0h6ZVIwdVFFbksxNlY4c2dacVNReTlkbmlUTFFsVQ?oc=5",
-   "source": "Newswire",
-   "date": "2026-12-09",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Centuria stock secures A$200 million ResetData AI contract - ad-hoc-news.de",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNTJHOFRUNjY0T2d1alpSV3o5MU53ak1EeXRoZ3Z1Rm1GTXJtV0pBRks2YzVfT2g1amNvS1o4enhGclByaklBWEdVeGJnTk5EVmJFR0pPMnJ4SnFQOWtfcTBNU2dfWHlWcHlFb21JTTFIemxNNVNON0VCdU56REdiMmtWVHBGNjZObUFWcVFyZF9NdzZNeUpKMGN4RFNkV2Fkd0dNS0hON3NkUElaQW8tVkp1WlVJR2Rl?oc=5",
    "source": "ad-hoc-news.de",
    "date": "2026-12-11",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "SpaceX $50 billion AI data center sparks debate in Cochise County - FOX 10 Phoenix",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nLTFrdXc4VWJiVFpfWExfbngtR1R4VzFvelZnT3paMlhGbWNubzQxLWc3VmpmQUZTaGpXWk5hQmZtTXZZUF9HdmVxR2VMSmY5b1l3TU5vcVlYeGVpR3dNbDRfTnJZd9IBa0FVX3lxTE0zRWR4R3pzcVlUNVFPTmxvLWJVSVJWWEw4c2hJY21RMjMzQmdiamZqQWVHWnlUNVRwREowcTJUZHloRDJjNU1JbGxfcWdfZVRVNW1wRFoxR0ZxbFptNFN3YUg1VkJPUzVkVGZr?oc=5",
-   "source": "FOX 10 Phoenix",
-   "date": "2026-12-10",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -387,6 +339,30 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
+   "title": "SpaceX $50 billion AI data center sparks debate in Cochise County - FOX 10 Phoenix",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nLTFrdXc4VWJiVFpfWExfbngtR1R4VzFvelZnT3paMlhGbWNubzQxLWc3VmpmQUZTaGpXWk5hQmZtTXZZUF9HdmVxR2VMSmY5b1l3TU5vcVlYeGVpR3dNbDRfTnJZd9IBa0FVX3lxTE0zRWR4R3pzcVlUNVFPTmxvLWJVSVJWWEw4c2hJY21RMjMzQmdiamZqQWVHWnlUNVRwREowcTJUZHloRDJjNU1JbGxfcWdfZVRVNW1wRFoxR0ZxbFptNFN3YUg1VkJPUzVkVGZr?oc=5",
+   "source": "FOX 10 Phoenix",
+   "date": "2026-12-10",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Proposed $100 billion AI data center could bring thousands of jobs to western Kentucky - KBSI Fox 23 Cape Girardeau News | Paducah News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOel9qZFNQN0NVVzAyd2ZOeVZyU251N1hqblJpaXNCMktURlpJdEtaN2ZpUHFNQ3J1bmdlTG1YNzF0Tlg3TFowV1pSVnJ4UkVrY1dBUWJLRHBwQk5nVE1kUE1sZEd1NHZ1eHhELXRZTnJQVExwQm0zcWR1LVlEU2dicVk1S1p2cTU0Vlo3LXBvWHU0cEZGVk5kM3V0MVF1ZDA3TEZYV1BfYWhoZERCMlVFeWIxYVM?oc=5",
+   "source": "KBSI Fox 23 Cape Girardeau News | Paducah News",
+   "date": "2026-12-11",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
    "title": "SpaceX Wins Approval for $50 Billion, 6-Gigawatt AI Data Center in Arizona Despite Massive Public Opposition - Yahoo",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOU1DeVBfSFNXaW8zMDl4ek90c3FOVVNYUmY0RndwZ3FjVWoyZ0VxSlEwODRVM0c2RHdFVWVIRFBSOTFsUHlTbW9wUnlGeE5sV1gwbktHSGtwX3k5TmliRUh3Wi1LLXplcTRkeGM5MDlsREtUdFZxRUxacTlkZjR3cExQYVpEbmZ5aUc5WU13?oc=5",
    "source": "Yahoo",
@@ -399,10 +375,22 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "China Telecom Opens Hong Kong AI Data Center: 100 MW Planned, Chips and Tenants Undisclosed - Tech Times",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMjUweVJxSk1tQm05V1dEM1JEWjFNTjBHdEFRaURyeHJPcEVLcWRfZ25wSDVKV19lQ3RiQ2JDdHRrbFM4SmE3dTZNek44eFBQOHdSU21FRHZfYzNuYlNfb3g4UENySW1tQXhQYlplQkVReTBQdno2eVpiUlp2a0RTOTdYTGJzb2VoeGJ1ejV4c1Z6MVE4SHRJY0hmYjhETk8ybEU0SU9mNUFjbmVVR2NCRjFRRFA2RVNxUzNLeFRveXhwVlE4WlQ5bnhFRDZTbEg3TzRaNmhUUQ?oc=5",
-   "source": "Tech Times",
-   "date": "2026-12-08",
+   "title": "SpaceX’s $50 Billion Arizona AI Data Center Clears a Key Hurdle: What Comes Next - TechRepublic",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14S3VzbUZfWTBzeGJheVVERVhVQmJlMU9jVlhneWpTUzAxRkRBUVA4M001OGUydkNISzFGQjJZODctUzk5Z2pNU2d3czhZcnRiVTlfUFlMQXl5SUkxbVpfOG80VEdBQmhITlhkRUh5YkRUTzZJRDBBSHdENWY?oc=5",
+   "source": "TechRepublic",
+   "date": "2026-12-11",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Texas data center boom could triple grid demand, cost $214B in tax breaks - Houston Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVm9tSnhOUmx0d2xnakNYbGE2VlpSOTFNZy0za3NSZjVmMGRHbUdzcVJFblc5Q0FQbTVmZFk2aUlkMHFBdUIwSlpnQkZCTzZEdVJ2akRob1lmWmNLcV94dEtGUVBSaHEtYU1nMVJ6a0J0Ujh2ekpHU1B4c29hc3dwSzFSVHRsMGZWOTN4Y1Nuekhzems1S3F3VFN3Um00cHJjbnhOMHN0dXYzZ21KNVpEZFN3?oc=5",
+   "source": "Houston Chronicle",
+   "date": "2026-12-11",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -415,18 +403,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1BLT2pKamc2RnlDdFI3cE04V3R6TkRkbmNJWExLNkRNRVJDV0c3OGs3cG9FRy1RN29oN2xkb3U3dDQ1TE9ydHd6ajBLYVBzaGdGTUtGQUNYYlFObUxhY0s2TklsLUhMa2k1eFRXMkhXdVhxV2tzQkZaSzZhSGhmVmJJZkIxbTB6OXRr?oc=5",
    "source": "MLQ.ai",
    "date": "2026-12-11",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Arizona SpaceX AI data center: Zoning approved for $50B project - FOX 10 Phoenix",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0IyR3FkSjBzaHI4MXR5d3lhajZIU3hTVXFKUUMwMFYyVC1FTFJ0TXZERnU4bm9IQkhlb0swdE1SVFRYV0c5cnFqUWpOT1VYdkVHMWxBZW1XN3lJbVdHN2pNQndwYkVIRU0zQk1LR0JSX1JnWUY1TFNzdjZhV0llRUF1NThMUjlJdlByallvVDZseHhyX2fSAZsBQVVfeXFMTkhkMTdPY3hkYkNSV1VvTjlsMVBpOE9UdUNkZEkyZm9wV0Y1UVUzT3h2SGJqUGpGNGNfV0xCNDcwbTFDQnV6dEE1UHFyZ0dmUWxDQUpxSGh6THotcXZDRlRPV3Ayak9Hdnllc2xrd3ZDWlFHX0pBNTNXR1QwV2xYd2VicThoQWJsb2FNU3lYdVlwTUw2eklWR0paSzg?oc=5",
-   "source": "FOX 10 Phoenix",
-   "date": "2026-12-10",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -471,10 +447,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Samsung Electronics to Acquire AI Data Center Cooling Specialist Modexus Solutions for USD 14.5 Billion - Wowtale",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4dkdOeXg0UnR3Z3l3cC1WckNBdV9mRGN1Y2h4eXhDVUl6ZjRTeEJUZkdfalhkMUNLOHdWcm1fc0hWb0Y2WS1zWi05RW04cm8yWnJV?oc=5",
-   "source": "Wowtale",
-   "date": "2026-12-09",
+   "title": "SpaceX $50 billion AI data center sparks debate in Cochise County - Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BNG5sSHZlc1dmcmVnMFFBWmJkekdCLWFmb0szbXZvNnNOUHQxU3JmcU1BRXdJU2VoNHBMRkRaX3paRHJrOUlBTDdjaFZyYW1ZbkZmb2x3MFVtVjZBM1gxMEFZd0h3OUNFTGZNU3BjeUJMcWtNT1EzUmpjekNMZmc?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-10",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -483,10 +459,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "SpaceX $50 billion AI data center sparks debate in Cochise County - Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BNG5sSHZlc1dmcmVnMFFBWmJkekdCLWFmb0szbXZvNnNOUHQxU3JmcU1BRXdJU2VoNHBMRkRaX3paRHJrOUlBTDdjaFZyYW1ZbkZmb2x3MFVtVjZBM1gxMEFZd0h3OUNFTGZNU3BjeUJMcWtNT1EzUmpjekNMZmc?oc=5",
-   "source": "Yahoo",
-   "date": "2026-12-10",
+   "title": "Samsung Electronics to Acquire AI Data Center Cooling Specialist Modexus Solutions for USD 14.5 Billion - Wowtale",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4dkdOeXg0UnR3Z3l3cC1WckNBdV9mRGN1Y2h4eXhDVUl6ZjRTeEJUZkdfalhkMUNLOHdWcm1fc0hWb0Y2WS1zWi05RW04cm8yWnJV?oc=5",
+   "source": "Wowtale",
+   "date": "2026-12-09",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -591,6 +567,30 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
+   "title": "Can $50 billion AI data center approval support SPCX stock? - Traders Union",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVk5zNkEyLXQ3eWdDMi1uX3NLSkc4VXNEVm51TUpOMzdEZGg3Q2JhWHBDcEtxN1dGX2QtSGNwcVotV2Y1ZG5LSWFKMFRHQUNpbDgwSlBpd0pqWW9HX3ZUX2d4WUItaEllQTh3MVB5R0xLbHNqcm9nbmdzamM0VTZ2Yk55ZHNmWVFGMVM2NGlaTQ?oc=5",
+   "source": "Traders Union",
+   "date": "2026-12-11",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Billionaire Elon Musk's SpaceX wins key vote for $50 billion AI data center - Billionaires.Africa",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTFNTk5jazhKYTdoZDNISko4ZzZhUTdtckFodGJjTEZBbkZsNDlGeXVmY3hBZ2Y2ZnlNdU9JcHgxSndZWVZkWnQzYUs5SGV1VkNkWUhsZm5hSHJVZDRNeHYzZHlfMkVjMFVwNFZMY1dOUms0bzR5aFluSWthUDBsaDdnTUxHODZjcVVvX2lTX0JoZlo5aDRjOXkzM1lkVXRlRTRJemdmdWt6X1lHc1o2ZGRaVHFUN0pH?oc=5",
+   "source": "Billionaires.Africa",
+   "date": "2026-12-11",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
    "title": "‘I’m Afraid of What We Don’t Know’: Massachusetts Residents Fight $16 Billion AI Data Center That Could Use as Much Power as 450,000 Homes - The Nerd Stash",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVGJHRnNWaVpPU1p1YmRWLUlwZjhuT1dndzlYdUhTUEhnR2VIQzNCVElfc1djelREbXVHLTZMNkl0OHFuUHRmRk0tLUY4ZUl2NVlaQURyZ2ZzNVY1N3BHY21nZ05GeHh2RGE0alhlcGxFMGJjUkdXei1BWWlMM2U2bkpaX3FBblF2TDg4YlZUYm43LXJ6NU5XOEY4UzBzZFgtMUtxdG5iOGNnZEFhbEVSd0pMb25qYm50OTBVVHhyWm9WQ1llTXJaeWNHQ05HbmpjaGZhTGFuYVdCNER1RUJxd0QzZEUteExIMWE2ekxR?oc=5",
    "source": "The Nerd Stash",
@@ -615,10 +615,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Nvidia Cuts Jensen Huang’s Salary to $1 as Delayed 10-Q Lists Mounting Risks - AI Insider",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckRoS1RtelVfTHBHTzVud2hsRFNUSmtBUEJ2NHBhdmRJWGQ0SmxlZU41VU45djRfYmpXTzFHbTlwRE1PdUNXUFhvQjE4RTNqMjYyTURlRXpjdXk5Q05BY19sTmIxSzVOYjdCN0FPd3dPdU9SV3ZXNHZ2SlhnNVgwQ193WkZ5UHd1aE9YbmZTbEVxRzNxalBSQ2stQXhrVHV2b3dCRUJmNl9SdGFfSXJ0RF9n?oc=5",
-   "source": "AI Insider",
-   "date": "2026-12-10",
+   "title": "Iran Threatens $30B AI Hub in Abu Dhabi Amid Rising Tensions - TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWDlULTFSN0FWLThvbHJ4bHBzLVBfMm9uQUxmOTctTkZMWHA2Rk9nMzVJcklVTk9BR1phRVZnbG9Wc3FLQ1VTMU1wWEZYdmh6aUhfVjRVWVZ5d01Sd2NxR0hYZkpFbzJURUM1Mnc0Z1Rma3E0T0otTDE1dHlMTUhNQzlWTEFPaURpSS1qZ1Rn?oc=5",
+   "source": "TechJuice",
+   "date": "2026-12-11",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -639,10 +639,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Freedom Holding places $400 million Nvidia chip order for Kazakhstan AI hub - Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hM2VjR25fdmZXZlF4azU1dEh4eTJsd3VybDNhVFN4SG0yN0t0dmJoZ3ZGMVdIYlhLUzcyS2VsVVc2YXVwSjBJU0lSWmZ6ejVCY2FyWlplYVQyRWV5eEJqNXhjRUZaMVJMNFkyX0dUazJJeVQ0ZnJ6OGRWTlQ?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2026-12-08",
+   "title": "Nvidia Cuts Jensen Huang’s Salary to $1 as Delayed 10-Q Lists Mounting Risks - AI Insider",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckRoS1RtelVfTHBHTzVud2hsRFNUSmtBUEJ2NHBhdmRJWGQ0SmxlZU41VU45djRfYmpXTzFHbTlwRE1PdUNXUFhvQjE4RTNqMjYyTURlRXpjdXk5Q05BY19sTmIxSzVOYjdCN0FPd3dPdU9SV3ZXNHZ2SlhnNVgwQ193WkZ5UHd1aE9YbmZTbEVxRzNxalBSQ2stQXhrVHV2b3dCRUJmNl9SdGFfSXJ0RF9n?oc=5",
+   "source": "AI Insider",
+   "date": "2026-12-10",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -651,10 +651,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Rayleus Brings Canadian-Owned AI Compute Online in Calgary as Ottawa Commits $1 Billion to Sovereign Computing - Yahoo Finance Singapore",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTVEai1pQnlWQl9NcEdJTi1JR3BUYmlpbkgtUG1nMEZ3Y0VtT1pDZzJVX2NQZG5LS1N2QXU2akpiSFIzQmJpdUo5T3lnR1BvVFZXeU1SU1N1MlJPY25DRjZSVl9kUVN5SVVudExOakd0TWJfb0xLLXNHVDR4OEtJd1VON0hCdEQt?oc=5",
-   "source": "Yahoo Finance Singapore",
-   "date": "2026-12-07",
+   "title": "Freedom Holding places $400 million Nvidia chip order for Kazakhstan AI hub - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hM2VjR25fdmZXZlF4azU1dEh4eTJsd3VybDNhVFN4SG0yN0t0dmJoZ3ZGMVdIYlhLUzcyS2VsVVc2YXVwSjBJU0lSWmZ6ejVCY2FyWlplYVQyRWV5eEJqNXhjRUZaMVJMNFkyX0dUazJJeVQ0ZnJ6OGRWTlQ?oc=5",
+   "source": "Crypto Briefing",
+   "date": "2026-12-08",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -687,6 +687,18 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
+   "title": "UAE–US AI Campus: Two completed buildings to generate 200 megawatts - The National",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGFxNUhEdktzX19ta2pHRnlZc2lXaWdjbHBVSm9qNE5lUU9PM1dRLW9EV3dpM0VUN200eU5LVEo5aUxjMG9ZRTFiM0hDUHlYU1AyRG8wc2lnYkxXVlc4cjNlT3lVVnMzTE5uM1JwVnBuSDg2LWhpNXVfVTcxRGx2MEhwV3ZOVWE0aTFFZUtGUlZJZ3ZFaHplWThPSFg3bGtjOXpGa1B6OUdnNEFKQ1ZZWDRpczdPUWVfTi1LVi1XZ1JPa2s?oc=5",
+   "source": "The National",
+   "date": "2026-12-08",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
    "title": "CoreWeave plans 192.5 MW AI campus on a former Florida steel mill site - MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOVVsQ05uME9wQVRYVFNqbUdpbzF0QXppajZxeHRBZDNOaDM4UExBZVY3czRqYXlOdURGX2lkSmFDTUo4VEE1OGpXWkxvS25HQjNoRXY1b0xLeklLMTdyRW9CbkVha3EwM0xaRnJkZklldVV5ZjVkaDAxVWxKb1ljaDcyN3JqT0VaRXRneGZEbzJXZTBy?oc=5",
    "source": "MLQ.ai",
@@ -700,21 +712,9 @@
   },
   {
    "title": "Khazna completes construction on first 200 MW of UAE-US AI Campus - ET Datacenters",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWURDY2dyWEYwM0lJRlZaOGQ1ejJEU29TX1ROYzRSQkgzbzVjTVgwS2dVb0NpUjNpc2QzMWFyeTQ2VmhvMW9XTVEwMlZ5bTBORTBFaGZoQ2RwWWQwM0pTa3ZnVjF1MkNTX2FuM3pGdGFIbmV4cmQtTWh1VTA4UzU0NnNUN1VlNGlIcmpaOGtkT2tleGVSTmFSLXFJNElWa2JFOW4yODJlN280QVM2cUk2Vk9SVHRoLU9SajE3Q2R6RzVmdTFBTjFVbUNjeHlnM2F2aXlMQ24ta1hHenB5RDBZeTQ1X1pHNkx6dEJV0gHwAUFVX3lxTE9JdmtrLVJ0YXRlOG1Qc1BYOHJkZ2JCN3RDUzFUWElOLXdlLU1VZUVvNEtZOGNzeUdLUk10eVptUVdIMkh4dGhVdktuSzhwOXpuMmtXbW1nWHo0ZGtHR293Njl2Vk5mOWNTWndveUdxVHlKdk45bVpFUTl3cmhpcFlKei1Nb3dENFNZVk9sckNTTng1VUFUeDd2MEJ2SHE4Y0YyNzhlQkFEN0dOMHpUNkVmRlFza1FOMVdHVnZhLUxBT1lnMUhibEFIbjRjRlNTQ3VVMmxkb25qWTU5d1NleVU0cXo3U204UHc5U29nWm9hbA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSTBfTzZvaUc4UEd3LUlGMU41bV9SX3hHcnJZQ25zSWRENlFfRUVlY2VCazNWWnNScl9jZUpnMG1FUmJlUGhzaERmU1ZrZnVVM0ZzOUpZc29FWThTaE83SzBMd0J6X1IzbkJDV1ZUMWV0V20taTN5UnpPLWU2VzZrV3p6a2tGYU5fOXZlOU8zeXE2blgwd3JTZC1hSTRUM3MtX1FycjA1YnAwYkJZbkt4Um5kX2Z1dEpaaDRGalJGS0pocmZEbXd6RzZOcnRQOFgySllPVVd0UElad09fTDJ2bmFOczJtR0J1dHp2Z1V1Xy14MDFm0gHwAUFVX3lxTE9JdmtrLVJ0YXRlOG1Qc1BYOHJkZ2JCN3RDUzFUWElOLXdlLU1VZUVvNEtZOGNzeUdLUk10eVptUVdIMkh4dGhVdktuSzhwOXpuMmtXbW1nWHo0ZGtHR293Njl2Vk5mOWNTWndveUdxVHlKdk45bVpFUTl3cmhpcFlKei1Nb3dENFNZVk9sckNTTng1VUFUeDd2MEJ2SHE4Y0YyNzhlQkFEN0dOMHpUNkVmRlFza1FOMVdHVnZhLUxBT1lnMUhibEFIbjRjRlNTQ3VVMmxkb25qWTU5d1NleVU0cXo3U204UHc5U29nWm9hbA?oc=5",
    "source": "ET Datacenters",
    "date": "2026-12-08",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "CoreWeave proposes a 192.5 MW AI campus at a former Florida steel mill - Superpower Daily",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR2tuVFBETkdRdHU3SDFyQkFLZUV2T0U0SW00bk9aWTRwMDZ5ZVZMbno5ZGNPUE1GNFM0b0M2dWhrWm1TREgtd3RkWW1YTnRJNmJ2WFRWT1pYTWRDUm5KelZVX21tZmFUTUpSUGQzcUhkWnRFd1BDcE85SXkxNGZVenZ2SDg0d2ZGVnZLMTgxbHRGbWhPOFpQWFJyX1BUOFI3VlVPb3c2UQ?oc=5",
-   "source": "Superpower Daily",
-   "date": "2026-12-10",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
