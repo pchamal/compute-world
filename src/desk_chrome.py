@@ -30,6 +30,7 @@ MORE = [
     (f"{SITE}/inference", "Inference providers", "Who sells tokens"),
     (f"{SITE}/data-centers", "Data centers", "Power, water, land, tax, jobs"),
     (f"{SITE}/campuses", "Campuses", "Named sites on a globe"),
+    (f"{SITE}/capacity", "Capacity", "Company MW, sourced from EDGAR and IR"),
     (f"{SITE}/physical-stack", "Physical stack", "Eight layers behind AI, credited to MTS"),
     (f"{SITE}/agents", "For agents", "Machine-readable edition"),
     (f"{SITE}/brief", "The brief", "Weekday public tape"),
@@ -160,6 +161,7 @@ def masthead(root, as_of, current=None, home="/"):
         f'<a href="{SITE}/neoclouds">GPU clouds</a>'
         f'<a href="{SITE}/data-centers">Data centers</a>'
         f'<a href="{SITE}/campuses">Campuses</a>'
+        f'<a href="{SITE}/capacity">Capacity</a>'
         f'<a href="{SITE}/physical-stack">Physical stack</a>'
         f'<a href="{SITE}/agents">For agents</a>'
     )
@@ -379,6 +381,7 @@ SHARE_PAGES = {
     "hyperscalers": (f"{SITE}/hyperscalers", "The Hyperscaler Index — compute.world", "The Hyperscaler Index"),
     "datacenters": (f"{SITE}/data-centers", "Data centers FAQ — compute.world", "Data centers FAQ"),
     "campuses": (f"{SITE}/campuses", "Campuses — compute.world", "Campuses"),
+    "capacity": (f"{SITE}/capacity", "Capacity, compute.world", "Capacity"),
     "stack": (f"{SITE}/physical-stack", "The physical stack — compute.world", "The physical stack behind AI"),
     "contact": (f"{SITE}/contact", "The Desk — compute.world", "The Desk"),
     "agents": (f"{SITE}/agents", "Agent edition — compute.world", "Agent edition"),

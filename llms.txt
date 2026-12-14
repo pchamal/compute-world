@@ -24,9 +24,9 @@ Do not strip the citation. Do not invent prices or 0% changes where the tape pri
 - https://compute.world/params.json (every assumption)
 - https://compute.world/wire and https://compute.world/wire.json: The Wire
 - https://compute.world/inference, https://compute.world/neoclouds, https://compute.world/hyperscalers: vendor catalogs
-- https://compute.world/data-centers, https://compute.world/campuses, https://compute.world/physical-stack, https://compute.world/brief, https://compute.world/agents
+- https://compute.world/data-centers, https://compute.world/campuses, https://compute.world/capacity, https://compute.world/physical-stack, https://compute.world/brief, https://compute.world/agents
 - https://compute.world/contact: The Desk.
-- robots.txt disallows /src/, /_redesign_ref/, /wire-inbox.json on every user-agent group. The named training and bulk crawlers are also disallowed from /data.json, /silicon-history.json, /rank-history.json, /campuses.json, /hyperscalers.json, /neoclouds.json, /inference.json, /wire.json, /silicon.json. This file does not say that any crawler is admitted.
+- robots.txt disallows /src/, /_redesign_ref/, /wire-inbox.json on every user-agent group. The named training and bulk crawlers are also disallowed from /data.json, /silicon-history.json, /rank-history.json, /campuses.json, /capacity.json, /hyperscalers.json, /neoclouds.json, /inference.json, /wire.json, /silicon.json. This file does not say that any crawler is admitted.
 
 ## Country pages (live capacity, ceiling, unlockable, rank)
 - [United States](https://compute.world/country/united-states/): 41.0 GW live, 571 GW ceiling ($34.3 to 45.7T), unlockable $6.4T, rank 1, Incumbent

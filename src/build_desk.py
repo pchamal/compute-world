@@ -403,6 +403,7 @@ def homepage(data, css, app_js, rail, svg):
     <a href="{SITE}/hyperscalers"><b>Hyperscalers</b><small>271 cloud locations with GPUs</small></a>
     <a href="{SITE}/inference"><b>Inference providers</b><small>Who sells tokens, on what</small></a>
     <a href="{SITE}/campuses"><b>Campuses</b><small>Named sites on a globe, a register not a census</small></a>
+    <a href="{SITE}/capacity"><b>Capacity</b><small>Company MW, sourced from EDGAR and IR</small></a>
     <a href="{SITE}/data-centers"><b>Data centers</b><small>Campus power, water, land, tax, jobs</small></a>
     <a href="{SITE}/physical-stack"><b>Physical stack</b><small>Eight layers behind AI, credited to MTS Intelligence</small></a>
   </div>
@@ -1081,7 +1082,7 @@ def llms_txt(data, rail):
         f"- {SITE}/params.json (every assumption)",
         f"- {SITE}/wire and {SITE}/wire.json: The Wire",
         f"- {SITE}/inference, {SITE}/neoclouds, {SITE}/hyperscalers: vendor catalogs",
-        f"- {SITE}/data-centers, {SITE}/campuses, {SITE}/physical-stack, {SITE}/brief, {SITE}/agents",
+        f"- {SITE}/data-centers, {SITE}/campuses, {SITE}/capacity, {SITE}/physical-stack, {SITE}/brief, {SITE}/agents",
         f"- {SITE}/contact: The Desk.",
         f"- {robots_crawler_note()}",
         "",
