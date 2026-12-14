@@ -88,6 +88,16 @@ class Chrome(unittest.TestCase):
         self.assertNotIn(".html", html)
         self.assertIn("Physical stack", html)
 
+    def test_capacity_in_more(self):
+        hrefs = [row[0] for row in MORE]
+        labels = [row[1] for row in MORE]
+        self.assertIn("https://compute.world/capacity", hrefs)
+        self.assertIn("Capacity", labels)
+        html = masthead("", "2026-09-18")
+        self.assertIn("https://compute.world/capacity", html)
+        self.assertNotIn("capacity.html", html)
+        self.assertIn("Capacity", html)
+
     def test_citation_has_url_and_asof(self):
         line = cite_line("The Compute Net Worth Index", "https://compute.world/", "2026-09-07")
         self.assertIn("https://compute.world/", line)
@@ -194,6 +204,7 @@ class SitemapLastmod(unittest.TestCase):
             "/neoclouds": load("neoclouds.json")["as_of"][:10],
             "/hyperscalers": load("hyperscalers.json")["as_of"][:10],
             "/campuses": load("campuses.json")["as_of"][:10],
+            "/capacity": load("capacity.json")["as_of"][:10],
             "/data-centers": load("data-centers.json")["updated"][:10],
             "/physical-stack": "2026-09-14",
         }

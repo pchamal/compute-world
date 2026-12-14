@@ -72,6 +72,7 @@ BUILT_HTML = {
     "/hyperscalers": "hyperscalers.html",
     "/data-centers": "data-centers.html",
     "/campuses": "campuses.html",
+    "/capacity": "capacity.html",
     "/physical-stack": "physical-stack.html",
 }
 
