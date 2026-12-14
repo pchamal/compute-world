@@ -6944,6 +6944,525 @@
         },
         "y3": null
       }
+    },
+    {
+      "id": "nvidia-vera-rubin-nvl72",
+      "name": "Vera Rubin NVL72",
+      "vendor": "NVIDIA",
+      "memory": "up to 288 GB HBM4",
+      "memory_note": "AWS P7-VeraRubin UltraServer u-p7-verarubinx72: 72 Rubin GPUs and 20.7 TB HBM4. The instance page says each Rubin GPU includes up to 288 GB of HBM4. https://aws.amazon.com/ec2/instance-types/p7/",
+      "process": null,
+      "scarcity": "Capacity Blocks only. Not on-demand.",
+      "scarcity_label": "CB only",
+      "venues": [
+        "AWS"
+      ],
+      "display": {
+        "usd_per_gpu_hr": 28.93,
+        "term": "Capacity Blocks u-p7-verarubinx72",
+        "venue": "AWS",
+        "as_of": "2026-12-14",
+        "source_id": "aws-cb",
+        "label": "AWS CB",
+        "note": "Tape print $28.93 per GPU-hour. First printed 1 Dec 2026. US East config us-east-1. Not on-demand.",
+        "config": "us-east-1"
+      },
+      "also": {
+        "text": "Not on-demand",
+        "as_of": "2026-12-14"
+      },
+      "availability": "AWS Capacity Blocks for the P7-VeraRubin UltraServer u-p7-verarubinx72. The tape price is $28.93 per GPU-hour, first printed 1 Dec 2026 and reprinted through 14 Dec 2026. Not an on-demand SKU.",
+      "cannot_show": [
+        "An on-demand print",
+        "A neocloud print",
+        "A rank (no scored liquidity, demand, or frontier inputs)",
+        "1h / 24h / 7d ticks (US list prices do not tick daily)",
+        "An invented 30d / 90d / 1y without two dated prints"
+      ],
+      "quotes": [
+        {
+          "venue": "AWS",
+          "term": "Capacity Blocks u-p7-verarubinx72",
+          "usd_per_gpu_hr": 28.93,
+          "unit": "gpu-hr",
+          "as_of": "2026-12-14",
+          "source_id": "aws-cb",
+          "note": "First printed 1 Dec 2026. Specs: AWS EC2 P7 instance page, u-p7-verarubinx72, 72 Rubin GPUs, 20.7 TB HBM4. https://aws.amazon.com/ec2/instance-types/p7/",
+          "config": "us-east-1",
+          "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/"
+        }
+      ],
+      "terms": {
+        "m1": null,
+        "q1": null,
+        "y1": null,
+        "y3": null
+      },
+      "changes": {
+        "d7": {
+          "pct": null,
+          "title": "US list prices do not tick daily. 7d lights up after a week of our own scrape."
+        },
+        "d30": {
+          "pct": null,
+          "title": "No dated pair in the 1M window (30d ±5d)."
+        },
+        "d90": {
+          "pct": null,
+          "title": "No dated pair in the 1Q window (90d ±10d)."
+        },
+        "d1y": {
+          "pct": null,
+          "title": "No dated pair in the 1Y window (365d ±21d)."
+        },
+        "d3y": {
+          "pct": null,
+          "title": "No dated pair in the 3Y window (1095d ±45d)."
+        }
+      },
+      "spark": {
+        "points": [
+          {
+            "date": "2026-12-01",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-02",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-03",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-04",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-07",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-08",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-09",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-10",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-11",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-14",
+            "price": 28.93
+          }
+        ],
+        "steps": [
+          {
+            "date": "2026-12-01",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-02",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-04",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-05",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-07",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-08",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-10",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-11",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-13",
+            "price": 28.93
+          },
+          {
+            "date": "2026-12-14",
+            "price": 28.93
+          }
+        ],
+        "direction": "flat",
+        "window": null,
+        "svg": "<svg class=\"spark\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,14.0 H10.4 V14.0 H18.9 V14.0 H27.3 V14.0 H35.8 V14.0 H44.2 V14.0 H52.7 V14.0 H61.1 V14.0 H69.6 V14.0 H78.0 V14.0\"/></svg>",
+        "title": "Step chart of dated prints. Carry-forward is for drawing only."
+      },
+      "tape_print": {
+        "usd_per_gpu_hr": 28.93,
+        "n": 1,
+        "term_family": "capacity-blocks",
+        "as_of": "2026-12-14",
+        "show": false
+      }
+    },
+    {
+      "id": "nvidia-rubin-hgx",
+      "name": "Rubin HGX",
+      "vendor": "NVIDIA",
+      "memory": "252 GB HBM4",
+      "memory_note": "AWS P7-Rubin p7-rubin.48xlarge: 8 Rubin GPUs and 2,016 GB HBM4 (252 GB per GPU). https://aws.amazon.com/ec2/instance-types/p7/",
+      "process": null,
+      "scarcity": "Capacity Blocks only. Not on-demand.",
+      "scarcity_label": "CB only",
+      "venues": [
+        "AWS"
+      ],
+      "display": {
+        "usd_per_gpu_hr": 25.834,
+        "term": "Capacity Blocks",
+        "venue": "AWS",
+        "as_of": "2026-12-14",
+        "source_id": "aws-cb",
+        "label": "AWS CB",
+        "note": "Tape print $25.834 per GPU-hour, config p7-rubin US. First printed 1 Dec 2026. Not on-demand.",
+        "config": "p7-rubin US"
+      },
+      "also": {
+        "text": "Not on-demand",
+        "as_of": "2026-12-14"
+      },
+      "availability": "AWS Capacity Blocks print for p7-rubin, $25.834 per GPU-hour. First printed 1 Dec 2026 and reprinted through 14 Dec 2026. Not an on-demand SKU.",
+      "cannot_show": [
+        "An on-demand print",
+        "A neocloud print",
+        "A rank (no scored liquidity, demand, or frontier inputs)",
+        "1h / 24h / 7d ticks (US list prices do not tick daily)",
+        "An invented 30d / 90d / 1y without two dated prints"
+      ],
+      "quotes": [
+        {
+          "venue": "AWS",
+          "term": "Capacity Blocks",
+          "usd_per_gpu_hr": 25.834,
+          "unit": "gpu-hr",
+          "as_of": "2026-12-14",
+          "source_id": "aws-cb",
+          "note": "Config p7-rubin US. AWS lists p7-rubin.48xlarge as 8 Rubin GPUs and 2,016 GB HBM4. https://aws.amazon.com/ec2/instance-types/p7/",
+          "config": "p7-rubin US",
+          "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/"
+        }
+      ],
+      "terms": {
+        "m1": null,
+        "q1": null,
+        "y1": null,
+        "y3": null
+      },
+      "changes": {
+        "d7": {
+          "pct": null,
+          "title": "US list prices do not tick daily. 7d lights up after a week of our own scrape."
+        },
+        "d30": {
+          "pct": null,
+          "title": "No dated pair in the 1M window (30d ±5d)."
+        },
+        "d90": {
+          "pct": null,
+          "title": "No dated pair in the 1Q window (90d ±10d)."
+        },
+        "d1y": {
+          "pct": null,
+          "title": "No dated pair in the 1Y window (365d ±21d)."
+        },
+        "d3y": {
+          "pct": null,
+          "title": "No dated pair in the 3Y window (1095d ±45d)."
+        }
+      },
+      "spark": {
+        "points": [
+          {
+            "date": "2026-12-01",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-02",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-03",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-04",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-07",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-08",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-09",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-10",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-11",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-14",
+            "price": 25.834
+          }
+        ],
+        "steps": [
+          {
+            "date": "2026-12-01",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-02",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-04",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-05",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-07",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-08",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-10",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-11",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-13",
+            "price": 25.834
+          },
+          {
+            "date": "2026-12-14",
+            "price": 25.834
+          }
+        ],
+        "direction": "flat",
+        "window": null,
+        "svg": "<svg class=\"spark\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,14.0 H10.4 V14.0 H18.9 V14.0 H27.3 V14.0 H35.8 V14.0 H44.2 V14.0 H52.7 V14.0 H61.1 V14.0 H69.6 V14.0 H78.0 V14.0\"/></svg>",
+        "title": "Step chart of dated prints. Carry-forward is for drawing only."
+      },
+      "tape_print": {
+        "usd_per_gpu_hr": 25.834,
+        "n": 1,
+        "term_family": "capacity-blocks",
+        "as_of": "2026-12-14",
+        "show": false
+      }
+    },
+    {
+      "id": "amazon-trainium3",
+      "name": "Trainium3",
+      "vendor": "Amazon",
+      "memory": "144 GB HBM3e",
+      "memory_note": "AWS: each Trainium3 chip delivers 144 GB of HBM3e. The priced UltraServer u-trn3x64 lists 64 chips and 9.2 TB accelerator memory. https://aws.amazon.com/ec2/instance-types/trn3/",
+      "process": "3nm",
+      "scarcity": "Capacity Blocks only. Not on-demand.",
+      "scarcity_label": "CB only",
+      "venues": [
+        "AWS"
+      ],
+      "display": {
+        "usd_per_gpu_hr": 4.47,
+        "term": "Capacity Blocks u-trn3x64",
+        "venue": "AWS",
+        "as_of": "2026-12-14",
+        "source_id": "aws-cb",
+        "label": "AWS CB",
+        "note": "Tape print $4.47 per GPU-hour on u-trn3x64. First printed 1 Dec 2026. US East config us-east-2. Not on-demand.",
+        "config": "us-east-2"
+      },
+      "also": {
+        "text": "Not on-demand",
+        "as_of": "2026-12-14"
+      },
+      "availability": "AWS Capacity Blocks for Trn3 UltraServer u-trn3x64, $4.47 per GPU-hour. First printed 1 Dec 2026 and reprinted through 14 Dec 2026. Not an on-demand SKU.",
+      "cannot_show": [
+        "An on-demand print",
+        "A neocloud print",
+        "A rank (no scored liquidity, demand, or frontier inputs)",
+        "1h / 24h / 7d ticks (US list prices do not tick daily)",
+        "An invented 30d / 90d / 1y without two dated prints"
+      ],
+      "quotes": [
+        {
+          "venue": "AWS",
+          "term": "Capacity Blocks u-trn3x64",
+          "usd_per_gpu_hr": 4.47,
+          "unit": "gpu-hr",
+          "as_of": "2026-12-14",
+          "source_id": "aws-cb",
+          "note": "First printed 1 Dec 2026. AWS instance page: u-trn3x64 is 64 Trainium3 chips and 9.2 TB accelerator memory. 144 GB HBM3e per chip. https://aws.amazon.com/ec2/instance-types/trn3/",
+          "config": "us-east-2",
+          "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/"
+        }
+      ],
+      "terms": {
+        "m1": null,
+        "q1": null,
+        "y1": null,
+        "y3": null
+      },
+      "changes": {
+        "d7": {
+          "pct": null,
+          "title": "US list prices do not tick daily. 7d lights up after a week of our own scrape."
+        },
+        "d30": {
+          "pct": null,
+          "title": "No dated pair in the 1M window (30d ±5d)."
+        },
+        "d90": {
+          "pct": null,
+          "title": "No dated pair in the 1Q window (90d ±10d)."
+        },
+        "d1y": {
+          "pct": null,
+          "title": "No dated pair in the 1Y window (365d ±21d)."
+        },
+        "d3y": {
+          "pct": null,
+          "title": "No dated pair in the 3Y window (1095d ±45d)."
+        }
+      },
+      "spark": {
+        "points": [
+          {
+            "date": "2026-12-01",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-02",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-03",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-04",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-07",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-08",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-09",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-10",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-11",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-14",
+            "price": 4.47
+          }
+        ],
+        "steps": [
+          {
+            "date": "2026-12-01",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-02",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-04",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-05",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-07",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-08",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-10",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-11",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-13",
+            "price": 4.47
+          },
+          {
+            "date": "2026-12-14",
+            "price": 4.47
+          }
+        ],
+        "direction": "flat",
+        "window": null,
+        "svg": "<svg class=\"spark\" viewBox=\"0 0 80 28\" width=\"80\" height=\"28\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"miter\" stroke-linecap=\"butt\" d=\"M2.0,14.0 H10.4 V14.0 H18.9 V14.0 H27.3 V14.0 H35.8 V14.0 H44.2 V14.0 H52.7 V14.0 H61.1 V14.0 H69.6 V14.0 H78.0 V14.0\"/></svg>",
+        "title": "Step chart of dated prints. Carry-forward is for drawing only."
+      },
+      "tape_print": {
+        "usd_per_gpu_hr": 4.47,
+        "n": 1,
+        "term_family": "capacity-blocks",
+        "as_of": "2026-12-14",
+        "show": false
+      }
     }
   ],
   "weather": [

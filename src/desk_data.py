@@ -432,7 +432,7 @@ def term_book(chip):
 
 def chips_payload(silicon, history_points):
     chips = []
-    for c in sorted(silicon.get("chips") or [], key=lambda x: x.get("rank") or 99):
+    for c in sorted(silicon.get("chips") or [], key=lambda x: (x.get("rank") is None, x.get("rank") or 0, x.get("name") or "")):
         disp = c.get("display") or {}
         cfg = disp.get("note") or disp.get("config") or ""
         if cfg:

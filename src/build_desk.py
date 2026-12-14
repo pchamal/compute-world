@@ -827,7 +827,7 @@ def chip_page(s, data, css, domains, venue_url):
         )
     if len(description) > 158:
         description = re.sub(r"[,;: ]+\S*$", "", description[:155]) + "…"
-    ranked = sorted(chips, key=lambda x: x["rank"])
+    ranked = sorted(chips, key=lambda x: (x.get("rank") is None, x.get("rank") or 0, x.get("name") or ""))
     idx = next(i for i, x in enumerate(ranked) if x["id"] == s["id"])
     prev = ranked[idx - 1] if idx else None
     nxt = ranked[idx + 1] if idx + 1 < len(ranked) else None
@@ -920,12 +920,18 @@ def chip_page(s, data, css, domains, venue_url):
         pct = round((s["disp"]["usd"] - s["first"]["price"]) / s["first"]["price"] * 100) if s["first"]["price"] else 0
         kv.append(["Since first print", f"{'+' if pct >= 0 else ''}{pct}%",
                    f"{fmt_usd(s['first']['price'])} on {fmt_date(s['first']['date'])}."])
+    if s.get("rank") is None:
+        rank_row = ["Tape rank", "unranked",
+                    "No liquidity, demand, or frontier score on this card. Rank is not assigned."]
+    else:
+        n_ranked = sum(1 for x in chips if x.get("rank") is not None)
+        rank_row = ["Tape rank", f"{s['rank']} of {n_ranked}",
+                    f"Score {s['score']:.2f}: liquidity {s['liq']}, demand {s['dem']}, frontier {s['fr']}, each 0 to 3. "
+                    f"Ordinal hygiene, not a valuation."]
     kv += [
         ["Availability", s.get("scar") or "", s.get("avail") or ""],
         ["Memory", s.get("mem") or "", ""],
-        ["Tape rank", f"{s['rank']} of {len(chips)}",
-         f"Score {s['score']:.2f}: liquidity {s['liq']}, demand {s['dem']}, frontier {s['fr']}, each 0 to 3. "
-         f"Ordinal hygiene, not a valuation."],
+        rank_row,
     ]
     kv_html = "".join(
         f'<tr><th scope="row">{esc(r[0])}</th><td class="v">{esc(r[1])}</td><td class="d">{esc(r[2])}</td></tr>'
@@ -976,12 +982,12 @@ def chip_page(s, data, css, domains, venue_url):
         )
     prev_html = (
         f'<a rel="prev" href="{root}silicon/{prev["slug"]}/">{logo_el(prev["vendor"], domains)}'
-        f'<span><small>Previous</small><small>Rank {prev["rank"]}</small><b>{esc(prev["name"])}</b></span></a>'
+        f'<span><small>Previous</small><small>{"Unranked" if prev.get("rank") is None else "Rank " + str(prev["rank"])}</small><b>{esc(prev["name"])}</b></span></a>'
         if prev else "<span></span>"
     )
     next_html = (
         f'<a class="next" rel="next" href="{root}silicon/{nxt["slug"]}/"><span><small>Next</small>'
-        f'<small>Rank {nxt["rank"]}</small>'
+        f'<small>{"Unranked" if nxt.get("rank") is None else "Rank " + str(nxt["rank"])}</small>'
         f'<b>{esc(nxt["name"])}</b></span>{logo_el(nxt["vendor"], domains)}</a>'
         if nxt else ""
     )
@@ -993,7 +999,7 @@ def chip_page(s, data, css, domains, venue_url):
 <main><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">compute.world</a><span>›</span><a href="/#silicon">Silicon prices</a><span>›</span><span>{esc(s["name"])}</span></nav>
 <article class="article">
-  <p class="kicker" style="margin-top:18px">Accelerator · Tape rank {s["rank"]} of {len(chips)} · {esc(s["vendor"])}</p>
+  <p class="kicker" style="margin-top:18px">Accelerator · {"Unranked" if s.get("rank") is None else "Tape rank " + str(s["rank"]) + " of " + str(sum(1 for x in chips if x.get("rank") is not None))} · {esc(s["vendor"])}</p>
   <div class="title">{logo_el(s["vendor"], domains, "xl")}<h1>{esc(s["name"])} {"pricing" if s["disp"]["usd"] is None else "rental price"}</h1></div>
   <p class="answer">{lede}</p>
   <div class="meta"><span>Updated {fmt_date(asof)}</span><span>·</span><a href="#cite">Cite this page</a><span>·</span><a href="{SITE}/silicon.json">Data</a><span>·</span><a href="{SITE}/silicon">Full tape</a></div>
@@ -1054,7 +1060,7 @@ def copy_assets(dest):
 def llms_txt(data, rail):
     asof = data["config"]["asOf"]
     top = sorted(data["countries"], key=lambda c: c["rank"])
-    chips = sorted(data["chips"], key=lambda s: s["rank"])
+    chips = sorted(data["chips"], key=lambda s: (s.get("rank") is None, s.get("rank") or 0, s.get("name") or ""))
     lines = [
         "# compute.world",
         "",

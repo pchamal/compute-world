@@ -1,6 +1,6 @@
 # compute.world
 
-> Countries. Compute. Silicon. The world's compute index: 108 countries priced by compute net worth, 20 AI accelerators with sourced rental prices. Updated weekdays. Snapshot 2026-12-14.
+> Countries. Compute. Silicon. The world's compute index: 108 countries priced by compute net worth, 23 AI accelerators with sourced rental prices. Updated weekdays. Snapshot 2026-12-14.
 
 ## Definitions
 - Ceiling: resource ceiling (GW) × $60 to 80B per GW. What a country's identified energy could host, at today's price of a gigawatt.
@@ -159,3 +159,6 @@ Do not strip the citation. Do not invent prices or 0% changes where the tape pri
 - [GH200](https://compute.world/silicon/gh200/): $6.50 per GPU-hour, CoreWeave on-demand, 2026-12-14
 - [RTX PRO 6000 Blackwell](https://compute.world/silicon/rtx-pro-6000-blackwell/): $5.42 per GPU-hour, CoreWeave on-demand, 2026-12-14
 - [TPU v5p](https://compute.world/silicon/tpu-v5p/): $4.20 per GPU-hour, GCP on-demand, 2026-12-14
+- [Rubin HGX](https://compute.world/silicon/rubin-hgx/): $25.83 per GPU-hour, AWS Capacity Blocks, 2026-12-14
+- [Trainium3](https://compute.world/silicon/trainium3/): $4.47 per GPU-hour, AWS Capacity Blocks u-trn3x64, 2026-12-14
+- [Vera Rubin NVL72](https://compute.world/silicon/vera-rubin-nvl72/): $28.93 per GPU-hour, AWS Capacity Blocks u-p7-verarubinx72, 2026-12-14
