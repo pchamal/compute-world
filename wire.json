@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "id": "usa-ercot-impact-report-429-data-centres-177gw-two-thirds-no-end-use-customer-4tn-2026-12-10",
+      "date": "2026-12-10",
+      "title": "United States: ERCOT's data centre impact report covers 429 Texas projects seeking about 177 GW, two-thirds with no end-use customer under contract; PUC reviews it on 17 December",
+      "summary": "ERCOT's 10 December Data Center State and Community Impact Report, built from developer responses on 429 data centres and crypto-mining sites, says they collectively request about 177 GW of grid capacity against a 91 GW summer peak record, plan about $4 trillion of capital investment, and that two-thirds have no end-use customer under contract (35% of large loads versus 11% of medium loads have one), per Utility Dive on 11 December. Only 14 sites expect no net grid draw in 2032, and of about 185 GW of reported on-site nameplate generation only about 60 GW is primary generation, the rest is backup. ERCOT will discuss the reports with the PUC at its 17 December open meeting and resume the Batch Zero study in January. Caveat: the report does not assess reliability or resource adequacy, and respondents' MW are developer requests, not forecasts. Country conversion: the first audited view of Texas demand says the queue measures interest, not signed demand, which is the key filter on US grid-limited capacity.",
+      "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+      "source": "ERCOT news release, 10 Dec 2026; Utility Dive, 11 Dec 2026; Texas Public Radio, 13 Dec 2026",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Grid",
+        "Policy",
+        "Build"
+      ],
+      "score": 32
+    },
+    {
+      "id": "usa-spacex-164bn-four-supercomputer-campuses-cochise-county-arizona-approval-3-6bn-grid-24gwh-battery-2026-12-10",
+      "date": "2026-12-10",
+      "title": "United States: SpaceX says four US supercomputer campuses total $164 billion and Cochise County, Arizona approved its campus; it pledges $3.6 billion of grid upgrades and 24 GWh of batteries",
+      "summary": "In a 10 December blog post and posts on X, SpaceX said Cochise County granted special use authorization for its planned Arizona supercomputer campus, and put projected investment across four US campuses (Memphis, Tennessee; Southaven, Mississippi; Cochise County, Arizona; Starbase, Texas) at $164 billion, per Benzinga via Yahoo Finance on 12 December. SpaceX says it will fund $3.6 billion of Arizona grid upgrades and a 24 GWh battery system, and projects power cost declines of 10% to 40% for Sulphur Springs Valley Electric Cooperative members; it also cites 5,500 construction and 1,000 permanent Arizona jobs. Caveat: trade coverage describes the approval as land-use consent without a binding construction guarantee, and the cost-decline figure is a company projection. Country conversion: a $164 billion four-campus plan with a local land-use approval and self-funded grid upgrades moves US private AI capacity from announcement toward permitted sites.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-spacex-unveils-164-190008864.html",
+      "source": "SpaceX blog and X post, 10 Dec 2026; Benzinga via Yahoo Finance, 12 Dec 2026; Converge Digest, 12 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Build",
+        "Grid",
+        "Energy"
+      ],
+      "score": 30
+    },
+    {
+      "id": "uk-stack-infrastructure-several-billions-first-uk-campus-watford-letchmore-heath-grid-upgrade-delayed-to-2031-2026-12-13",
+      "date": "2026-12-13",
+      "title": "United Kingdom: Stack Infrastructure tells Ofgem its Watford-area data centre plan of 'several billions' hinges on a Letchmore Heath grid upgrade already pushed 18 months to January 2031",
+      "summary": "The Telegraph reported on 13 December that Stack Infrastructure, which works on OpenAI's Stargate project, is lining up 'several billions' of investment for a data centre north-west of London and is seeking a grid connection as part of a roughly 1 billion pound National Grid upgrade near Watford. In a letter to Ofgem responding to a grid consultation, Stack says its site and five other major sites worth billions depend on the Letchmore Heath upgrade, which has already slipped 18 months to January 2031, and warns further delay could jeopardise the project's viability. Ark (Elliott-owned) and Equinix are also reported planning multibillion-pound projects on the M25 and M1 edges. Caveat: single outlet citing the Ofgem letter; no capacity in MW is stated. Country conversion: UK London-ring capacity is gated by a 2031 transmission date, not by capital.",
+      "url": "https://www.telegraph.co.uk/business/2026/12/13/openai-partner-aims-to-buck-data-centre-slump-with-first-uk/",
+      "source": "The Telegraph, 13 Dec 2026, citing Stack letter to Ofgem",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "GBR"
+      ],
+      "flags": "🇬🇧",
+      "tags": [
+        "Grid",
+        "Build",
+        "Policy"
+      ],
+      "score": 24
+    },
+    {
       "id": "usa-ercot-batch-zero-234-of-252-large-loads-qualify-18-projects-11gw-out-rowan-pauses-400mw-temple-2026-12-10",
       "date": "2026-12-10",
       "title": "United States: ERCOT's Batch Zero audit clears 234 of 252 large loads (155.6 GW) and drops 18 projects (about 11.2 GW); Rowan pauses its 400 MW Temple, Texas campus",
@@ -7074,6 +7134,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-11",
-  "note": "Wire refresh 2026-12-11: added usa-ercot-batch-zero-234-of-252-large-loads-qualify-18-projects-11gw-out-rowan-pauses-400mw-temple-2026-12-10, usa-house-rejects-ndaa-rule-197-224-match-act-ai-overwatch-chip-security-act-provisions-stall-2026-12-10, usa-nvidia-huang-hsci-to-retain-ownership-of-systems-for-regional-cloud-providers-end-to-end-compliance-2026-12-10, taiwan-tsmc-november-revenue-nt561-91bn-up-63-5pct-yoy-down-4-3pct-mom-ytd-nt5-05tn-2026-12-10, australia-nsw-finalises-mandatory-new-renewables-matching-for-data-centres-15mw-plus-pay-own-network-upgrades-2026-12-11, finland-government-bill-he-354-2026-grid-connection-priority-procedure-four-groups-data-centres-2026-12-10. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a fifth session."
+  "updated": "2026-12-14",
+  "note": "Wire refresh 2026-12-14: added usa-ercot-impact-report-429-data-centres-177gw-two-thirds-no-end-use-customer-4tn-2026-12-10, usa-spacex-164bn-four-supercomputer-campuses-cochise-county-arizona-approval-3-6bn-grid-24gwh-battery-2026-12-10, uk-stack-infrastructure-several-billions-first-uk-campus-watford-letchmore-heath-grid-upgrade-delayed-to-2031-2026-12-13. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a sixth session."
 }
