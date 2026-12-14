@@ -17,8 +17,8 @@ updated = D["as_of"]
 nice_upd = nice_day(updated)
 nice_short = datetime.strptime(updated, "%Y-%m-%d").strftime("%d %b %Y")
 projects = D["projects"]
-if len(projects) != 250:
-    raise SystemExit(f"expected 250 projects, got {len(projects)}")
+if len(projects) != 262:
+    raise SystemExit(f"expected 262 projects, got {len(projects)}")
 
 GRAIN_LABEL = {
     "it_capacity": "IT capacity",
