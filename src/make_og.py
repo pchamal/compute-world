@@ -18,7 +18,7 @@ os.makedirs(os.path.join(ROOT, "deploy"), exist_ok=True)
 
 S = json.load(open(os.path.join(ROOT, "silicon.json")))
 B = json.load(open(os.path.join(ROOT, "brief.json")))
-chips = sorted(S["chips"], key=lambda c: c["rank"])
+chips = sorted(S["chips"], key=lambda c: (c.get("rank") is None, c.get("rank") or 0, c.get("name") or ""))
 n_chips = len(chips)
 by_id = {c["id"]: c for c in chips}
 

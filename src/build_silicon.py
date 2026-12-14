@@ -22,7 +22,11 @@ open(HIST_PATH, "a").write("\n")
 json.dump(S, open(os.path.join(ROOT, "silicon.json"), "w"), indent=2, ensure_ascii=False)
 open(os.path.join(ROOT, "silicon.json"), "a").write("\n")
 SRC = {s["id"]: s for s in S["sources"]}
-chips = sorted(S["chips"], key=lambda c: c["rank"])
+def _rank_key(c):
+    rank = c.get("rank")
+    return (rank is None, rank if rank is not None else 0, c.get("name") or "")
+
+chips = sorted(S["chips"], key=_rank_key)
 H100_ASOF = nice_day(S.get("updated"))
 _h100 = next((c for c in chips if c.get("id") == "nvidia-h100-sxm-80gb"), {})
 _h100_disp = _h100.get("display") or {}
@@ -282,6 +286,8 @@ def weather_html(items, href_prefix="#"):
 
 
 for c in chips:
+    if c.get("score") is None:
+        continue
     got, exp = c["score"], expected_score(c)
     if abs(got - exp) > 0.001:
         sys.exit(f"score mismatch {c['id']}: json={got} formula={exp}")
@@ -311,8 +317,11 @@ for i, c in enumerate(chips):
     stripe = "odd" if i % 2 == 0 else "even"
     slug = chip_slug(c.get("id"), c.get("vendor"))
     name_link = f'<a href="/silicon/{html.escape(slug)}/">{html.escape(c["name"])}</a>'
-    rows.append(f'''<tr class="chiprow {stripe}" id="{html.escape(c["id"])}" data-id="{html.escape(c["id"])}" data-vendor="{html.escape(c["vendor"])}" data-rank="{c["rank"]}" data-score="{c["score"]}" data-price="{d["usd_per_gpu_hr"] if d.get("usd_per_gpu_hr") is not None else ""}" data-m1="{term_px("m1")}" data-q1="{term_px("q1")}" data-y1="{term_px("y1")}" data-y3="{term_px("y3")}" data-d30="{"" if d30 is None else d30}" data-d90="{"" if d90 is None else d90}" data-d1y="{"" if d1y is None else d1y}" data-d3y="{"" if d3y is None else d3y}" data-venues="{nven}" tabindex="0" role="button" aria-expanded="false" aria-controls="drawer">
-  <td class="num" data-col="rank">{c["rank"]}</td>
+    rank_attr = "" if c.get("rank") is None else c["rank"]
+    score_attr = "" if c.get("score") is None else c["score"]
+    rank_cell = "unranked" if c.get("rank") is None else c["rank"]
+    rows.append(f'''<tr class="chiprow {stripe}" id="{html.escape(c["id"])}" data-id="{html.escape(c["id"])}" data-vendor="{html.escape(c["vendor"])}" data-rank="{rank_attr}" data-score="{score_attr}" data-price="{d["usd_per_gpu_hr"] if d.get("usd_per_gpu_hr") is not None else ""}" data-m1="{term_px("m1")}" data-q1="{term_px("q1")}" data-y1="{term_px("y1")}" data-y3="{term_px("y3")}" data-d30="{"" if d30 is None else d30}" data-d90="{"" if d90 is None else d90}" data-d1y="{"" if d1y is None else d1y}" data-d3y="{"" if d3y is None else d3y}" data-venues="{nven}" tabindex="0" role="button" aria-expanded="false" aria-controls="drawer">
+  <td class="num" data-col="rank">{rank_cell}</td>
   <td class="chip" data-col="name"><span class="cn">{name_link}</span><span class="tick">{tick}</span></td>
   <td class="price" data-col="price">
     <span class="px">{html.escape(display_px(d))}</span>
@@ -332,7 +341,7 @@ for i, c in enumerate(chips):
   {spark_cell(c)}
   <td class="also" data-col="also"><span class="also-t">{also_text}</span></td>
   <td class="venues" data-col="venues">{venue_bar(c)}</td>
-  <td class="num score" data-col="score">{c["score"]:.2f}</td>
+  <td class="num score" data-col="score">{"" if c.get("score") is None else f"{c['score']:.2f}"}</td>
 </tr>''')
 
 omitted = "".join(
@@ -829,7 +838,8 @@ document.querySelectorAll(".chips .chip").forEach(function(ch){{
           var map={{price:"price",score:"score",rank:"rank",d30:"d30",d90:"d90",d1y:"d1y",d3y:"d3y",d7:"d7",venues:"venues",m1:"m1",q1:"q1",y1:"y1",y3:"y3"}};
           var an = parseFloat(a.dataset[map[key]||"rank"]);
           var bn = parseFloat(b.dataset[map[key]||"rank"]);
-          if(isNaN(an)) an = -Infinity; if(isNaN(bn)) bn = -Infinity;
+          if(isNaN(an)) an = (key==="rank" ? Infinity : -Infinity);
+          if(isNaN(bn)) bn = (key==="rank" ? Infinity : -Infinity);
           return (an-bn)*state.dir;
         }}
         return (av.textContent.trim().toLowerCase()).localeCompare(bv.textContent.trim().toLowerCase())*state.dir;
@@ -861,7 +871,7 @@ rss_items = "".join(f'''
     <link>https://compute.world/silicon#{c["id"]}</link>
     <guid isPermaLink="false">compute.world/silicon#{c["id"]}</guid>
     <pubDate>{datetime.strptime(S["updated"], "%Y-%m-%d").strftime("%a, %d %b %Y")} 12:00:00 GMT</pubDate>
-    <description>{html.escape(c["name"])} ({html.escape(c["vendor"])}, {html.escape(c["memory"])}): display {html.escape(display_px(c["display"]))} {html.escape(c["display"]["label"])} as of {html.escape(nice_date(c["display"]["as_of"]))}. {html.escape(c.get("also", {}).get("text") or "")}. Score {c["score"]:.2f}. {html.escape(c["scarcity"])} More: https://compute.world/silicon#{c["id"]}</description>
+    <description>{html.escape(c["name"])} ({html.escape(c["vendor"])}, {html.escape(c["memory"])}): display {html.escape(display_px(c["display"]))} {html.escape(c["display"]["label"])} as of {html.escape(nice_date(c["display"]["as_of"]))}. {html.escape(c.get("also", {}).get("text") or "")}. {"Score " + format(c["score"], ".2f") + ". " if c.get("score") is not None else ""} {html.escape(c["scarcity"])} More: https://compute.world/silicon#{c["id"]}</description>
   </item>''' for c in chips)
 
 RSS = f'''<?xml version="1.0" encoding="UTF-8"?>
