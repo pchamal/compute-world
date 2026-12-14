@@ -604,7 +604,7 @@ def _term_label(quote, slot):
     if "digitalocean" in v.lower() and ("12m" in tl or "reserved" in tl):
         return "DO 12m"
     if "1cc" in tl or "1-click" in tl:
-        return "1CC 2w–1y"
+        return "1CC 2w-1y"
     if "semianalysis" in v.lower():
         return "SA 1y · as_of 2026-03/04"
     if v.lower().startswith("gcp") and slot == "y3":
@@ -1181,14 +1181,14 @@ def _confirm_self_check():
                     },
                     {
                         "venue": "Lambda",
-                        "term": "1CC 2w–1y",
+                        "term": "1CC 2w-1y",
                         "config": "1cc-16",
                         "usd_per_gpu_hr": 9.86,
                         "as_of": "2026-09-15",
                     },
                     {
                         "venue": "Lambda",
-                        "term": "1CC 2w–1y",
+                        "term": "1CC 2w-1y",
                         "config": "1cc-256",
                         "usd_per_gpu_hr": 8.87,
                         "as_of": "2026-09-15",
@@ -1265,7 +1265,7 @@ def _confirm_self_check():
             {
                 "chip": "chip-a",
                 "venue": "Lambda",
-                "term": "1CC 2w–1y",
+                "term": "1CC 2w-1y",
                 "config": "256+-sxm",
                 "price": 8.87,
                 "date": "2026-10-09",
