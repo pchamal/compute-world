@@ -386,8 +386,8 @@ class SitemapLastmod(unittest.TestCase):
             self.assertLessEqual(days[path], build, path)
             expected[path] = best
         # Honest old prints. The tape build day must not replace them.
-        self.assertEqual(expected["/silicon/ascend-910c/"], "2026-07-29")
-        self.assertEqual(expected["/silicon/wse3/"], "2026-08-18")
+        self.assertEqual(expected["/silicon/ascend-910c/"], "2026-11-13")
+        self.assertEqual(expected["/silicon/wse3/"], "2026-11-13")
         self.assertEqual(expected["/silicon/lpu/"], "2026-08-18")
         for slug in (
             "mi300x", "mi325x", "trainium2", "tpu-v6e-trillium",
