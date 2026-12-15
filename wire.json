@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "usa-oracle-q2-fy27-rpo-638bn-42bn-new-oci-abilene-complete-capex-31bn-fcf-neg-24bn-2026-12-14",
+      "date": "2026-12-14",
+      "title": "United States: Oracle reports RPO of $638 billion after removing contracts under the Commerce remote-access rule, books $42 billion of new cloud contracts, and says Abilene is fully delivered",
+      "summary": "Oracle's Q2 FY27 release on 14 December reports total revenue of $22.1 billion (+38%), cloud infrastructure revenue of $10.0 billion (+146%), and RPO of $638 billion, up $115 billion year on year but down from $664 billion at the end of August. New cloud infrastructure contracts of $42 billion were signed with Google, Meta and others, and the company says it completed its gigawatt-scale Abilene, Texas campus ahead of schedule. On the call management said RPO reflects the removal of certain contracts following the Commerce Department's interim final rule on remote access to advanced semiconductors, that most of that value was replaced within the quarter and the rest in early December after quarter close. Capex was about $31 billion in the quarter and free cash flow negative $24.4 billion, with FY27 capex guidance of $90 to $95 billion (about $70 billion net cash outlay) reaffirmed and 2H FY27 free cash flow guided to about negative $5 billion. Oracle also says its $20 billion equity and notes raise leaves it funded through FY30 excluding refinancing. Caveat: the call transcript is a third-party record and the 10-Q was due the next day. Country conversion: the largest US contracted AI backlog is now partly shaped by export policy, and a gigawatt Texas campus has moved from build to billing.",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "source": "Oracle Q2 FY27 earnings release, 14 Dec 2026; Motley Fool call transcript, 15 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Cloud",
+        "Capital",
+        "Economics",
+        "Policy"
+      ],
+      "score": 46
+    },
+    {
+      "id": "usa-puct-approves-aws-vistra-comanche-peak-1-2gw-behind-the-meter-project-spectrum-5bn-2026-12-11",
+      "date": "2026-12-11",
+      "title": "United States: Texas PUC approves AWS taking up to 1.2 GW behind the meter from Vistra's Comanche Peak nuclear plant for a data centre campus of up to $5 billion",
+      "summary": "Data Center Dynamics reported on 14 December that all five Public Utility Commission of Texas commissioners approved on 11 December the net metering arrangement under which AWS will buy up to 1.2 GW from the 2.4 GW Comanche Peak plant in Somervell County, with the rest of the output staying on the ERCOT grid. The power feeds an AWS data centre on about 435 acres next to the plant, called Project Spectrum, described as up to $5 billion and 18 buildings with work under way. Delivery is expected to start in Q4 2027 and ramp to full contracted capacity in 2032 under a 20-year PPA with options for 20 more; the deal was signed in September 2025 and the buyer was not named then. Approval carries six ERCOT conditions, chiefly that AWS must be able to fully curtail within 30 minutes of an ERCOT instruction in qualifying emergencies, plus limits on demand response participation and a regulatory review 36 to 60 months after approval. Caveat: single trade-press source; the PUCT order itself was not read. Country conversion: a regulator-cleared, conditioned nuclear behind-the-meter supply is the kind of signed power the ERCOT queue lacks.",
+      "url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+      "source": "Data Center Dynamics, 14 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Hyperscaler",
+        "Energy",
+        "Policy",
+        "Build"
+      ],
+      "score": 40
+    },
+    {
+      "id": "canada-aeso-cuts-large-data-centre-threshold-75-to-20mw-zero-bridging-first-byog-window-6-jan-2027-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Canada: Alberta's grid operator cuts the large data centre threshold from 75 MW to 20 MW and drops bridging power for the first bring-your-own-generation round",
+      "summary": "AESO's 11 December update, issued after a 10 December request from the Government of Alberta, lowers the large data centre threshold from 75 MW to 20 MW effective that day, citing more than 1,400 MW of requests sized at about 74.9 MW to stay under the old line. Data centres of 20 to 75 MW now face the same curtailment priority and site control, zoning, financing and permit criteria as larger ones, and AESO says it may go to 10 MW. The draft 1,600 MW of bridging access for the first intake is removed, so load and generation must arrive together, and the first bring-your-own-generation window opens on 6 January 2027, with more detail promised by then. Per The Logic, up to 1,250 MW of demand may be met by underutilized existing plants. Caveat: the rule changes eligibility and timing, it does not cancel any named project. Country conversion: Canada's largest data centre queue is being converted from grid-first to generation-first, which slows near-term MW and favours projects that already hold power.",
+      "url": "https://aeso.ca/grid/connecting-to-the-grid/large-load-projects/large-load-integration-phase-2a-byog-update-and-connection-process-changes/",
+      "source": "AESO stakeholder update, 11 Dec 2026; The Logic, 14 Dec 2026; Pembina Institute, 11 Dec 2026; Canada's National Observer, 14 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "CAN"
+      ],
+      "flags": "🇨🇦",
+      "tags": [
+        "Policy",
+        "Energy",
+        "Grid"
+      ],
+      "score": 38
+    },
+    {
+      "id": "france-mistral-229m-euro-bank-debt-les-ulis-compute-first-garantie-projets-strategiques-2026-12-15",
+      "date": "2026-12-15",
+      "title": "France: Mistral closes EUR 229 million of bank debt for AI compute at Les Ulis, the first compute deal under the state's Garantie des Projets Strategiques",
+      "summary": "The Next Web reported on 15 December that Mistral announced EUR 229 million of financing from La Banque Postale, Credit Agricole CIB, Natixis CIB, BNP Paribas, Bpifrance and HSBC to add AI compute at Les Ulis, south of Paris, with Bpifrance Assurance Export covering part of lender risk. Mistral says it is the first AI compute financing backed by the Garantie des Projets Stratégiques. It follows $830 million of debt in March for GPUs at a data centre outside Paris and a EUR 3 billion Series D in September; Mistral has said it wants 200 MW across Europe by the end of 2027. Caveat: single trade-press source, the Mistral announcement itself was not read, and no MW or GPU count was given for Les Ulis. Country conversion: a French state guarantee now underwrites domestic AI compute debt, moving sovereign compute from stated intent to bank-financed capacity.",
+      "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing",
+      "source": "The Next Web, 15 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "FRA"
+      ],
+      "flags": "🇫🇷",
+      "tags": [
+        "Capital",
+        "Finance",
+        "Build"
+      ],
+      "score": 26
+    },
+    {
       "id": "usa-ercot-impact-report-429-data-centres-177gw-two-thirds-no-end-use-customer-4tn-2026-12-10",
       "date": "2026-12-10",
       "title": "United States: ERCOT's data centre impact report covers 429 Texas projects seeking about 177 GW, two-thirds with no end-use customer under contract; PUC reviews it on 17 December",
@@ -7134,6 +7216,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-14",
-  "note": "Wire refresh 2026-12-14: added usa-ercot-impact-report-429-data-centres-177gw-two-thirds-no-end-use-customer-4tn-2026-12-10, usa-spacex-164bn-four-supercomputer-campuses-cochise-county-arizona-approval-3-6bn-grid-24gwh-battery-2026-12-10, uk-stack-infrastructure-several-billions-first-uk-campus-watford-letchmore-heath-grid-upgrade-delayed-to-2031-2026-12-13. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a sixth session."
+  "updated": "2026-12-15",
+  "note": "Wire refresh 2026-12-15: added usa-oracle-q2-fy27-rpo-638bn-42bn-new-oci-abilene-complete-capex-31bn-fcf-neg-24bn-2026-12-14, usa-puct-approves-aws-vistra-comanche-peak-1-2gw-behind-the-meter-project-spectrum-5bn-2026-12-11, canada-aeso-cuts-large-data-centre-threshold-75-to-20mw-zero-bridging-first-byog-window-6-jan-2027-2026-12-11, france-mistral-229m-euro-bank-debt-les-ulis-compute-first-garantie-projets-strategiques-2026-12-15. Tape: 69 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; public list prices unchanged for a seventh session."
 }

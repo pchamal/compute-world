@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-14",
-  "title": "Compute brief - 14 December 2026",
-  "description": "Washington avoids a shutdown (82-14, funded to 19 March) while Oracle reports tonight under the heaviest funding scrutiny of the AI build; ERCOT's impact report says two-thirds of 429 Texas data centres have no end-use customer; SpaceX puts four campuses at $164 billion; Stack tells Ofgem a UK grid upgrade has slipped to 2031. Tape: 69 confirms, 0 ticks, 0 NEW.",
-  "og_kicker": "Interest is not demand.",
-  "lede": "Capital is now being asked to prove its customers. ERCOT's 10 December impact report, drawn from 429 Texas data centre and crypto sites asking for about 177 GW against a 91 GW summer peak record, says two-thirds have no end-use customer under contract (35% of large loads, 11% of medium) and only 14 expect no net grid draw in 2032; the same day SpaceX put four US supercomputer campuses at $164 billion and said Cochise County, Arizona approved its site. Tonight Oracle reports fiscal Q2 after the close, with backlog of $664 billion (about half OpenAI, per press accounts) and funding of its remaining 6.15 GW as the questions; OpenAI's reported $50 billion annualized revenue, nearly 20% short of its internal Q4 target (WSJ via CNBC, 4 Dec), is the backdrop. The shutdown risk is gone: the Senate passed the House stopgap 82-14 on Friday night and Trump signed it on Saturday, funding most agencies to 19 March. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a sixth session.",
+  "updated": "2026-12-15",
+  "title": "Compute brief - 15 December 2026",
+  "description": "Oracle reports RPO of $638 billion, down from $664 billion after contracts removed under the Commerce remote-access rule, with $42 billion of new cloud contracts and Abilene complete; Texas clears AWS to take 1.2 GW from Comanche Peak; Alberta cuts its large data centre line to 20 MW; Mistral lands state-backed debt in France. Tape: 69 confirms, 0 ticks, 0 NEW.",
+  "og_kicker": "Backlog meets policy.",
+  "lede": "Oracle's fiscal Q2 shows the AI backlog is now being edited by export policy: RPO ended at $638 billion, down from $664 billion in August, after Oracle removed contracts under the Commerce Department's remote-access rule, even as it booked $42 billion of new cloud infrastructure contracts with Google, Meta and others and finished its gigawatt Abilene campus. Capex was about $31 billion for the quarter and free cash flow negative $24.4 billion, with the $90 to $95 billion FY27 capex guide reaffirmed. The grid side is tightening in parallel: Texas regulators approved a conditioned 1.2 GW nuclear behind-the-meter supply for AWS, and Alberta cut its large data centre threshold from 75 MW to 20 MW and dropped bridging power. Tape: 69 confirms, 0 ticks, 0 NEW. Public list prices did not move for a seventh session.",
   "countries": [
     {
-      "id": "usa-ercot-impact-report",
+      "id": "usa-oracle-q2",
       "name": "United States",
       "slug": "united-states",
-      "note": "ERCOT impact report: 429 sites, about 177 GW requested, two-thirds with no end-use customer (Wire, 10 Dec); SpaceX $164 billion across four campuses, Cochise County approval, $3.6 billion Arizona grid upgrades, 24 GWh batteries (Wire, 10 Dec)."
+      "note": "Oracle RPO $638 billion, $42 billion new contracts, Abilene complete, capex about $31 billion (Wire, 14 Dec); PUCT approves AWS 1.2 GW at Comanche Peak, Project Spectrum up to $5 billion (Wire, 11 Dec)."
+    },
+    {
+      "id": "can-aeso",
+      "name": "Canada",
+      "slug": "canada",
+      "note": "AESO lowers the large data centre threshold to 20 MW, removes 1,600 MW of draft bridging; first BYOG window opens 6 Jan 2027 (Wire, 11 Dec)."
+    },
+    {
+      "id": "fra-mistral-les-ulis",
+      "name": "France",
+      "slug": "france",
+      "note": "Mistral raises EUR 229 million of bank debt for Les Ulis compute, first under the Garantie des Projets Strategiques (Wire, 15 Dec)."
     },
     {
       "id": "gbr-stack-letchmore",
       "name": "United Kingdom",
       "slug": "united-kingdom",
-      "note": "Stack Infrastructure tells Ofgem its 'several billions' Watford-area plan depends on a Letchmore Heath grid upgrade already delayed 18 months to January 2031 (Wire, 13 Dec)."
-    },
-    {
-      "id": "twn-tsmc-nov",
-      "name": "Taiwan",
-      "slug": "taiwan",
-      "note": "Economy ministry is in contact with Nvidia over its 10-Q review of Taiwan deliveries to one customer; TSMC November revenue NT$561.91 billion, up 63.5% (Wire, 9 and 10 Dec)."
-    },
-    {
-      "id": "swe-grid-pause",
-      "name": "Sweden",
-      "slug": "sweden",
-      "note": "Svenska kraftnat suspended new 50 MW plus connection decisions to 30 June 2027; applications reached 8.2 GW by 1 November (Le Monde, 13 Dec; Wire, 3 Dec)."
+      "note": "Stack Infrastructure tells Ofgem its 'several billions' Watford-area plan depends on a Letchmore Heath grid upgrade delayed to January 2031 (Wire, 13 Dec)."
     }
   ],
   "silicon": [
@@ -37,10 +37,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -48,10 +48,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -59,10 +59,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print; node $64.56"
+      "note": "Confirm vs 14 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -70,10 +70,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print; node $115.04"
+      "note": "Confirm vs 14 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -81,10 +81,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -92,10 +92,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -103,10 +103,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -114,10 +114,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -125,10 +125,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -136,10 +136,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -147,10 +147,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -158,10 +158,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print"
+      "note": "Confirm vs 14 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -169,107 +169,87 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 11 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 14 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
-      "id": "oracle-dec14",
-      "name": "Oracle Q2 FY27 results tonight, 14 December, call 4 pm CT",
-      "note": "Capex versus the $90 to 95 billion plan, funding of the remaining 6.15 GW, prepayments, lease commitments, RPO."
-    },
-    {
-      "id": "pjm-bra",
-      "name": "PJM 2029/30 capacity auction",
-      "note": "Bidding window 9 to 15 December; results due 22 December. Market monitor says data centres add $5 to 10 billion; consumer advocates' FERC complaint pending."
+      "id": "oracle-10q",
+      "name": "Oracle 10-Q, 15 December",
+      "note": "Language on removed contracts, replacement contracts signed in early December, lease commitments."
     },
     {
       "id": "ercot-puc-dec17",
       "name": "PUC open meeting 17 December on ERCOT reports",
-      "note": "Batch Zero study resumes in January."
+      "note": "Batch Zero study resumes in January; PUC also votes on transmission cost allocation (Texas Tribune says Thursday)."
     },
     {
       "id": "dec17",
       "name": "Micron results and Lutnick before Senate Banking 17 December",
-      "note": "Memory pricing after Bernstein's downgrade and Samsung's reported Q4 DRAM increase; Commerce enforcement."
+      "note": "Memory pricing and Commerce enforcement."
     },
     {
-      "id": "ndaa-retry",
-      "name": "NDAA after the failed rule",
-      "note": "Chip export provisions (MATCH, AI Overwatch, Chip Security Act) ride on it; this Congress ends 3 January."
+      "id": "pjm-bra",
+      "name": "PJM 2029/30 capacity auction",
+      "note": "Results due 22 December."
+    },
+    {
+      "id": "aeso-byog",
+      "name": "AESO BYOG1 window",
+      "note": "Opens 6 January 2027; more rules promised by then."
     },
     {
       "id": "nscale-monarch",
       "name": "Nscale Monarch financing",
-      "note": "Company targets close in Q1 2027; no restart date given."
+      "note": "Company targets close in Q1 2027; Nvidia backstop talks reported."
     }
   ],
   "sources": [
     {
-      "name": "ERCOT: Data Center State and Community Impact Report",
-      "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+      "name": "Oracle: Q2 FY27 earnings release, 14 Dec 2026",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
       "note": "Lead and Wire: United States."
     },
     {
-      "name": "ERCOT news release, 10 Dec 2026",
-      "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
-      "note": "PUC 17 Dec; Batch Zero resumes January."
+      "name": "Motley Fool: Oracle Q2 2027 earnings call transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript/",
+      "note": "Lead: RPO removal and replacement, capex timing."
     },
     {
-      "name": "Utility Dive: Most data centers planned in Texas have no end-use customer under contract",
-      "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
-      "note": "Lead and Wire: United States."
+      "name": "Data Center Dynamics: PUCT signs off on 1.2GW AWS power deal at Comanche Peak",
+      "url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+      "note": "Wire: United States."
     },
     {
-      "name": "Benzinga via Yahoo Finance: SpaceX unveils $164 billion supercomputer expansion plan",
-      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-spacex-unveils-164-190008864.html",
-      "note": "Lead and Wire: United States."
+      "name": "AESO: Large Load Integration Phase 2A update, 11 Dec 2026",
+      "url": "https://aeso.ca/grid/connecting-to-the-grid/large-load-projects/large-load-integration-phase-2a-byog-update-and-connection-process-changes/",
+      "note": "Wire: Canada."
     },
     {
-      "name": "The Telegraph: OpenAI partner aims to buck data centre slump with first UK site",
-      "url": "https://www.telegraph.co.uk/business/2026/12/13/openai-partner-aims-to-buck-data-centre-slump-with-first-uk/",
-      "note": "Wire: United Kingdom."
+      "name": "The Logic: Alberta puts the brakes on its data-centre boom",
+      "url": "https://thelogic.co/news/alberta-lower-data-centre-threshold/",
+      "note": "Wire: Canada."
     },
     {
-      "name": "CNBC: Oracle stock, financing outlook before earnings",
-      "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-      "note": "Lead: Oracle funding questions."
+      "name": "The Next Web: Mistral raises EUR 229M in state-backed debt",
+      "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing",
+      "note": "Wire: France."
     },
     {
-      "name": "CNBC: OpenAI trails Q4 revenue target, WSJ reports",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "note": "Lead: OpenAI revenue backdrop."
+      "name": "CoreWeave: closes $4.3 billion investment-grade facility, 14 Dec 2026",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4-3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx",
+      "note": "Context: closes the facility priced on 7 Dec; SOFR plus 300, matures Dec 2032."
     },
     {
-      "name": "AP: Senate passes stopgap bill to keep government open",
-      "url": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
-      "note": "Lead: 82-14, funded to 19 March."
+      "name": "Texas Tribune: Texas weighs shifting power grid costs to data centers",
+      "url": "https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/",
+      "note": "Watch: PUC transmission cost vote."
     },
     {
-      "name": "Roll Call: Trump signs funding extension",
-      "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown/",
-      "note": "Lead: signed 12 Dec."
-    },
-    {
-      "name": "Latitude Media: PJM's most awkward capacity auction yet",
-      "url": "https://www.latitudemedia.com/news/pjms-most-awkward-capacity-auction-yet/",
-      "note": "Watch: PJM."
-    },
-    {
-      "name": "Le Monde: Northern Europe puts the brakes on data centers",
-      "url": "https://www.lemonde.fr/en/economy/article/2026/12/13/northern-europe-puts-the-brakes-on-data-centers_6802832_19.html",
-      "note": "Sweden and Norway grid pauses."
-    },
-    {
-      "name": "The Straits Times (AFP): Taiwan seeks Nvidia explanation on reported chip export violations",
-      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-seeks-nvidia-explanation-on-reported-chip-export-violations",
-      "note": "Taiwan context."
-    },
-    {
-      "name": "Lambda Cloud pricing (live re-read 14 Dec 2026)",
+      "name": "Lambda Cloud pricing (live re-read 15 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 confirm."
     },
@@ -296,7 +276,7 @@
     {
       "name": "AWS Capacity Blocks pricing",
       "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-      "note": "P6-B300 $16.146 and Vera Rubin NVL72 $28.93 confirm."
+      "note": "P6-B300 and Vera Rubin NVL72 confirm."
     }
   ]
 }
