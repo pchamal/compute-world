@@ -1,19 +1,7 @@
 {
- "generated": "2026-12-16 05:58 UTC",
+ "generated": "2026-12-16 15:56 UTC",
  "note": "Machine-gathered candidates. Human review required before any item enters wire.json.",
  "candidates": [
-  {
-   "title": "Centix signs $6.8bn deal for 50MW sovereign AI campus at Al Ain Airport - Data Centre Solutions",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVktMWFJ2QTdqaEJNS1AwLWVCRGFyQTRSaERzWTBZSl9VUC1XNHhiNXE2Y2dVVGtzRHBad1c3M0FHb0c5Zk90dDlXbkJDeDdaeXoySkVLNUtMT2pxY0Y2X2lqZnpkMVhBejhxR2hzZnlSWW40NjFnZTc5RnpObXFUTVpzU0hPVEx5elVxQldQOUdnVWVfbEVmM3hYTmwtUUJaVk5NeWY5QVdUSllJdkE?oc=5",
-   "source": "Data Centre Solutions",
-   "date": "2026-12-09",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 73,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
   {
    "title": "Taiwan's Lai Ching-te Unveils Smart Nation Initiative, $100 Billion Over Decade for 2GW of Computing Power - finance.biggo.com",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHUUZlTnhZVGk1OGx3clhvNkpyRjZpempYVXg3Z0xUWFV5U0FlVjZwemdTZ1BfNGlhTHNlUFRBVTd0cl9ab0N1QjZmc0ptVGxnUDd3SzlvbVBLZ3prZ0x5cDhGcG5Yd1ctRmE1UWFJWl95TTZ3M1E?oc=5",
@@ -39,18 +27,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-14",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 73,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "SpaceX's $50 billion Arizona AI data center clears its first hurdle, but the 6GW power question is still wide open - TechRadar",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmNnUTZqS0w1akJaMkRIcHVNTV9WZ3VzTFVBbWN3bGNySV9lVDRZWWs4N0tfbDBUanBHakR3QkFOZU1ZZ3VqeFlhWklrZVdYZDhaMmZCNmFZenhxU1AySFNsYWpZN1BDSGFOVUQ1ZmVwUnVLUC11VGt4VXZ4X2RLWXUyRURoUWpjeFJjNU5jNVFkMTRSWUZzanFOcUFjbFdRRklGeG9ETV9mVGhmMERwdTB2ZXdxWUt2QXpHQVFFR0ZlUEszd29PejQ1TVdsY0pmQWlWVUFfa2lwbEwy?oc=5",
    "source": "TechRadar",
@@ -63,10 +39,34 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Government Reviews Additional $7.6 Billion Remittance for First U.S. Investment Project - 조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODFqbkhFVmg3TmNNNGVDWVZWSjVlLU9kbmxRZTFnTW5zNFZYcU01bDMxeGVqOXdpT0lLaGJyQ0ZKVy1rNFBUTFh1YjNpVUJ1S1lIUjh4RU5kMUt2R25PRWgtLUl6S1hkQ0ZkMTNLRzFsLWd2MW0taDRacms3eHVsYW9zTEQ1RzJZSV9SU01n?oc=5",
-   "source": "조선일보",
-   "date": "2026-12-08",
+   "title": "Formosa Plastics Group plans US$ 4.5 billion AI data center in Taiwan - ET Datacenters",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSnZtVXFTYm9BSXBlZ013VV85RzlxVUI1R2FubHFVQXNsREVtdzM0U0hYMFlWUWtIMlpzZDBvbTNMN2JvSlVVVzhMSy1wZHVGSDhEODRBREVfWXY3WEs3d25OZzVtY0FXdHNYR3JWYTZsTVExQ0JkWVJNTlJsVmxXVk02VlZxd1Q2RUV5SnE0cEtIeHFZVmkxdG84LW1iWFRmaHVsMTJVVWk0TzJYTlUzZldXWjRVQmpUb0RoNVBHZjBxNmdzMVA1YWpKMmFZS3JCWUlMZm1oX2Z0cTFOMUxhRVI4SFHSAeoBQVVfeXFMTjBRWDFxQk5JTWdtVndobkt6RHNfdmdQSVctc1hweElDSFBCQ1FIazRqZVFQR0Y0eVJlZkt2T3FmYnhSdjRnbjFLWjctVHJBNDNlbDA0SHlfMXF3QlYtS3BaVnIxM0JxR1EwZzBYZllPd3ltTWU1a2VYYUI1aTRzaHRxai0zV2RidG50V0l5YnVPTUxoX0wtU2dtZTd2bW9DMml3NldKbVBOTEVteEFpdVd4MlA5VW9HYWM2VUJxeWNlaThUeDk4c2VrNWlWSFFoNnd6LWJfZW43YU1paGZSWHVILXpBa3h5bDh3?oc=5",
+   "source": "ET Datacenters",
+   "date": "2026-12-16",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 73,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Samsung Will Buy Modexus Solutions for $14.5 Billion to Beef up AI Data-center Cooling - Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORVpKOE1adVBicUJKbDNDcHdZWWtsQVpNX0ZDVWt5aUh3aVQ4M3JvS3g5RnRRWl9mVDltS3R4cEZ6cHpHSW1DRXlIdkZmX2NwZ1AzdnBGRkk5TFRjOHVNVWxTZUpqUkw3ZnVhR0stSmRyTzVEbC03d2FQOG93NFRjTmRkWEpKMlhWU1h6V0czX1Y?oc=5",
+   "source": "Briefs Finance",
+   "date": "2026-12-11",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 73,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "South Korea to Invest 126.8 Billion Won in Joint AI Model-Chip Design Next Year, 669.8 Billion Won Through 2031 - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82b21iaHk1bnhSVlpHMVhjM01kTGY0ZTl3Tjh5MHhpMUQtSTU2dE9abWZJRkhPVlpyZm1nM0U2cm5TU082YXNTa25DSXZzck5XQ2k5SWtQdHp6WnFNM09JVS1Xa2Q1ZDF5WWppTXdtT1FqNnBaOVE?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-16",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -87,9 +87,9 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub - Bloomberg.com",
+   "title": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmVCeFZ4cC1SNzF5VmdQdTg2QVFtTWI4bDlhb1FGSzF4V2QwWEROWFJhTl9OaXMxVXZ3NHp1UU5hUFFnWHByUXM4cWttVnJ3V3F4Yl96elVZbFg3TVNVRm1nU2t4cll6WDZnS2VIcF9pczFadUhTdDZIOWpmWHA3Rlg4WkJGZ2tocGFGd0Q1YVB4S0xuakZvX2hXSUhvVFZiSm9zdWpLbTN3cDR6dUNWazBR?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "date": "2026-12-09",
    "via": "gnews",
    "country_hint": "",
@@ -111,10 +111,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Centuria commits further AU$80m to ResetData after AU$200m contract - ET Datacenters",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNQ19fNGlWV1plYkR5Q2JONHpSbVRpa1hWZzl4R1AxREdHQ2tFNzZPTW02QUJ1U2pMRHd1WGNSQkR0QUJVZm5LSHZPeVVQc29lbnhCQXVBREpYQ0pqNFlCVlVnSTR6QVhzUi1Oa1U5WV9EbUJINkRjcFRsZGdKTno5RjRTRWIxb2RtTTBqMWQtZ0ZKcW5YQ0JFeTVrQ2xJRkxEMjVkMHYyNzY3LWlkUFFFMXBqbmhuMzRRQzJoT3lNUmwtVWRtYnp4amc5eU1Cb0VfRjQ2NjhVdXhUQW9jT1RES3UySS1MdU40Uk5rekt1RUVFYS1KUk1CN0tWV3pETTA4V0F0aklGLXMzWTJfblF4NEI4N2R4S1JpaEJ3UNIB5gFBVV95cUxQZkxKUkxxdDlrT0pLM2U5U01Ua3E3T2FMcHN4VjN4enFlazZPY0w3cktxdHFvS25SR2JITEItN0tsMmxKend2M0ZYWjczZFcwSlBpbW9HTW5Xdm1lUHpNS3BXT0ozYkdzYnNIcVRlbzEwejFfTHNnZkR0R2tTVFhHWm1GUExyVmFFY0txSDFVbDhBLWd5UlRGZW40RE01QkNSYjl2U1FJNDJuQzNhbUczV1lXWUVXSWVsX3l1c0FEMWZKSkNEOGFrcXhoRWhjSUtNZEpXcEJ3WmZLaDVRT3N5NVRVeFlCQQ?oc=5",
-   "source": "ET Datacenters",
-   "date": "2026-12-09",
+   "title": "Cochise County Approves SpaceX's $50B, 6 GW Arizona AI Campus - BASENOR",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcldYaFZzdmNNbkNQYzBwWGtod1VSZzJrUkwybFBiRGE0S0lkZTY2ZHoyZ1NZajRtVjFKZGlaYk05WVZpbHJuQW13b2EydjV5YXBMQTEwQkx2SmFITzNxeW16bVA4eHl6eUhYbzBzRUM1WEpORHJyZ0RBc0FPRnJ3Zkc2aUpBUExnUzB2U3FOS24yNlVKV2FiQw?oc=5",
+   "source": "BASENOR",
+   "date": "2026-12-10",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -123,10 +123,22 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Cochise County Approves SpaceX's $50B, 6 GW Arizona AI Campus - BASENOR",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcldYaFZzdmNNbkNQYzBwWGtod1VSZzJrUkwybFBiRGE0S0lkZTY2ZHoyZ1NZajRtVjFKZGlaYk05WVZpbHJuQW13b2EydjV5YXBMQTEwQkx2SmFITzNxeW16bVA4eHl6eUhYbzBzRUM1WEpORHJyZ0RBc0FPRnJ3Zkc2aUpBUExnUzB2U3FOS24yNlVKV2FiQw?oc=5",
-   "source": "BASENOR",
-   "date": "2026-12-10",
+   "title": "Firebird to build $10B AI campus in Argentina, EXIM eyes $3.5B - Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTjlCSlVNYjZRdVByQmo2Rm56bXhHYWc1ZWxWcU1UOUlqWF9lMzVFMWNoeVNxdXVmS2kzR2c4VUF1RjA0eUtMSVJVVWdJY2pLdUc0dFAzTFVRZGZVQ2dTci1oaEVrVmtHTWFDZm1udHBoWlZKZTN6TU8zaXBic0w3MjdyRXJYcTMxa1J2cFVJeHNQVDZBVnNSMQ?oc=5",
+   "source": "Dealroom",
+   "date": "2026-12-16",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 73,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Centix signs $6.8bn deal for 50MW sovereign AI campus at Al Ain Airport - Data Centre Solutions",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVktMWFJ2QTdqaEJNS1AwLWVCRGFyQTRSaERzWTBZSl9VUC1XNHhiNXE2Y2dVVGtzRHBad1c3M0FHb0c5Zk90dDlXbkJDeDdaeXoySkVLNUtMT2pxY0Y2X2lqZnpkMVhBejhxR2hzZnlSWW40NjFnZTc5RnpObXFUTVpzU0hPVEx5elVxQldQOUdnVWVfbEVmM3hYTmwtUUJaVk5NeWY5QVdUSllJdkE?oc=5",
+   "source": "Data Centre Solutions",
+   "date": "2026-12-09",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -243,10 +255,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "SpaceX $50 billion AI data center sparks debate in Cochise County - FOX 10 Phoenix",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nLTFrdXc4VWJiVFpfWExfbngtR1R4VzFvelZnT3paMlhGbWNubzQxLWc3VmpmQUZTaGpXWk5hQmZtTXZZUF9HdmVxR2VMSmY5b1l3TU5vcVlYeGVpR3dNbDRfTnJZd9IBa0FVX3lxTE0zRWR4R3pzcVlUNVFPTmxvLWJVSVJWWEw4c2hJY21RMjMzQmdiamZqQWVHWnlUNVRwREowcTJUZHloRDJjNU1JbGxfcWdfZVRVNW1wRFoxR0ZxbFptNFN3YUg1VkJPUzVkVGZr?oc=5",
-   "source": "FOX 10 Phoenix",
-   "date": "2026-12-10",
+   "title": "Oracle Says AI Data Center Build-Out Is Fully Funded Through Fiscal 2030 Despite $24.4B Cash Burn - AI Insider",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYVpsMTJuTFdKd0pvZVpIUGVjVkdKTEFFejk3azZRTkZTUmZnc1NyNTZTbzJEMmNwMnViTVZqRG5HbWtOT21CbDc3R2JvRTV6ZlZaUDhpTk82Z2lYTG5GdFMybF9DcnRxUnVZeWJQZi1oNzhObU1Ncnp5VEhSLUh4MXVsb1BIT1BGNHBudWFNRzFrTGlxOVIwZzZYenVQc2R0T2ZMM2FOcVg2WFZ2VFEwbUlNQl9OQ1laakhLZ0pSdVA3NGhITDhLV0taLWJnak0?oc=5",
+   "source": "AI Insider",
+   "date": "2026-12-16",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -259,6 +271,30 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14S3VzbUZfWTBzeGJheVVERVhVQmJlMU9jVlhneWpTUzAxRkRBUVA4M001OGUydkNISzFGQjJZODctUzk5Z2pNU2d3czhZcnRiVTlfUFlMQXl5SUkxbVpfOG80VEdBQmhITlhkRUh5YkRUTzZJRDBBSHdENWY?oc=5",
    "source": "TechRepublic",
    "date": "2026-12-11",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "$214 billion in Texas data center incentives fuels debate - TechTarget",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1lBcFB5ZnNsckVVU3JycG1fOGxrM2hOUVRnQXNTTC1BMjRKTDR1TDdBQ2RIdzFyYzhyOVB6ZTNnTWx5bzRpSFk1VXJKZnVqTDhXTDJEWEFwNGJMbWlkRTBydi1EVVR3Y3FpckVRSkJTU0lkdzJkZUlVSFVXcHV4cXgtMDZyV3c5RzZkQ244N0hwbXktZTdTUlNTOFM?oc=5",
+   "source": "TechTarget",
+   "date": "2026-12-14",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Cochise County zoning board hears hours of comment on $50 billion SpaceX AI data center - FOX 10 Phoenix",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2lpU1lMMlcxS2lvQzdZa0p6UWxDV1o5SFdJUUdWaFNNY19tNzBydlVUVTE2WU4tLXBKQ1FuTkVRU3MwNWhNMVNrRHAydDh6bmdjcHN2eENFTEdsWW9VSUJVdGZWQmQ1U1UtUkJtR292WERyUDNZY3VFc0RpRnAzUzIwUVRaUFUxRDR1OENtVU5lNldwX083VW1FLWtfV096U2l6anhCNFdXVUFPcTRobW55R0LSAboBQVVfeXFMTkZiT1dFRHFEOElNcENYcjJWa0xrLWlBdEl3T1hOc21EZ0xLaEh1dkVjODVhZVhoam0yV3Z1eGd0N0g0eGVwTXI2MnliMDNDX1htd29rdTlIVnZxZ01Ka18zMl9qVTVpTjk1V014aWhYdFdmak5aY3pFVXJUWmRhblhTMXlQM09SVDFoREpDUWxmLXJ4cmdfQy1ydkx6S0xPV2VzNGRKRUFzYWtSblRGYTNDa2IwaFZLSVF3?oc=5",
+   "source": "FOX 10 Phoenix",
+   "date": "2026-12-10",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -291,18 +327,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "$214 billion in Texas data center incentives fuels debate - TechTarget",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1lBcFB5ZnNsckVVU3JycG1fOGxrM2hOUVRnQXNTTC1BMjRKTDR1TDdBQ2RIdzFyYzhyOVB6ZTNnTWx5bzRpSFk1VXJKZnVqTDhXTDJEWEFwNGJMbWlkRTBydi1EVVR3Y3FpckVRSkJTU0lkdzJkZUlVSFVXcHV4cXgtMDZyV3c5RzZkQ244N0hwbXktZTdTUlNTOFM?oc=5",
-   "source": "TechTarget",
-   "date": "2026-12-14",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjlLY1g3VnBfYkZJUUIzNVNTMnhHamNyeHRWSW9pX3Azd2RkRFBTdXVHd2NJMW5WeGl4a1BRWU1wcVotajk0clk4U2h5S3R4T0hGYks5QU9ibG1BWGhmeEVLOWFLMHRXVEwtR2N5aXdpR3V3MXNVa0pma1NHaldsSXN2aHNFemVCOGh0VWFkTmFxeUdBWE51S0hjNEpvWHpURWRaU3VwZm9WcllEbk9zY2lzeEV3cVhEYjBhd0FIbXpVY3JLS0VBM2tQYmFrZnN5RkIzRW9OdlFWbUdpZkN4X2VmVE4zSHM?oc=5",
    "source": "Oracle - Investor Relations",
@@ -315,21 +339,9 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Arizona SpaceX AI data center: Zoning approved for $50B project - FOX 10 Phoenix",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0IyR3FkSjBzaHI4MXR5d3lhajZIU3hTVXFKUUMwMFYyVC1FTFJ0TXZERnU4bm9IQkhlb0swdE1SVFRYV0c5cnFqUWpOT1VYdkVHMWxBZW1XN3lJbVdHN2pNQndwYkVIRU0zQk1LR0JSX1JnWUY1TFNzdjZhV0llRUF1NThMUjlJdlByallvVDZseHhyX2fSAZsBQVVfeXFMTkhkMTdPY3hkYkNSV1VvTjlsMVBpOE9UdUNkZEkyZm9wV0Y1UVUzT3h2SGJqUGpGNGNfV0xCNDcwbTFDQnV6dEE1UHFyZ0dmUWxDQUpxSGh6THotcXZDRlRPV3Ayak9Hdnllc2xrd3ZDWlFHX0pBNTNXR1QwV2xYd2VicThoQWJsb2FNU3lYdVlwTUw2eklWR0paSzg?oc=5",
-   "source": "FOX 10 Phoenix",
-   "date": "2026-12-10",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Cochise County zoning board hears hours of comment on $50 billion SpaceX AI data center - FOX 10 Phoenix",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2lpU1lMMlcxS2lvQzdZa0p6UWxDV1o5SFdJUUdWaFNNY19tNzBydlVUVTE2WU4tLXBKQ1FuTkVRU3MwNWhNMVNrRHAydDh6bmdjcHN2eENFTEdsWW9VSUJVdGZWQmQ1U1UtUkJtR292WERyUDNZY3VFc0RpRnAzUzIwUVRaUFUxRDR1OENtVU5lNldwX083VW1FLWtfV096U2l6anhCNFdXVUFPcTRobW55R0LSAboBQVVfeXFMTkZiT1dFRHFEOElNcENYcjJWa0xrLWlBdEl3T1hOc21EZ0xLaEh1dkVjODVhZVhoam0yV3Z1eGd0N0g0eGVwTXI2MnliMDNDX1htd29rdTlIVnZxZ01Ka18zMl9qVTVpTjk1V014aWhYdFdmak5aY3pFVXJUWmRhblhTMXlQM09SVDFoREpDUWxmLXJ4cmdfQy1ydkx6S0xPV2VzNGRKRUFzYWtSblRGYTNDa2IwaFZLSVF3?oc=5",
-   "source": "FOX 10 Phoenix",
+   "title": "Modular AI Data Center Builder Giga Energy Raises $465M, Two-Thirds of It Debt - Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSEY0LWtacUlDRzBHalBIVklBajIxNmRHd3VnekFsUEpCaU4yNTMwVEpYWE5ZYTFaWTdaV1pJZEh3MzEydUVnbmtLNjFmS2NaNVFlcEJJS0pNOG1nMUZ0YUtmbVRzaGpEci1TaERvQnBvbWU1VkdpMDhJWnhXdEpCVHNZMG5kNnFzVmxsZ05MWEs0UG1kVHpMY0tYUm5zb0RMZ3A2ZGpZOXMxMGV5dXI5ZEIybzdNZGg2OWtzYjNoWFBQWjFmR3Jr?oc=5",
+   "source": "Tech Times",
    "date": "2026-12-10",
    "via": "gnews",
    "country_hint": "",
@@ -351,22 +363,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "ARK Invest Estimates AI Data-Center Optical Communications Market at $38 Billion This Year, Up 130% From 2025 - bloomingbit",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wZEdtbGphN2xpc3EzUDZvRDd5QVZQWFY2YS0xR1NFTVg0eTdldW5xNzBXdWVnblhJZTlhckhxQTlQUHo4YUxNZl91ajZFc0hOVndRTA?oc=5",
-   "source": "bloomingbit",
-   "date": "2026-12-15",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Modular AI Data Center Builder Giga Energy Raises $465M, Two-Thirds of It Debt - Tech Times",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSEY0LWtacUlDRzBHalBIVklBajIxNmRHd3VnekFsUEpCaU4yNTMwVEpYWE5ZYTFaWTdaV1pJZEh3MzEydUVnbmtLNjFmS2NaNVFlcEJJS0pNOG1nMUZ0YUtmbVRzaGpEci1TaERvQnBvbWU1VkdpMDhJWnhXdEpCVHNZMG5kNnFzVmxsZ05MWEs0UG1kVHpMY0tYUm5zb0RMZ3A2ZGpZOXMxMGV5dXI5ZEIybzdNZGg2OWtzYjNoWFBQWjFmR3Jr?oc=5",
-   "source": "Tech Times",
-   "date": "2026-12-10",
+   "title": "Texas data center boom could triple grid demand, cost $214B in tax breaks - Houston Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVm9tSnhOUmx0d2xnakNYbGE2VlpSOTFNZy0za3NSZjVmMGRHbUdzcVJFblc5Q0FQbTVmZFk2aUlkMHFBdUIwSlpnQkZCTzZEdVJ2akRob1lmWmNLcV94dEtGUVBSaHEtYU1nMVJ6a0J0Ujh2ekpHU1B4c29hc3dwSzFSVHRsMGZWOTN4Y1Nuekhzems1S3F3VFN3Um00cHJjbnhOMHN0dXYzZ21KNVpEZFN3?oc=5",
+   "source": "Houston Chronicle",
+   "date": "2026-12-11",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -387,10 +387,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Texas data center boom could triple grid demand, cost $214B in tax breaks - Houston Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVm9tSnhOUmx0d2xnakNYbGE2VlpSOTFNZy0za3NSZjVmMGRHbUdzcVJFblc5Q0FQbTVmZFk2aUlkMHFBdUIwSlpnQkZCTzZEdVJ2akRob1lmWmNLcV94dEtGUVBSaHEtYU1nMVJ6a0J0Ujh2ekpHU1B4c29hc3dwSzFSVHRsMGZWOTN4Y1Nuekhzems1S3F3VFN3Um00cHJjbnhOMHN0dXYzZ21KNVpEZFN3?oc=5",
-   "source": "Houston Chronicle",
-   "date": "2026-12-11",
+   "title": "ARK Invest Estimates AI Data-Center Optical Communications Market at $38 Billion This Year, Up 130% From 2025 - bloomingbit",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wZEdtbGphN2xpc3EzUDZvRDd5QVZQWFY2YS0xR1NFTVg0eTdldW5xNzBXdWVnblhJZTlhckhxQTlQUHo4YUxNZl91ajZFc0hOVndRTA?oc=5",
+   "source": "bloomingbit",
+   "date": "2026-12-15",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -399,22 +399,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Sea granted approval to develop 40MW AI data center in Singapore - Singapore Economic Development Board (EDB)",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVFpLYjYtXzVrQ1l6b1BIOFc4SHptNExjSEJONGhEaV9ScjY3SDcyY3RUNUVhVVRBVGFEdm0wcHlRU2Y3MDB6SXZoUU1CWlVxRlVTeHY2bEI4WjBUMU1oMVdQMkk0d2ZRMFZZcjdYRkJCNGIxNGRXY2NzSVVPN1pOcS1Ea2R5WTRpR252Q2RSQ1pMUlQ2bFJpc1ZEYlg2SExRSW0tUjdsSHRtSGRf?oc=5",
-   "source": "Singapore Economic Development Board (EDB)",
-   "date": "2026-12-13",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Samsung to buy Modexus Solutions for $14.5 bln in AI data centre push - ET Enterprise AI",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdmdQTjhhaVRsMEoyaXBuR1lxOUtwSWZvbVNoMmRyRUtvS0JlVkJGVk82UGZ6Unh4RWFlQTM0NTZyRDVTTWlTVEp1QkhGdDhsaWZKNUNuN0FNR0k1V29IZWxZMGZTV1AtTVBCd09HTi1ERjBfV05RekxySEtEQnNyeGNjOTB2bGRNS1BYb0c0cmlzNEZNQmlockdXLWtsaTMyendoOGZzX2ZDb0oxaHRHQjVPMHlKX1h4cE82U1VsVkx1OXN1bGdneXNqblQ2WERMcWM5SVFvelRoQQ?oc=5",
-   "source": "ET Enterprise AI",
-   "date": "2026-12-09",
+   "title": "Amazon To Build 100MW AI Data Center In Singapore - Forbes Middle East",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU3ZVWlpCM0xTUkwxeGhsUTZTeF9IVWVnVmlleWt6bkk5cWlBaGJQVk4xcmRLOGdsREVQVS1JRkE0S2VaZWlqQU9UbjdPQTctQU5TWDFSR2ptcWxibkZlXy1HME9qMlRSdk01aUcwejh2SmRaSlh3a1I1V2hpbm52SDNVRUR4SnhfTkRRYnh3YmVNUE9jX2Jqci1IZHZ4aFY3Y2xfbExRVjFjclZB?oc=5",
+   "source": "Forbes Middle East",
+   "date": "2026-12-16",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -427,6 +415,18 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jSlRMWm9pcmh6cTAzT1pfZHc2LUwtbGRYQXpINlRZY3pQeUFaX0tqRlhxS3NLd1NlZ0tNd3Y2MHZnWHhBRzE3NFhLME05NjAtQ0hUZUdnOW1jdFlVajlMNHdRZU5qSkhXNWFCS1VoUVVOTnkwaXc?oc=5",
    "source": "BigGo Finance",
    "date": "2026-12-15",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Samsung to buy Modexus Solutions for $14.5 bln in AI data centre push - ET CIO",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPNkc4ZFhrMUtMaFliVldwOXE2enZVZTdGV3BzQWZVYUhaUEpucDZaeUs1VmVkZ3FmaWdlNEw2djhKZ1JQNXZWd25PSFUtTUVYTW4xZ1dLQ3kybklUaE9QejdRZ0dZb0FfdGVOTkhlTUFGNDQ1X1VMcC1kSUw2dzQtTnIwX3RiWnA2Ry1GQUU3b3k3aFpuRlRwRTVLM1NwSFZxYXpMLUtoY2VzTVo4TDhBN0tOODFObXkwWi12cTJZNFJkaEZaTl9sZGhaNm5rd2thNzNZb09BNERUYUpRZkEyeFVONzUxXy1JdnVlWjVERFAzc2JNYWZsQ2Y4cHk5MHAxdzdDaFdTaDlMYTZGU1NTa3NSMEx4aFB5VWfSAdcBQVVfeXFMT2VzWF9YVEQ0VWhzQzVDMThsbXZGTUQwYmYyZmF6cEJLalBfTXN0MTlqUWNqS3Rid1Q0bGZUY1ZUQS02SXlOMU5jNTB3Uk9TcEVNMmQ0eU9tQTM3cW42MXlIU3dTb0tjYkF1aXJWVnM5b0hPR1JnSVY1UDZvMW1Ma3ZMTWpxMXJEdktvcmk5WHI2LUtXQzdTbWVtZ185QTRUbFZ2THNrX2lzZDg4LXMtMnhyWFJsc0l4RnpyZXRCOVd6VjFrWTUwNE52UzBSUHYyMGQyUzVkaEk?oc=5",
+   "source": "ET CIO",
+   "date": "2026-12-09",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -495,34 +495,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Omantel leads consortium to build 150 MW AI data center in Salalah - ET Datacenters",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMmhXS05ZUTJORnl3Z0ZnR2ROX0hacmc4YWIybDhyM0labHI0Qm1mRmFUWjhncEVmQ1RDdVVtcVVQRHhncWVsN0xYVERwMUFqT2JNWjl3dVQ3MWp1dG0yQVk0Vy1HMmJpalZuOU9HMHNXRU1XeHNBOTZSZmppMEh6ZDlpOFotV2dST0hSaGRyZ3RpcEk2OW53cHVnVDR2RzdqeUg2T2RrOG9VM1BwY25odG9ZeDBVb01uRHpzLU1KMlFhNllubWw1eE8tUmxjZFJxME5HejhVdjBERDNVaFJudzhB0gHnAUFVX3lxTE50WmpmTUtNWmJUbEtNTUlVOXhCNDQyM0cxaW0weXB0LU03ZE9Id2VNOGUySEpyeUdzNzVvUFRTaDJtcmVOaS1xRzFqVEY1TDBGQ2F3ajhPRFU2c05WcEZUTDBWTkc2alRKVFhmV3RtbzI4MDZ1cFZBV3htdElUXzRxVGJBUmpmQlpLbGJlUjVLdWpGbVNiQVpVOHhBdVhBMnMtVEJFeW5HTUw1OEFBOUFXSld4X1RRblBhcjhDeHJra0ZSdmJiWDdKYk1YUWlZTUNLeWxfUWZCODVRb19HTXM2cU9IaDQtaw?oc=5",
-   "source": "ET Datacenters",
-   "date": "2026-12-14",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Nepal Plans Rs 50 Billion AI Data Center and Gigabit Internet IT City - NepaliTelecom",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObUFhT1lZMk4wYTVZZGwxRDNFbTUxY1RFVEw1anJmUlkzdGVkZTVXQVNaT0RQZmRWMmpYdndtVzNWN25JUTJKYnlnYXlRcTlLaDhzR3FDT25acnB6U0VsdE5obWp0ZWhHcUVKNVJhM0FoaUc1aHVxTmNuRlFOVGo3cFhfMVExaDU0eUlYaENfaGtkTFlzZWtLUEs3bjd0a2lKMndfRDFSMkNzNm5zZVNpdk1HZGZTUWhzOVpYT2FYNERSbGd5Z3VzeFBjeWp6M3lFeEVhUmJUN3VpM2FEcXc?oc=5",
    "source": "NepaliTelecom",
    "date": "2026-12-09",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "[Korean Startup Weekly News #148] COMEUP 2026 Opens, Samsung Buys Modexus for $14.5B and Policy Funds Take Center Stage - Wowtale",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qVF9HaFJUZjZyQUZwQ3ZyUlBWVzlndHVfa2FGakdEV1lyN2RXYWktc2lmelV0TzFTZlAya0M4U1c1NURkS3Bsb3B0TEpRd3lJQkdj?oc=5",
-   "source": "Wowtale",
-   "date": "2026-12-13",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -583,6 +559,18 @@
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdUpTdWZBQ2stdEN5bWhfQ0JTNXY1Tlk0aEJPbkw4Mjl2YVZRalFsLWNVeTNhbGRFR3paOEJ1REJEbUdfQlZDTndpei1jWDIwSjNPbEhnSV9DczBrY1hTekhhLVM0aS1JMHQ1LVNvSkh2OWhzc2NVUjEyV0ltU2NEc05haEVOR1JIbWVtYlltSmJ2ejVDb2JnREk2QTk3YjVDOGM2RUgxRmVXM0MwMTFFd2pMbEx6MGdINndWYkY3eWNLOVVmZC1XNG1pVU5yVTJGTVdIQkVLYzBOdDV1WDZNNHZBZ1NKZVpXQzZZ?oc=5",
    "source": "TradingView",
    "date": "2026-12-09",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Naver's AI Factory Push: $9 Billion Infrastructure Backed by Brookfield Capital and Nvidia GPUs - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EY0xEazV0bEhNaTNxMERzdmpROFJabDREai1JUGg0d21rR1BqUU10RXgtdTViQjNmblM1TkhCajYyQ2VfR28yZ05tX2FKS0FKSTJpWEJOR2thZjEwMmpqR1BGRjN5WmtOUENPVVpYeFdUZWRlMWc?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-16",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -699,10 +687,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Kentucky Regulators Suspend TeraWulf Deal to Double Power to 1 GW - TheEnergyMag",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmx5T09mVTJ1WEFfR1BXSUFTUG1mYjNSa1B4QkswRE8zVEtabDBiMU1LSFFsMWc3TkNpOHFCQjJNZVFIMHdONHBtYzBrR0Q4QWNWSGJWRnI0dTg2b1oxWVBXYVFpTVF1SzZOaVZfX1VQdTNWZHVXSHZEbjNyalo1WWk4X3o3djhCS2dLRi1iT1B2Qm5hOFQwZVVB?oc=5",
-   "source": "TheEnergyMag",
-   "date": "2026-12-11",
+   "title": "Oracle’s $300 Bn AI Infra Buildout Has a Single Point of Failure - Analytics India Magazine",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb19kUDJTSDZxa2lWM01tbkhlTmY5Tm9ObjA1SXppdmRVNzFVanV2dDFEOURNM18tNXc2dm1QMjdWVEVfQnJES1Axc19HRVVTRnQyT1VvbUV1VjVkQ2IzX25Qek9Dc3kxd0ItYmc5X1NPR3MtdWNHSXM5Y3JXU2p0WTVMUWgyY29qeEtrd084aVljbnlDVzJpQlNaRQ?oc=5",
+   "source": "Analytics India Magazine",
+   "date": "2026-12-15",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -711,10 +699,22 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "UAE completes two buildings of 200 MW AI campus — The National - UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGdNQWtYTlptcUZyeTdFdjVrcS1fQlFpSWJoQmcxV18zeTk0TXk0TFBQX1hBSkl0SEcxRTVJdXJnOFNybHlnc2FvbW01bEhIbzB2eXJKUVVtUXB0cTRmemNKUFotZzRXNXI1SzdwMkRNeUhLOUt4Y1duY3BGTWI3NUU0ZjNUTHdYdzhIUTRiU3RoWlpVNFdYMzNNc0lyR2FEOVRfQk5fSDFLem8?oc=5",
-   "source": "UA.NEWS",
-   "date": "2026-12-08",
+   "title": "SpaceX’s $50B-plus Arizona AI campus clears an early hurdle, Merritt reports - Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ZYkdtRTluSzVfNi1sbkR5OV9xQVRTZS1NRVlYUF9PNmJsUlJ4RVdDZXd4ZHQtZkV2NDZ1M1JSRG5zZw?oc=5",
+   "source": "Digg",
+   "date": "2026-12-15",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "How Did ERock (NYSE:EROC) Gain 17.69% for the Week on a 486 MW Power Agreement? - kalkine.ca",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSThEUnNVcDNOeFc4ZjQ2cVBmUEJPUi1ZNFZqb0dHT0M2UlBVUkVVYmE1cG1BcU5UMllieHB5aG4tMTFDMDBMWmpvWFplU3JVbW11YjNRY3hnZDJwRmp1RU5CTXlkdkpyX3dTSVlDb3JhcW9nXzBDTXpKQ2VDV0xMczZoNlVRZ1VhQzFWR1k2Z0tXZm14UVRMMGdjUndvX3p4YUxsQWx1NjFSdWJiTTQ1Mw?oc=5",
+   "source": "kalkine.ca",
+   "date": "2026-12-10",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
