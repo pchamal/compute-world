@@ -2,111 +2,111 @@
 <rss version="2.0"><channel>
   <title>The daily tape · compute.world</title>
   <link>https://compute.world/brief</link>
-  <description>Oracle&#x27;s 10-Q, filed a day after earnings, shows what the Commerce remote-access rule costs in cash: $13.3 billion of customer prepayments for cloud infrastructure will be refunded, $6.5 billion within a year, and Oracle is still reviewing remaining contracts during the 90-day grace period. The same filing discloses a supplier credit agreement of up to $15.7 billion at a fixed 5.50%, secured on the equipment it buys; Semafor reports the supplier is Nvidia, which also gave Amazon nearly a year to pay for chips. On the China side, Reuters reports Nvidia has paused shipments of four export-compliant chips and cancelled December RTX Pro 5500 shipments. Tape: 69 confirms, 0 ticks, 1 NEW. Lambda added an NVIDIA B300 instance at $9.50 per GPU-hour; no existing list price moved.</description>
+  <description>The Louisiana Public Service Commission approved Entergy Louisiana&#x27;s seven additional gas units, about 5,300 MW, and three batteries for Meta&#x27;s Richland Parish data center, with Meta paying 100% of its power costs under the settlement. On chips, China&#x27;s foreign ministry says President Trump told Xi Jinping the US is willing to export more chips to China; a US official says there is no change to chip export policy, and Trump told Reuters the US would love to sell non-elite chips. PJM says temporary controlled outages could come as early as summer 2027 around Washington, D.C. and wants authority to curtail data centers before households, and Micron plans a $25 billion HBM advanced packaging site in Marcy, New York. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved.</description>
   <language>en</language>
   <item>
-    <title>Compute brief - 16 December 2026</title>
+    <title>Compute brief - 17 December 2026</title>
     <link>https://compute.world/brief</link>
-    <guid isPermaLink="true">https://compute.world/brief#2026-12-16</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Oracle&#x27;s 10-Q, filed a day after earnings, shows what the Commerce remote-access rule costs in cash: $13.3 billion of customer prepayments for cloud infrastructure will be refunded, $6.5 billion within a year, and Oracle is still reviewing remaining contracts during the 90-day grace period. The same filing discloses a supplier credit agreement of up to $15.7 billion at a fixed 5.50%, secured on the equipment it buys; Semafor reports the supplier is Nvidia, which also gave Amazon nearly a year to pay for chips. On the China side, Reuters reports Nvidia has paused shipments of four export-compliant chips and cancelled December RTX Pro 5500 shipments. Tape: 69 confirms, 0 ticks, 1 NEW. Lambda added an NVIDIA B300 instance at $9.50 per GPU-hour; no existing list price moved. Countries: United States: Oracle 10-Q: $13.3 billion refundable prepayments after the remote-access rule, $15.7 billion supplier credit at 5.50% (Wire, 15 Dec); Meta up to 847 MW behind its 2.1 GW 2026 goal in October, about 300 MW now per one source (Wire, 16 Dec). China: Nvidia suspends L20, RTX Pro 5000, RTX Pro 6000D shipments and cancels December RTX Pro 5500 shipments, per Reuters sources (Wire, 15 Dec). United Arab Emirates: Decree-law renames TDRA the National Telecommunications Authority with power to classify and license data centres (Wire, 10 Dec). Canada: AESO 20 MW large data centre threshold in force; first BYOG window opens 6 Jan 2027 (Wire, 11 Dec).</description>
+    <guid isPermaLink="true">https://compute.world/brief#2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>The Louisiana Public Service Commission approved Entergy Louisiana&#x27;s seven additional gas units, about 5,300 MW, and three batteries for Meta&#x27;s Richland Parish data center, with Meta paying 100% of its power costs under the settlement. On chips, China&#x27;s foreign ministry says President Trump told Xi Jinping the US is willing to export more chips to China; a US official says there is no change to chip export policy, and Trump told Reuters the US would love to sell non-elite chips. PJM says temporary controlled outages could come as early as summer 2027 around Washington, D.C. and wants authority to curtail data centers before households, and Micron plans a $25 billion HBM advanced packaging site in Marcy, New York. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved. Countries: United States: Louisiana PSC approves about 5,300 MW of Entergy gas units and three batteries for Meta&#x27;s Richland Parish campus (Wire, 16 Dec); PJM warns of controlled outages as early as summer 2027 (Wire, 16 Dec); Micron $25 billion Marcy HBM packaging site (Wire, 17 Dec). China: Beijing says Trump told Xi the US is willing to export more chips to China; a US official says chip export policy is unchanged (Wire, 15 Dec). United States: ERCOT Batch Zero schedule: energization resumes for qualifying Base Loads, study report 8 Oct 2027, Board action April 2028 (Wire, 16 Dec). Canada: AESO 20 MW large data centre threshold in force; first BYOG window opens 6 Jan 2027 (Wire, 11 Dec).</description>
   </item>
   <item>
     <title>H100 SXM · $4.59 on-demand</title>
     <link>https://compute.world/brief#lambda-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/lambda-h100-od</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 SXM: display $4.59 on-demand at Lambda as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/lambda-h100-od</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 SXM: display $4.59 on-demand at Lambda as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>B200 SXM6 · $7.69 on-demand</title>
     <link>https://compute.world/brief#lambda-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/lambda-b200-od</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/lambda-b200-od</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>B300 SXM6 · $9.50 on-demand</title>
     <link>https://compute.world/brief#lambda-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/lambda-b300-od</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 16 Dec 2026. NEW: first dated print (no prior same-series print)</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/lambda-b300-od</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>H100 HGX · $8.07 on-demand</title>
     <link>https://compute.world/brief#coreweave-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/coreweave-h100-od</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 16 Dec 2026. Confirm vs 15 Dec print; node $64.56</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/coreweave-h100-od</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 17 Dec 2026. Confirm vs 16 Dec print; node $64.56</description>
   </item>
   <item>
     <title>B200 HGX · $14.38 on-demand</title>
     <link>https://compute.world/brief#coreweave-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/coreweave-b200-od</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 16 Dec 2026. Confirm vs 15 Dec print; node $115.04</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/coreweave-b200-od</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 17 Dec 2026. Confirm vs 16 Dec print; node $115.04</description>
   </item>
   <item>
     <title>H100 HGX · $4.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/crusoe-h100-od</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/crusoe-h100-od</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>H200 HGX · $5.40 on-demand</title>
     <link>https://compute.world/brief#crusoe-h200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/crusoe-h200-od</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/crusoe-h200-od</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>B200 HGX · $8.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/crusoe-b200-od</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/crusoe-b200-od</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $9.90 on-demand</title>
     <link>https://compute.world/brief#crusoe-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/crusoe-b300-od</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/crusoe-b300-od</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $6.17 spot</title>
     <link>https://compute.world/brief#do-b300-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/do-b300-spot</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/do-b300-spot</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>MI355X · $4.50 spot</title>
     <link>https://compute.world/brief#do-mi355x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/do-mi355x-spot</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI355X: display $4.50 spot at DigitalOcean as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/do-mi355x-spot</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI355X: display $4.50 spot at DigitalOcean as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>MI350X · $3.00 spot</title>
     <link>https://compute.world/brief#do-mi350x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/do-mi350x-spot</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI350X: display $3.00 spot at DigitalOcean as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/do-mi350x-spot</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI350X: display $3.00 spot at DigitalOcean as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $16.146 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-b300</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/aws-cb-b300</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 16 Dec 2026. Confirm vs 15 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/aws-cb-b300</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 17 Dec 2026. Confirm vs 16 Dec print</description>
   </item>
   <item>
     <title>Vera Rubin NVL72 · $28.93 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-vera-rubin</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-16/aws-cb-vera-rubin</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 16 Dec 2026. Confirm vs 15 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-17/aws-cb-vera-rubin</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 17 Dec 2026. Confirm vs 16 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
   </item>
 </channel></rss>
