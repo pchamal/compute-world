@@ -1427,9 +1427,11 @@ if __name__ == "__main__":
             sys.exit(f"{sid} fetched note: {fetched.get(sid)}")
     if "Fetched 2026-11-13" not in fetched.get("cerebras", ""):
         sys.exit(f"cerebras note moved: {fetched.get('cerebras')}")
-    # Groq's 13 Nov line ($0.15 / $0.60) is not the live card on 14 Dec 2026
-    # (model card prints $0.33 / $0.71). Do not stamp that superseded price.
-    if "Fetched 2026-08-18" not in fetched.get("groq", ""):
+    # GroqCloud model card, fetched 2026-12-18. Token API only; no chip-hour.
+    groq_src = next(s for s in silicon.get("sources") or [] if s.get("id") == "groq")
+    if groq_src.get("url") != "https://console.groq.com/docs/models":
+        sys.exit(f"groq source url: {groq_src.get('url')}")
+    if "Fetched 2026-12-18" not in fetched.get("groq", ""):
         sys.exit(f"groq note moved: {fetched.get('groq')}")
     cere = by.get("cerebras-wse3") or {}
     cere_disp = cere.get("display") or {}
@@ -1443,12 +1445,20 @@ if __name__ == "__main__":
     groq = by.get("groq-lpu") or {}
     groq_disp = groq.get("display") or {}
     groq_also = groq.get("also") or {}
+    groq_tok = next((q for q in groq.get("quotes") or [] if q.get("in_per_mtok") is not None), {})
     if (
-        groq_disp.get("as_of") != "2026-08-18"
-        or groq_also.get("as_of") != "2026-08-18"
-        or groq_also.get("text") != "gpt-oss-120b $0.15 / $0.60 per 1M tok"
+        groq_disp.get("as_of") != "2026-12-18"
+        or groq_disp.get("usd_per_gpu_hr") is not None
+        or groq_also.get("as_of") != "2026-12-18"
+        or groq_also.get("text") != "gpt-oss-120b $0.33 / $0.71 per 1M tok"
+        or groq_tok.get("as_of") != "2026-12-18"
+        or groq_tok.get("in_per_mtok") != 0.33
+        or groq_tok.get("out_per_mtok") != 0.71
+        or groq_tok.get("usd_per_gpu_hr") is not None
+        or any("groq.com/pricing" in (q.get("note") or "") for q in groq.get("quotes") or [])
+        or not any("console.groq.com/docs/models" in (q.get("note") or "") for q in groq.get("quotes") or [])
     ):
-        sys.exit(f"groq-lpu left on the 18 Aug print: {groq_disp.get('as_of')} {groq_also}")
+        sys.exit(f"groq-lpu token confirm {groq_disp.get('as_of')} {groq_also} {groq_tok}")
     print(f"ok · {len(history['points'])} dated points · harvested+{n}")
     for name, got, exp in expected_grid_pcts(silicon, history):
         print(f"  {name}: {got}")

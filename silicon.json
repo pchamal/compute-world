@@ -173,8 +173,8 @@
     {
       "id": "groq",
       "name": "Groq pricing",
-      "url": "https://groq.com/pricing",
-      "note": "Token API. Fetched 2026-08-18. No invented chip-hour."
+      "url": "https://console.groq.com/docs/models",
+      "note": "Token API. Fetched 2026-12-18. No invented chip-hour."
     },
     {
       "id": "digitalocean",
@@ -6336,21 +6336,20 @@
         "usd_per_gpu_hr": null,
         "term": "token API",
         "venue": "Groq",
-        "as_of": "2026-08-18",
+        "as_of": "2026-12-18",
         "source_id": "groq",
         "label": "token API",
         "note": "GroqCloud is a token API. No sourced public chip-hour in this snapshot.",
         "config": "list"
       },
       "also": {
-        "text": "gpt-oss-120b $0.15 / $0.60 per 1M tok",
-        "as_of": "2026-08-18"
+        "text": "gpt-oss-120b $0.33 / $0.71 per 1M tok",
+        "as_of": "2026-12-18"
       },
       "availability": "Promoted from omitted: Groq publishes token-API pricing, not a chip-hour. The tape will not invent one.",
       "cannot_show": [
         "An invented $/chip-hr",
         "A blended token-to-hour conversion",
-        "1h / 24h / 7d ticks (US lists do not tick daily)",
         "1h / 24h / 7d ticks (US lists do not tick daily)",
         "An invented 30d / 90d / 1y without two dated prints"
       ],
@@ -6359,19 +6358,19 @@
           "venue": "Groq",
           "term": "token API",
           "usd_per_gpu_hr": null,
-          "as_of": "2026-08-18",
+          "as_of": "2026-12-18",
           "source_id": "groq",
           "config": "token",
-          "note": "See groq.com/pricing. Not a chip-hour."
+          "note": "See console.groq.com/docs/models. Not a chip-hour."
         },
         {
           "venue": "Groq",
           "term": "token API",
           "usd_per_gpu_hr": null,
-          "in_per_mtok": 0.15,
-          "out_per_mtok": 0.6,
+          "in_per_mtok": 0.33,
+          "out_per_mtok": 0.71,
           "unit": "1M tok",
-          "as_of": "2026-08-18",
+          "as_of": "2026-12-18",
           "source_id": "groq",
           "config": "token",
           "note": "gpt-oss-120b. Not a chip-hour."
