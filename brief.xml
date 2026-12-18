@@ -2,111 +2,111 @@
 <rss version="2.0"><channel>
   <title>The daily tape · compute.world</title>
   <link>https://compute.world/brief</link>
-  <description>The Louisiana Public Service Commission approved Entergy Louisiana&#x27;s seven additional gas units, about 5,300 MW, and three batteries for Meta&#x27;s Richland Parish data center, with Meta paying 100% of its power costs under the settlement. On chips, China&#x27;s foreign ministry says President Trump told Xi Jinping the US is willing to export more chips to China; a US official says there is no change to chip export policy, and Trump told Reuters the US would love to sell non-elite chips. PJM says temporary controlled outages could come as early as summer 2027 around Washington, D.C. and wants authority to curtail data centers before households, and Micron plans a $25 billion HBM advanced packaging site in Marcy, New York. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved.</description>
+  <description>The Public Utility Commission of Texas adopted Project No. 58000 on 17 December, replacing ERCOT&#x27;s four summer peaks with a year-round 12 coincident peak (12CP) formula and a 15-year 85% take-or-pay minimum billing demand plus upfront cash upgrade bills for large loads of 75 MW or more. After the close, Micron posted record FQ1 2027 revenue of $63.61 billion (+366% YoY) at 87.0% non-GAAP gross margin, guided FQ2 to $68.0 billion, and said calendar 2027 HBM is sold out with prices resetting higher on 1 January. On export enforcement, Commerce Secretary Lutnick told Senate Banking a rule requiring chipmakers to embed location tracking and remote shutdown for chips entering China is expected within a month, while CNBC reported Nvidia compliance documents now require neoclouds to vet downstream customers and report violations. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved.</description>
   <language>en</language>
   <item>
-    <title>Compute brief - 17 December 2026</title>
+    <title>Compute brief - 18 December 2026</title>
     <link>https://compute.world/brief</link>
-    <guid isPermaLink="true">https://compute.world/brief#2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>The Louisiana Public Service Commission approved Entergy Louisiana&#x27;s seven additional gas units, about 5,300 MW, and three batteries for Meta&#x27;s Richland Parish data center, with Meta paying 100% of its power costs under the settlement. On chips, China&#x27;s foreign ministry says President Trump told Xi Jinping the US is willing to export more chips to China; a US official says there is no change to chip export policy, and Trump told Reuters the US would love to sell non-elite chips. PJM says temporary controlled outages could come as early as summer 2027 around Washington, D.C. and wants authority to curtail data centers before households, and Micron plans a $25 billion HBM advanced packaging site in Marcy, New York. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved. Countries: United States: Louisiana PSC approves about 5,300 MW of Entergy gas units and three batteries for Meta&#x27;s Richland Parish campus (Wire, 16 Dec); PJM warns of controlled outages as early as summer 2027 (Wire, 16 Dec); Micron $25 billion Marcy HBM packaging site (Wire, 17 Dec). China: Beijing says Trump told Xi the US is willing to export more chips to China; a US official says chip export policy is unchanged (Wire, 15 Dec). United States: ERCOT Batch Zero schedule: energization resumes for qualifying Base Loads, study report 8 Oct 2027, Board action April 2028 (Wire, 16 Dec). Canada: AESO 20 MW large data centre threshold in force; first BYOG window opens 6 Jan 2027 (Wire, 11 Dec).</description>
+    <guid isPermaLink="true">https://compute.world/brief#2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>The Public Utility Commission of Texas adopted Project No. 58000 on 17 December, replacing ERCOT&#x27;s four summer peaks with a year-round 12 coincident peak (12CP) formula and a 15-year 85% take-or-pay minimum billing demand plus upfront cash upgrade bills for large loads of 75 MW or more. After the close, Micron posted record FQ1 2027 revenue of $63.61 billion (+366% YoY) at 87.0% non-GAAP gross margin, guided FQ2 to $68.0 billion, and said calendar 2027 HBM is sold out with prices resetting higher on 1 January. On export enforcement, Commerce Secretary Lutnick told Senate Banking a rule requiring chipmakers to embed location tracking and remote shutdown for chips entering China is expected within a month, while CNBC reported Nvidia compliance documents now require neoclouds to vet downstream customers and report violations. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved. Countries: United States: PUCT adopts ERCOT 12CP transmission cost allocation and 15-year 85% take-or-pay minimum billing for &gt;=75 MW large loads (Wire, 17 Dec); ERCOT confirms 1.63 GW Base Load at Galaxy&#x27;s Helios campus (Wire, 17 Dec); Micron posts $63.61B FQ1 revenue with 2027 HBM sold out (Wire, 17 Dec). China: Commerce Secretary Lutnick says a chip location-tracking and remote shutdown rule is expected within a month (Wire, 17 Dec); Nvidia compliance docs push downstream KYC onto neoclouds, stretching delivery timelines (Wire, 18 Dec). Italy: ABB invests $200 million across eight European countries, led by $110 million in Frosinone, Italy, to expand data center switchgear, UPS and Infinitus DC power manufacturing (Wire, 15 Dec). United States: Tract and X-energy sign binding preliminary agreements for up to two 960 MW (1.92 GW) helium-cooled Xe-100 SMR plants at western US data center campuses (Wire, 16 Dec).</description>
   </item>
   <item>
     <title>H100 SXM · $4.59 on-demand</title>
     <link>https://compute.world/brief#lambda-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/lambda-h100-od</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 SXM: display $4.59 on-demand at Lambda as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/lambda-h100-od</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 SXM: display $4.59 on-demand at Lambda as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>B200 SXM6 · $7.69 on-demand</title>
     <link>https://compute.world/brief#lambda-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/lambda-b200-od</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/lambda-b200-od</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>B300 SXM6 · $9.50 on-demand</title>
     <link>https://compute.world/brief#lambda-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/lambda-b300-od</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/lambda-b300-od</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>H100 HGX · $8.07 on-demand</title>
     <link>https://compute.world/brief#coreweave-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/coreweave-h100-od</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 17 Dec 2026. Confirm vs 16 Dec print; node $64.56</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/coreweave-h100-od</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 18 Dec 2026. Confirm vs 17 Dec print; node $64.56</description>
   </item>
   <item>
     <title>B200 HGX · $14.38 on-demand</title>
     <link>https://compute.world/brief#coreweave-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/coreweave-b200-od</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 17 Dec 2026. Confirm vs 16 Dec print; node $115.04</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/coreweave-b200-od</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 18 Dec 2026. Confirm vs 17 Dec print; node $115.04</description>
   </item>
   <item>
     <title>H100 HGX · $4.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/crusoe-h100-od</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/crusoe-h100-od</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>H200 HGX · $5.40 on-demand</title>
     <link>https://compute.world/brief#crusoe-h200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/crusoe-h200-od</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/crusoe-h200-od</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>B200 HGX · $8.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/crusoe-b200-od</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/crusoe-b200-od</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $9.90 on-demand</title>
     <link>https://compute.world/brief#crusoe-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/crusoe-b300-od</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/crusoe-b300-od</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $6.17 spot</title>
     <link>https://compute.world/brief#do-b300-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/do-b300-spot</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/do-b300-spot</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>MI355X · $4.50 spot</title>
     <link>https://compute.world/brief#do-mi355x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/do-mi355x-spot</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI355X: display $4.50 spot at DigitalOcean as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/do-mi355x-spot</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI355X: display $4.50 spot at DigitalOcean as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>MI350X · $3.00 spot</title>
     <link>https://compute.world/brief#do-mi350x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/do-mi350x-spot</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI350X: display $3.00 spot at DigitalOcean as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/do-mi350x-spot</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI350X: display $3.00 spot at DigitalOcean as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $16.146 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-b300</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/aws-cb-b300</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 17 Dec 2026. Confirm vs 16 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/aws-cb-b300</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 18 Dec 2026. Confirm vs 17 Dec print</description>
   </item>
   <item>
     <title>Vera Rubin NVL72 · $28.93 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-vera-rubin</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-17/aws-cb-vera-rubin</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 17 Dec 2026. Confirm vs 16 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-18/aws-cb-vera-rubin</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 18 Dec 2026. Confirm vs 17 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
   </item>
 </channel></rss>
