@@ -997,7 +997,7 @@
    "rf": 0.85,
    "rz": 66,
    "dl": 1,
-   "rw": "China: Beijing's readout says President Trump told Xi Jinping the US is will…"
+   "rw": "United States: Nvidia compliance documents direct AI cloud providers to vet …"
   },
   {
    "n": "Japan",
@@ -1647,7 +1647,7 @@
    "rf": 1.0,
    "rz": 40,
    "dl": 1,
-   "rw": "United States: Huang tells House Intelligence Nvidia will keep ownership of …"
+   "rw": "United States: Nvidia compliance documents direct AI cloud providers to vet …"
   },
   {
    "n": "Papua New Guinea",
@@ -3495,9 +3495,9 @@
    "pue": "~1.1-1.25",
    "note": "+4 GW via uprating (AFRY); EcoDataCenter/Mistral lease",
    "rf": 1.0,
-   "rz": 39,
+   "rz": 50,
    "dl": 1,
-   "rw": "Sweden: Svenska kraftnät pauses new grid connection decisions for loads of 5…"
+   "rw": "Europe: ABB invests $200 million across eight European countries to expand d…"
   },
   {
    "n": "Finland",
@@ -3547,7 +3547,7 @@
    "rf": 0.95,
    "rz": 55,
    "dl": 1,
-   "rw": "Finland: Government sends Parliament a bill (HE 354/2026) to ration congeste…"
+   "rw": "Europe: ABB invests $200 million across eight European countries to expand d…"
   },
   {
    "n": "Denmark",
@@ -3747,7 +3747,7 @@
    "rf": 0.85,
    "rz": 65,
    "dl": 1,
-   "rw": "France: Mistral closes EUR 229 million of bank debt for AI compute at Les Ul…"
+   "rw": "Europe: ABB invests $200 million across eight European countries to expand d…"
   },
   {
    "n": "Germany",
@@ -3797,7 +3797,7 @@
    "rf": 1.0,
    "rz": 90,
    "dl": 1,
-   "rw": "Bulgaria: 'Titan', a 1.05 GW AI data centre at Stryama near Plovdiv, advance…"
+   "rw": "Europe: ABB invests $200 million across eight European countries to expand d…"
   },
   {
    "n": "Spain",
@@ -3945,9 +3945,9 @@
    "pue": "~1.2-1.4",
    "note": "Larderello geothermal",
    "rf": 0.72,
-   "rz": 40,
+   "rz": 51,
    "dl": 1,
-   "rw": "Italy: Adriatic DC scales the first phase of its 1 GW Bari AI campus to a 50…"
+   "rw": "Europe: ABB invests $200 million across eight European countries to expand d…"
   },
   {
    "n": "Greece",
@@ -4147,7 +4147,7 @@
    "rf": 0.95,
    "rz": 72,
    "dl": 1,
-   "rw": "Bull and CRA sign MoU for the Czech AI Gigafactory bid, first deal under the…"
+   "rw": "Europe: ABB invests $200 million across eight European countries to expand d…"
   },
   {
    "n": "Romania",
@@ -4245,9 +4245,9 @@
    "pue": "~1.2-1.4",
    "note": "",
    "rf": 0.72,
-   "rz": 34,
+   "rz": 44,
    "dl": 1,
-   "rw": "Bulgaria: 'Titan', a 1.05 GW AI data centre at Stryama near Plovdiv, advance…"
+   "rw": "Europe: ABB invests $200 million across eight European countries to expand d…"
   },
   {
    "n": "Serbia",
@@ -4545,9 +4545,9 @@
    "pue": "~1.2-1.4",
    "note": "",
    "rf": 1.0,
-   "rz": 50,
+   "rz": 60,
    "dl": 1,
-   "rw": "Switzerland tenders the Swiss Government Cloud: up to CHF 7 billion over 14 …"
+   "rw": "Europe: ABB invests $200 million across eight European countries to expand d…"
   },
   {
    "n": "Austria",
@@ -4647,7 +4647,7 @@
    "rf": 0.95,
    "rz": 71,
    "dl": 1,
-   "rw": "United States: Micron plans to invest $25 billion in Marcy, New York, for it…"
+   "rw": "United States: Nvidia compliance documents direct AI cloud providers to vet …"
   },
   {
    "n": "Canada",
