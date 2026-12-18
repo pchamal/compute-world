@@ -1,6 +1,169 @@
 {
   "items": [
     {
+      "id": "usa-puct-approves-ercot-12cp-transmission-cost-allocation-15yr-85pct-minimum-billing-large-loads-project-58000-2026-12-17",
+      "date": "2026-12-17",
+      "title": "United States: Texas PUCT approves ERCOT 12CP transmission cost allocation and 15-year 85% take-or-pay minimum billing for large loads of 75 MW or more",
+      "summary": "At its 17 December open meeting, the Public Utility Commission of Texas approved Project No. 58000, replacing ERCOT's four summer coincident peak (4CP) transmission formula with a year-round 12 coincident peak (12CP) formula measured in 30-minute intervals. For large loads of 75 MW or more, the order adopts a 15-year (180 consecutive monthly payments) take-or-pay minimum billing demand, shortened from 20 years initially proposed, set at 85% of contracted peak demand over the past year or 12CP demand. Billing starts as soon as transmission upgrades needed to deliver capacity are energized, even if the data center is not yet energized. Large loads must pay directly in cash for interconnection upgrades (prohibiting utility allowances) and post financial security, with any forfeited security or termination fees credited back to ERCOT ratepayers within 60 days. Country conversion: Texas prices speculative optionality out of ERCOT's large-load queue, shifting grid buildout risk onto data center developers.",
+      "url": "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge",
+      "source": "T&D World, 18 Dec 2026; NBC 5 Dallas-Fort Worth, 17 Dec 2026; PUCT Project No. 58000",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Policy",
+        "Grid",
+        "Power",
+        "Economics",
+        "Data centres"
+      ],
+      "score": 42
+    },
+    {
+      "id": "usa-lutnick-commerce-drafting-chip-location-verification-remote-shutdown-rule-china-smuggling-2026-12-17",
+      "date": "2026-12-17",
+      "title": "United States: Commerce Secretary Lutnick testifies Commerce is drafting a rule requiring chipmakers to embed location verification and remote shutdown if restricted chips enter China",
+      "summary": "During a Senate Banking Committee hearing on 17 December, Commerce Secretary Howard Lutnick testified that the Commerce Department is drafting a rule, expected within a month, requiring semiconductor makers to include location-verification software inside export-restricted chips that shuts them down ('bricks' them) if they arrive in China. Lutnick specifically named Nvidia while saying the rule would apply broadly across chipmakers. Separately, Treasury Secretary Scott Bessent said at the America Business Forum in Miami on 16 December that the US will not sell China AI chips more advanced than Nvidia's H200, though that ceiling could rise as newer generations launch (Reuters). Country conversion: Washington is moving from paper licensing toward mandatory software-enforced geofencing and kill-switch mechanisms on advanced AI silicon.",
+      "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+      "source": "Reuters, 17 Dec 2026; TechCrunch, 17 Dec 2026; Politico, 17 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Enforcement",
+        "Policy",
+        "Silicon"
+      ],
+      "score": 40
+    },
+    {
+      "id": "usa-micron-fq1-2027-record-63-61bn-revenue-87pct-gm-2027-hbm-sold-out-200bn-tam-2026-12-17",
+      "date": "2026-12-17",
+      "title": "United States: Micron posts record $63.61 billion FQ1 2027 revenue at 87.0% non-GAAP gross margin; calendar 2027 HBM supply sold out with 1 January price reset",
+      "summary": "After the US close on 17 December, Micron reported FQ1 2027 (ended 3 December 2026) revenue of $63.61 billion, up 366% year on year and 17% sequentially, GAAP gross margin of 86.7% (non-GAAP 87.0%), GAAP net income of $47.21 billion ($41.19 diluted EPS; non-GAAP $39.93), net capex of $11.73 billion, and adjusted free cash flow of $36.52 billion. Core Data Center revenue hit $20.89 billion at 90% gross margin and Cloud Memory hit $20.91 billion at 83% gross margin. Micron guided FQ2 revenue to $68.0 billion (+/- $1.5 billion) at ~87% gross margin and authorized a $36.00 billion buyback increase. Management said calendar 2027 HBM supply is sold out with fixed volumes and prices resetting significantly higher on 1 January 2027, forecast HBM industry TAM to triple to nearly $200 billion in 2027, expects tight DRAM and NAND through 2028, and announced its first custom HBM5 program. Country conversion: memory remains the tightest economic choke point in US and global AI accelerator builds through 2027-2028.",
+      "url": "https://investors.micron.com/quarterly-results",
+      "source": "Micron FQ1 2027 earnings release, 17 Dec 2026; CNBC, 17 Dec 2026; Seeking Alpha call transcript, 17 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Memory",
+        "HBM",
+        "Silicon",
+        "Economics",
+        "Demand"
+      ],
+      "score": 38
+    },
+    {
+      "id": "usa-nvidia-compliance-docs-require-neoclouds-vet-downstream-customers-report-export-violations-2026-12-18",
+      "date": "2026-12-18",
+      "title": "United States: Nvidia compliance documents direct AI cloud providers to vet downstream customers and report export-control violations, stretching delivery timelines",
+      "summary": "CNBC reported on 18 December, citing Nvidia compliance documents it reviewed, that Nvidia is instructing AI cloud providers (neoclouds) to vet companies accessing compute downstream of their direct customers, provide vetting records to Nvidia on request, and report known or suspected US export-control violations directly to Nvidia following the 19 November BIS remote-access rule. Two people familiar with the matter told CNBC neoclouds expect some Nvidia chip shipment delays from the additional compliance checks. Singapore reseller SourceIT told CNBC that OEMs now often require in-person data center site visits alongside BIS licenses, stretching small-cluster rack procurement estimates from eight to 12 months. Country conversion: downstream KYC and site-inspection friction is slowing GPU delivery conversion for non-hyperscaler and overseas clouds.",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "source": "CNBC, 18 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA",
+        "CHN",
+        "SGP"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Enforcement",
+        "Neocloud",
+        "Cloud",
+        "Supply chain"
+      ],
+      "score": 36
+    },
+    {
+      "id": "usa-galaxy-digital-ercot-confirms-1-63gw-base-load-helios-west-texas-batch-zero-2026-12-17",
+      "date": "2026-12-17",
+      "title": "United States: ERCOT confirms 1.63 GW of Base Load capacity at Galaxy Digital's Helios campus in West Texas",
+      "summary": "Galaxy Digital announced on 17 December that ERCOT confirmed Base Load status for Helios I (800 MW) and Helios II (830 MW) in West Texas, totaling 1.63 GW of gross power capacity, following ERCOT's 10 December Batch Zero audit filing with the PUCT. Base Load status removes Helios I and II from the Batch Zero system-wide capacity allocation study, with Helios I Phase II expected to begin energizing in 2027 and Helios I Phase III and Helios II in 2028. Helios III (up to 1 GW) was confirmed as Studied Load, while Caspian (up to 700 MW) and Selene (up to 900 MW) await formal confirmation. Country conversion: ERCOT's Batch Zero audit splits Texas campuses into de-risked 2027-2028 Base Load power versus the 107 GW Studied Load queue.",
+      "url": "https://www.prnewswire.com/news-releases/ercot-confirms-1-63-gw-of-base-load-power-capacity-at-galaxys-helios-data-center-campus-302970786.html",
+      "source": "Galaxy Digital press release (PRNewswire), 17 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Power",
+        "Grid",
+        "Capacity",
+        "Data centres",
+        "Build"
+      ],
+      "score": 34
+    },
+    {
+      "id": "usa-tract-x-energy-binding-preliminary-agreements-two-960mw-xe-100-smr-western-us-data-centers-2026-12-16",
+      "date": "2026-12-16",
+      "title": "United States: Tract and X-energy sign binding preliminary agreements to explore up to 1.92 GW of Xe-100 SMRs for western US data center campuses",
+      "summary": "X-energy (Nasdaq: XE) and master-planned data center campus developer Tract announced on 16 December binding preliminary development agreements to explore up to two 12-unit Xe-100 high-temperature gas-cooled SMR plants (each up to 960 MW, 1.92 GW combined) co-located at Tract campuses in the western United States. The Xe-100 uses helium coolant and operates at temperatures compatible with air-cooled condensers, minimizing water use for arid western sites. X-energy put its total US and UK commercial development pipeline above 11.5 GW. Country conversion: powered-land campus developers are contracting directly with low-water SMR vendors to unlock arid western US power sites.",
+      "url": "https://x-energy.com/news/tract-x-energy-advancing-xe-100-smr-deployments-in-the-western-united-states/",
+      "source": "X-energy press release, 16 Dec 2026; Data Center Dynamics, 17 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Energy",
+        "Power",
+        "Water",
+        "Data centres",
+        "Planning"
+      ],
+      "score": 33
+    },
+    {
+      "id": "italy-abb-200m-european-manufacturing-expansion-data-center-critical-power-frosinone-infinitus-dc-2026-12-15",
+      "date": "2026-12-15",
+      "title": "Europe: ABB invests $200 million across eight European countries to expand data center critical power and DC switchgear manufacturing",
+      "summary": "ABB announced a ~$200 million European manufacturing investment program to expand capacity for low-voltage switchgear, circuit breakers, HiPerGuard medium-voltage UPS, and its new Infinitus Direct Current (DC) portfolio for data centers and industrial electrification. Roughly $110 million expands ABB's Frosinone and Ferentino, Italy circuit breaker hub, adding 13,000 square meters and a new 20,000 square meter building slated to open in Q1 2028; another ~$90 million goes to factories in Bulgaria, the Czech Republic, Finland, France, Germany, Sweden, and Switzerland. The spending follows an earlier 2026 $200 million European medium-voltage investment by ABB. Country conversion: European electrical equipment supply is scaling locally to ease switchgear and DC power-distribution bottlenecks for 2027-2028 campus builds.",
+      "url": "https://www.abb.com/global/en/news/141169/abb-invests-200-million-in-european-production-to-support-data-centers-and-industrial-electrification",
+      "source": "ABB press release, 15 Dec 2026; Reuters, 15 Dec 2026; Data Center Dynamics, 17 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "ITA",
+        "CHE",
+        "DEU",
+        "FRA",
+        "SWE",
+        "FIN",
+        "BGR",
+        "CZE"
+      ],
+      "flags": "🇮🇹",
+      "tags": [
+        "Supply chain",
+        "Power",
+        "Energy",
+        "Build",
+        "Data centres"
+      ],
+      "score": 32
+    },
+    {
       "id": "usa-louisiana-psc-approves-entergy-seven-gas-units-5300mw-three-batteries-meta-richland-parish-hyperion-cottonwood-2026-12-16",
       "date": "2026-12-16",
       "title": "United States: Louisiana PSC approves Entergy Louisiana's seven additional gas units, about 5,300 MW, and three batteries to serve Meta's Richland Parish data center, plus the Cottonwood plant acquisition",
@@ -7469,6 +7632,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-17",
-  "note": "Wire refresh 2026-12-17: added . Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-18",
+  "note": "Wire refresh 2026-12-18: added usa-puct-approves-ercot-12cp-transmission-cost-allocation-15yr-85pct-minimum-billing-large-loads-project-58000-2026-12-17, usa-lutnick-commerce-drafting-chip-location-verification-remote-shutdown-rule-china-smuggling-2026-12-17, usa-micron-fq1-2027-record-63-61bn-revenue-87pct-gm-2027-hbm-sold-out-200bn-tam-2026-12-17, usa-nvidia-compliance-docs-require-neoclouds-vet-downstream-customers-report-export-violations-2026-12-18, usa-galaxy-digital-ercot-confirms-1-63gw-base-load-helios-west-texas-batch-zero-2026-12-17, usa-tract-x-energy-binding-preliminary-agreements-two-960mw-xe-100-smr-western-us-data-centers-2026-12-16, italy-abb-200m-european-manufacturing-expansion-data-center-critical-power-frosinone-infinitus-dc-2026-12-15. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }

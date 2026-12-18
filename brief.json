@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-17",
-  "title": "Compute brief - 17 December 2026",
-  "description": "Louisiana regulators approve about 5,300 MW of new Entergy gas generation for Meta's Richland Parish data center; Beijing says Trump told Xi the US is willing to export more chips to China, while a US official says policy is unchanged; PJM warns controlled outages could come as early as summer 2027 and wants to curtail data centers first; Micron plans a $25 billion HBM packaging site in New York. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
-  "og_kicker": "Power gets approved, chips stay contested.",
-  "lede": "The Louisiana Public Service Commission approved Entergy Louisiana's seven additional gas units, about 5,300 MW, and three batteries for Meta's Richland Parish data center, with Meta paying 100% of its power costs under the settlement. On chips, China's foreign ministry says President Trump told Xi Jinping the US is willing to export more chips to China; a US official says there is no change to chip export policy, and Trump told Reuters the US would love to sell non-elite chips. PJM says temporary controlled outages could come as early as summer 2027 around Washington, D.C. and wants authority to curtail data centers before households, and Micron plans a $25 billion HBM advanced packaging site in Marcy, New York. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved.",
+  "updated": "2026-12-18",
+  "title": "Compute brief - 18 December 2026",
+  "description": "Texas regulators adopt ERCOT 12CP transmission cost allocation and a 15-year 85% take-or-pay minimum billing rule for large loads of 75 MW or more; Micron posts record $63.61 billion FQ1 revenue at 87.0% non-GAAP gross margin with calendar 2027 HBM sold out; Commerce Secretary Lutnick says a chip location-tracking and remote shutdown rule is coming within a month as Nvidia pushes downstream KYC checks onto neoclouds. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
+  "og_kicker": "Texas prices the queue, memory takes the margin.",
+  "lede": "The Public Utility Commission of Texas adopted Project No. 58000 on 17 December, replacing ERCOT's four summer peaks with a year-round 12 coincident peak (12CP) formula and a 15-year 85% take-or-pay minimum billing demand plus upfront cash upgrade bills for large loads of 75 MW or more. After the close, Micron posted record FQ1 2027 revenue of $63.61 billion (+366% YoY) at 87.0% non-GAAP gross margin, guided FQ2 to $68.0 billion, and said calendar 2027 HBM is sold out with prices resetting higher on 1 January. On export enforcement, Commerce Secretary Lutnick told Senate Banking a rule requiring chipmakers to embed location tracking and remote shutdown for chips entering China is expected within a month, while CNBC reported Nvidia compliance documents now require neoclouds to vet downstream customers and report violations. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved.",
   "countries": [
     {
-      "id": "usa-louisiana-meta",
+      "id": "usa-puct-ercot-58000",
       "name": "United States",
       "slug": "united-states",
-      "note": "Louisiana PSC approves about 5,300 MW of Entergy gas units and three batteries for Meta's Richland Parish campus (Wire, 16 Dec); PJM warns of controlled outages as early as summer 2027 (Wire, 16 Dec); Micron $25 billion Marcy HBM packaging site (Wire, 17 Dec)."
+      "note": "PUCT adopts ERCOT 12CP transmission cost allocation and 15-year 85% take-or-pay minimum billing for >=75 MW large loads (Wire, 17 Dec); ERCOT confirms 1.63 GW Base Load at Galaxy's Helios campus (Wire, 17 Dec); Micron posts $63.61B FQ1 revenue with 2027 HBM sold out (Wire, 17 Dec)."
     },
     {
-      "id": "chn-trump-xi-chips",
+      "id": "usa-chn-chip-enforcement",
       "name": "China",
       "slug": "china",
-      "note": "Beijing says Trump told Xi the US is willing to export more chips to China; a US official says chip export policy is unchanged (Wire, 15 Dec)."
+      "note": "Commerce Secretary Lutnick says a chip location-tracking and remote shutdown rule is expected within a month (Wire, 17 Dec); Nvidia compliance docs push downstream KYC onto neoclouds, stretching delivery timelines (Wire, 18 Dec)."
     },
     {
-      "id": "usa-ercot",
+      "id": "eur-abb-power",
+      "name": "Italy",
+      "slug": "italy",
+      "note": "ABB invests $200 million across eight European countries, led by $110 million in Frosinone, Italy, to expand data center switchgear, UPS and Infinitus DC power manufacturing (Wire, 15 Dec)."
+    },
+    {
+      "id": "usa-tract-xenergy-smr",
       "name": "United States",
       "slug": "united-states",
-      "note": "ERCOT Batch Zero schedule: energization resumes for qualifying Base Loads, study report 8 Oct 2027, Board action April 2028 (Wire, 16 Dec)."
-    },
-    {
-      "id": "can-aeso",
-      "name": "Canada",
-      "slug": "canada",
-      "note": "AESO 20 MW large data centre threshold in force; first BYOG window opens 6 Jan 2027 (Wire, 11 Dec)."
+      "note": "Tract and X-energy sign binding preliminary agreements for up to two 960 MW (1.92 GW) helium-cooled Xe-100 SMR plants at western US data center campuses (Wire, 16 Dec)."
     }
   ],
   "silicon": [
@@ -37,10 +37,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -48,10 +48,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "lambda-b300-od",
@@ -59,10 +59,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 9.5,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 9.5,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -70,10 +70,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print; node $64.56"
+      "note": "Confirm vs 17 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -81,10 +81,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print; node $115.04"
+      "note": "Confirm vs 17 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -92,10 +92,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -103,10 +103,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -114,10 +114,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -125,10 +125,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -136,10 +136,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -147,10 +147,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -158,10 +158,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -169,10 +169,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print"
+      "note": "Confirm vs 17 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -180,102 +180,102 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 16 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 17 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
-      "id": "ercot-puc-dec17",
-      "name": "PUC open meeting 17 December on ERCOT reports",
-      "note": "Batch Zero schedule filed 16 December; transmission cost allocation vote (item 19), with Chairman Gleeson proposing an 85% large load minimum billing demand. Outcome not yet reported at brief time."
-    },
-    {
-      "id": "dec17",
-      "name": "Micron FQ1 2027 results after the US close, 17 December; Lutnick before Senate Banking",
-      "note": "Micron results not out at brief time. Lutnick defended Commerce enforcement and denied delaying the remote-access rule."
+      "id": "nasdaq-100",
+      "name": "Nasdaq-100 reconstitution, 21 December",
+      "note": "CoreWeave leaves the index before the open on Monday, 21 December."
     },
     {
       "id": "pjm-bra",
-      "name": "PJM 2029/30 capacity auction",
-      "note": "Results due 22 December."
+      "name": "PJM 2029/30 capacity auction, 22 December",
+      "note": "Results due Tuesday, 22 December, days after PJM warned controlled outages could emerge by summer 2027."
     },
     {
-      "id": "nasdaq-100",
-      "name": "Nasdaq-100 reconstitution, 21 December",
-      "note": "Nasdaq announced on 11 December that CoreWeave leaves the index before the open on 21 December."
+      "id": "commerce-tracker-rule",
+      "name": "Commerce chip location-tracking and shutdown rule",
+      "note": "Lutnick testified on 17 December that the rule is expected within a month; watch for BIS text and non-US buyer pushback."
+    },
+    {
+      "id": "micron-hbm-reset",
+      "name": "1 January 2027 HBM pricing reset",
+      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; watch accelerator BOM and cloud pricing pass-through."
+    },
+    {
+      "id": "aeso-byog",
+      "name": "AESO BYOG1 window, 6 January 2027",
+      "note": "First bring-your-own-generation window under Alberta's 20 MW large data centre threshold."
+    },
+    {
+      "id": "texas-legislature-58847",
+      "name": "Texas Legislature 2027 session (Project No. 58847)",
+      "note": "PUCT draft report recommends mandatory certification for 'large computational loads' of 25 MW or more."
     },
     {
       "id": "anthropic-nvidia",
       "name": "Anthropic $17 billion Nvidia chip financing",
-      "note": "Reported in talks; Reuters says the deal will be finalized in the new year."
-    },
-    {
-      "id": "ndaa",
-      "name": "FY2027 NDAA chip provisions",
-      "note": "Reported unlikely to pass this year; chip export measures could slip into 2027."
+      "note": "Reported in talks with lenders; Reuters says the deal will be finalized in the new year."
     },
     {
       "id": "oracle-grace",
       "name": "Remote-access rule 90-day grace period",
       "note": "Oracle reviewing remaining contracts and seeking approvals; watch for further RPO or prepayment changes."
-    },
-    {
-      "id": "aeso-byog",
-      "name": "AESO BYOG1 window",
-      "note": "Opens 6 January 2027."
     }
   ],
   "sources": [
     {
-      "name": "Entergy: LPSC approves infrastructure for Meta's Richland Parish data center, 16 Dec 2026",
-      "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
-      "note": "Lead and Wire: United States."
+      "name": "T&D World: PUCT enacts new ERCOT large-load transmission cost rules (Project No. 58000), 18 Dec 2026",
+      "url": "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge",
+      "note": "Lead and Wire: United States (ERCOT 12CP, 15-year 85% take-or-pay)."
     },
     {
-      "name": "Data Center Dynamics: Entergy Louisiana secures approval for seven natural gas plants for Meta's Hyperion campus",
-      "url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
-      "note": "Lead: 5.2 GW, $15 billion estimate."
+      "name": "NBC 5 Dallas-Fort Worth: Texas PUC approves plan to shift more power grid costs to data centers, 17 Dec 2026",
+      "url": "https://www.nbcdfw.com/investigations/texas-puc-approves-plan-to-shift-more-power-grid-costs-to-data-centers/4119557/",
+      "note": "Lead: corroboration of PUCT 17 Dec vote and ERCOT survey."
     },
     {
-      "name": "PRC Ministry of Foreign Affairs: Xi Jinping attends dinner hosted by Trump, 16 Dec 2026",
-      "url": "https://www.mfa.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html",
-      "note": "Wire: China."
+      "name": "Micron Investor Relations: FQ1 2027 earnings release, 17 Dec 2026",
+      "url": "https://investors.micron.com/quarterly-results",
+      "note": "Signal and Wire: $63.61B revenue, 87.0% non-GAAP GM, $68.0B FQ2 guide, $36B buyback."
     },
     {
-      "name": "NBC News: U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
-      "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
-      "note": "Wire: China; US official denial; Trump Reuters quote."
+      "name": "CNBC: Nvidia is making AI cloud providers police their customers' customers, 18 Dec 2026",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "note": "Signal and Wire: neocloud downstream KYC compliance and shipment delays."
     },
     {
-      "name": "PJM Inside Lines: We Are at a Reliability Crossroads, 16 Dec 2026",
-      "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/",
-      "note": "Wire: United States."
+      "name": "Reuters: Lutnick says chip-tracking requirement in the works, 17 Dec 2026",
+      "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+      "note": "Signal and Wire: Commerce location-verification and shutdown rule."
     },
     {
-      "name": "Micron: $25 billion Marcy, New York advanced packaging site, 17 Dec 2026",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423625/14450/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html",
-      "note": "Wire: United States."
+      "name": "TechCrunch: Lutnick says he will require tech to brick chips and GPUs smuggled into China, 17 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "note": "Signal: Senate Banking hearing quotes."
     },
     {
-      "name": "ERCOT presentation to the PUCT on Batch Zero, filed 16 Dec 2026",
-      "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
-      "note": "Wire and watch: Texas."
+      "name": "Galaxy Digital (PRNewswire): ERCOT confirms 1.63 GW of Base Load at Helios campus, 17 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/ercot-confirms-1-63-gw-of-base-load-power-capacity-at-galaxys-helios-data-center-campus-302970786.html",
+      "note": "Signal and Wire: Helios I (800 MW) and II (830 MW) Base Load confirmation."
     },
     {
-      "name": "Yahoo Finance (Bloomberg): Anthropic in talks to buy $17 bln Nvidia chips",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-buy-17-bln-054520701.html",
-      "note": "Signal: compute economics."
+      "name": "X-energy: Tract, X-energy advancing Xe-100 SMR deployments in the western US, 16 Dec 2026",
+      "url": "https://x-energy.com/news/tract-x-energy-advancing-xe-100-smr-deployments-in-the-western-united-states/",
+      "note": "Signal and Wire: up to two 960 MW (1.92 GW) Xe-100 SMR projects."
     },
     {
-      "name": "TechCrunch: Lutnick testifies on Megaspeed delay",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "note": "Watch: Lutnick hearing."
+      "name": "ABB: $200 million European production investment for data centers, 15 Dec 2026",
+      "url": "https://www.abb.com/global/en/news/141169/abb-invests-200-million-in-european-production-to-support-data-centers-and-industrial-electrification",
+      "note": "Signal and Wire: Europe critical power and Infinitus DC manufacturing."
     },
     {
-      "name": "Lambda Cloud pricing (live re-read 17 Dec 2026)",
+      "name": "Lambda Cloud pricing (live re-read 18 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 / B300 $9.50 confirm."
     },
