@@ -399,10 +399,10 @@ class SitemapLastmod(unittest.TestCase):
         # Honest old prints. The tape build day must not replace them.
         self.assertEqual(expected["/silicon/ascend-910c/"], "2026-11-13")
         self.assertEqual(expected["/silicon/wse3/"], "2026-11-13")
+        self.assertEqual(expected["/silicon/lpu/"], "2026-12-18")
         for slug in (
             "mi300x", "mi325x", "trainium2", "tpu-v6e-trillium",
             "tpu-v5p", "tpu-v7-ironwood", "mi355x", "mi350x",
-            "lpu",
         ):
             self.assertEqual(days[f"/silicon/{slug}/"], build, slug)
             self.assertNotEqual(days[f"/silicon/{slug}/"], "2026-08-19", slug)

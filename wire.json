@@ -1,6 +1,137 @@
 {
   "items": [
     {
+      "id": "usa-senate-passes-s6088-export-controls-modernization-act-unanimous-consent-ai-overwatch-chip-security-match-house-vote-2026-12-20",
+      "date": "2026-12-20",
+      "title": "United States: Senate passes S.6088 Export Controls Modernization Act by unanimous consent, packaging AI Overwatch, Chip Security and MATCH Act measures; House takes it up 21 December",
+      "summary": "In the early hours of Sunday 20 December, the US Senate passed S.6088, the Export Controls Modernization Act, by unanimous consent, the day Sen. Tom Cotton introduced it. Senator Andy Kim said the package includes the MATCH Act, BLADE Act and ECRA Penalty Increase Act, with the AI Overwatch Act and Chip Security Act included as well; by one reading of the engrossed text now posted, its policy sections carry versions of five House chip measures, including higher civil fines (a cap raised from $300,000 to $1.2 million, as reported). The same session saw the Senate fail to advance the fiscal 2027 NDAA, whose drafts had carried the measures, 56-42. The House scheduled the chips package for Monday 21 December under suspension of the rules, which requires a two-thirds majority; House Foreign Affairs Chair Brian Mast said he looks forward to voting on the package and sending it to President Trump. Country conversion: Congress is moving to write advanced AI chip licensing, chip location-tracking and chipmaking-tool controls into statute, reducing how far export controls can swing with executive discretion.",
+      "url": "https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/",
+      "source": "Sen. Andy Kim press release, 20 Dec 2026; Roll Call, 21 Dec 2026; Tom's Hardware, 21 Dec 2026; FourWeekMBA, 20 Dec 2026 (updated 21 Dec)",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Policy",
+        "Silicon",
+        "Enforcement"
+      ],
+      "score": 44
+    },
+    {
+      "id": "usa-bis-entity-list-47-entities-ubitus-visual-technology-nhp-japan-megaspeed-indonesia-rented-compute-diversion-2026-12-18",
+      "date": "2026-12-18",
+      "title": "United States: BIS adds 47 entities to the Entity List, including Nvidia-backed Ubitus and two other Tokyo firms, and cites rented compute supplied to remote end users of concern",
+      "summary": "The Commerce Department's Bureau of Industry and Security added 47 entities to the Entity List in a final rule effective 18 December, to be published in the Federal Register the following Tuesday (Kyodo via Nikkei Asia). The three Tokyo-based firms, Ubitus, Visual Technology and NHP Solution, were listed as involved in the diversion to unauthorized end users of advanced semiconductors and servers used to develop cutting-edge AI; Ubitus received an Nvidia investment in 2024. BIS also listed Megaspeed International Indonesia, an affiliate of Singapore-based Megaspeed, citing the risk of diversion of advanced computing commodities, including the provision of a significant volume of compute to remote end users of concern; other listed cloud operators include Aolani Cloud and ZData entities in Malaysia and Singapore. Listed parties span destinations including China, Indonesia, Malaysia, Singapore, South Korea, Taiwan and the UAE. Country conversion: US enforcement is extending from chip shipments to allied-country resellers and to cloud operators that rent compute to restricted end users.",
+      "url": "https://asia.nikkei.com/economy/trade-war/us-adds-3-japan-based-companies-to-trade-blacklist-to-prevent-chip-access",
+      "source": "Nikkei Asia (Kyodo), 19 Dec 2026; Tom's Hardware, 20 Dec 2026; Hardware Busters, 21 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA",
+        "JPN",
+        "IDN",
+        "SGP",
+        "MYS",
+        "CHN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Enforcement",
+        "Neoclouds",
+        "Silicon"
+      ],
+      "score": 38
+    },
+    {
+      "id": "usa-amazon-vistra-x-energy-beaver-valley-pennsylvania-960mw-12-unit-xe-100-smr-20yr-ppa-1872mw-pjm-2026-12-21",
+      "date": "2026-12-21",
+      "title": "United States: Amazon, Vistra and X-energy advance a 960 MW, 12-unit Xe-100 SMR project at Beaver Valley, Pennsylvania, alongside Amazon's 20-year PPA for the existing 1,872 MW plant",
+      "summary": "On 21 December, Vistra, Amazon and X-energy announced commercial agreements to begin the feasibility determination for a potential 12-unit Xe-100 small modular reactor plant, targeting 960 MW of new carbon-free capacity for the PJM grid, at Vistra's Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. Under a Joint Development Agreement, Vistra and X-energy will pursue development toward a final investment decision, and Amazon will support development through a funding agreement with Vistra; upon a feasibility determination, Amazon would enter a long-term purchase agreement for power from the new facility. Amazon separately signed a 20-year power purchase agreement for Beaver Valley's existing capacity of nearly 1,900 MW (1,872 MW across two units). The companies said the power from both facilities will flow into the PJM grid for all users, and gave no completion timeline for the SMR project. Country conversion: a hyperscaler is underwriting both existing and new nuclear output on the PJM grid, where supply adequacy has become a constraint for data center growth.",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "source": "Vistra press release (PRNewswire), 21 Dec 2026; Data Center Dynamics, 21 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Energy",
+        "Nuclear",
+        "Grid",
+        "Hyperscalers"
+      ],
+      "score": 40
+    },
+    {
+      "id": "usa-ferc-approves-energy-transfer-green-chile-pipeline-oracle-openai-project-jupiter-2-5gw-new-mexico-2026-12-21",
+      "date": "2026-12-21",
+      "title": "United States: FERC approves Energy Transfer's Green Chile gas pipeline set to power Oracle's up to 2.5 GW Project Jupiter data center for OpenAI in New Mexico",
+      "summary": "Data Center Dynamics reported on 21 December that the Federal Energy Regulatory Commission approved the 17.8-mile Green Chile Project pipeline being developed by Energy Transfer to serve Oracle's Project Jupiter data center in Doña Ana County, New Mexico, rejecting New Mexico Attorney General Raúl Torrez's call for an environmental impact analysis before approval. The pipeline is set to serve a planned 2.45 GW fuel cell facility made up of Bloom Energy solid oxide fuel cells that would supply the data center behind the meter; the data center, which Oracle is building for OpenAI, has a slated capacity of up to 2.5 GW, with three of four buildings topped out as of December 2026. Hurdles remain: the New Mexico Environment Department has not issued an air quality permit for the fuel cell project, and a separate five-mile pipeline connecting the lateral to the campus is not covered by the FERC approval. Country conversion: federal approval clears one obstacle for behind-the-meter gas-to-fuel-cell power at a gigawatt-scale AI campus, while state air permitting still gates energization.",
+      "url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+      "source": "Data Center Dynamics, 21 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Energy",
+        "Power",
+        "Permitting",
+        "Data centres"
+      ],
+      "score": 34
+    },
+    {
+      "id": "usa-terawulf-cb-4-lake-mariner-168mw-delivered-anthropic-fluidstack-270mw-revenue-generating-cb-5-q1-2027-2026-12-16",
+      "date": "2026-12-16",
+      "title": "United States: TeraWulf delivers 168 MW CB-4 building at Lake Mariner, New York, for Anthropic workloads, taking the campus to 270 MW of revenue-generating critical IT capacity",
+      "summary": "TeraWulf announced the completion and commercial delivery of CB-4 at its Lake Mariner Data Campus in Western New York (GlobeNewswire, 16 December; Data Center Dynamics, 17 December). The 330,000 sq ft building offers 168 MW of IT capacity across four 42 MW data halls, all operational and generating contracted lease revenue supporting Anthropic's AI workloads, and was completed within 12 months of the start of vertical construction. Lease amendments raised CB-4's contracted critical IT capacity from 162 MW to 168 MW and added approximately $100 million in contracted revenue over the initial lease term. Lake Mariner now has 270 MW of revenue-generating critical IT capacity; CB-3, CB-4 and CB-5 represent 378 MW contracted to Anthropic under leases with Fluidstack, each with an initial 10-year term and two five-year renewal options, backed by Google credit support. CB-5, another 168 MW, is expected by the end of Q1 2027. Country conversion: a converted Bitcoin mining site is delivering contracted AI capacity at 168 MW per building on a sub-12-month vertical build.",
+      "url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+      "source": "TeraWulf press release (GlobeNewswire), 16 Dec 2026; Data Center Dynamics, 17 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Build",
+        "Delivery",
+        "Neoclouds",
+        "Data centres"
+      ],
+      "score": 32
+    },
+    {
+      "id": "lithuania-litai-ai-factory-130m-euro-telecentras-vilnius-eurohpc-operations-2028-2026-12-21",
+      "date": "2026-12-21",
+      "title": "Lithuania: Vilnius University, the Economy Ministry and the Innovation Agency sign funding for the €130 million LitAI AI factory at Telecentras in Vilnius, operating from 2028",
+      "summary": "Data Center Dynamics reported on 21 December that Vilnius University, Lithuania's Ministry of the Economy and Innovation and the Innovation Agency signed the funding agreement for the LitAI AI factory. The €130 million ($139 million) project will be installed in the state-owned Telecentras data center in Vilnius and start operating in 2028, serving Lithuanian researchers, businesses and the public sector. The ministry allocated almost €65 million from the state budget, with the remainder to be financed by the European Union, including the EuroHPC Joint Undertaking and Horizon Europe. Country conversion: Lithuania commits national and EU funds to a domestic AI compute facility as part of the EuroHPC AI factory network.",
+      "url": "https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer/",
+      "source": "Data Center Dynamics, 21 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "LTU"
+      ],
+      "flags": "🇱🇹",
+      "tags": [
+        "Sovereign compute",
+        "Public funding",
+        "Build"
+      ],
+      "score": 26
+    },
+    {
       "id": "usa-puct-approves-ercot-12cp-transmission-cost-allocation-15yr-85pct-minimum-billing-large-loads-project-58000-2026-12-17",
       "date": "2026-12-17",
       "title": "United States: Texas PUCT approves ERCOT 12CP transmission cost allocation and 15-year 85% take-or-pay minimum billing for large loads of 75 MW or more",
@@ -7632,6 +7763,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-18",
-  "note": "Wire refresh 2026-12-18: added usa-puct-approves-ercot-12cp-transmission-cost-allocation-15yr-85pct-minimum-billing-large-loads-project-58000-2026-12-17, usa-lutnick-commerce-drafting-chip-location-verification-remote-shutdown-rule-china-smuggling-2026-12-17, usa-micron-fq1-2027-record-63-61bn-revenue-87pct-gm-2027-hbm-sold-out-200bn-tam-2026-12-17, usa-nvidia-compliance-docs-require-neoclouds-vet-downstream-customers-report-export-violations-2026-12-18, usa-galaxy-digital-ercot-confirms-1-63gw-base-load-helios-west-texas-batch-zero-2026-12-17, usa-tract-x-energy-binding-preliminary-agreements-two-960mw-xe-100-smr-western-us-data-centers-2026-12-16, italy-abb-200m-european-manufacturing-expansion-data-center-critical-power-frosinone-infinitus-dc-2026-12-15. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-21",
+  "note": "Wire refresh 2026-12-21: added usa-senate-passes-s6088-export-controls-modernization-act-unanimous-consent-ai-overwatch-chip-security-match-house-vote-2026-12-20, usa-bis-entity-list-47-entities-ubitus-visual-technology-nhp-japan-megaspeed-indonesia-rented-compute-diversion-2026-12-18, usa-amazon-vistra-x-energy-beaver-valley-pennsylvania-960mw-12-unit-xe-100-smr-20yr-ppa-1872mw-pjm-2026-12-21, usa-ferc-approves-energy-transfer-green-chile-pipeline-oracle-openai-project-jupiter-2-5gw-new-mexico-2026-12-21, usa-terawulf-cb-4-lake-mariner-168mw-delivered-anthropic-fluidstack-270mw-revenue-generating-cb-5-q1-2027-2026-12-16, lithuania-litai-ai-factory-130m-euro-telecentras-vilnius-eurohpc-operations-2028-2026-12-21. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }
