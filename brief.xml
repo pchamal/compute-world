@@ -2,111 +2,111 @@
 <rss version="2.0"><channel>
   <title>The daily tape · compute.world</title>
   <link>https://compute.world/brief</link>
-  <description>In the early hours of 20 December, the US Senate passed S.6088, the Export Controls Modernization Act, by unanimous consent, carrying versions of the AI Overwatch, Chip Security and MATCH Acts after the fiscal 2027 NDAA failed to advance 56-42; the House takes up the chips package on 21 December under suspension of the rules. BIS added 47 entities to the Entity List effective 18 December, including Nvidia-backed Ubitus and two other Tokyo firms, and cited rented compute supplied to remote end users of concern in listing Megaspeed&#x27;s Indonesian affiliate. On power, Amazon, Vistra and X-energy announced a potential 960 MW, 12-unit Xe-100 SMR project at Beaver Valley, Pennsylvania, alongside Amazon&#x27;s 20-year PPA for the existing 1,872 MW plant, and FERC approved the Green Chile gas pipeline for Oracle&#x27;s Project Jupiter. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved.</description>
+  <description>On 21 December the US House passed S.6088, the Export Controls Modernization Act of 2026, 331-0 under suspension of the rules, a day after the Senate passed it by unanimous consent; the enrolled bill now goes to President Trump. Singapore appointed an inspector under the Companies Act to investigate Megaspeed, Monster Investment, Aurica and Luxuriate Your Life over suspected illicit movement of advanced semiconductors, and Reuters reported Intel secured Chinese commitments for more than 2 million Crescent Island AI chips worth $16 billion to $22 billion. BIS published its 47-entity rule in the Federal Register on 22 December, while PJM&#x27;s 2029/30 capacity auction results are due after 4 PM ET. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved.</description>
   <language>en</language>
   <item>
-    <title>Compute brief - 21 December 2026</title>
+    <title>Compute brief - 22 December 2026</title>
     <link>https://compute.world/brief</link>
-    <guid isPermaLink="true">https://compute.world/brief#2026-12-21</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>In the early hours of 20 December, the US Senate passed S.6088, the Export Controls Modernization Act, by unanimous consent, carrying versions of the AI Overwatch, Chip Security and MATCH Acts after the fiscal 2027 NDAA failed to advance 56-42; the House takes up the chips package on 21 December under suspension of the rules. BIS added 47 entities to the Entity List effective 18 December, including Nvidia-backed Ubitus and two other Tokyo firms, and cited rented compute supplied to remote end users of concern in listing Megaspeed&#x27;s Indonesian affiliate. On power, Amazon, Vistra and X-energy announced a potential 960 MW, 12-unit Xe-100 SMR project at Beaver Valley, Pennsylvania, alongside Amazon&#x27;s 20-year PPA for the existing 1,872 MW plant, and FERC approved the Green Chile gas pipeline for Oracle&#x27;s Project Jupiter. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved. Countries: United States: Senate passes S.6088 Export Controls Modernization Act by unanimous consent, packaging the AI Overwatch, Chip Security and MATCH Acts; House vote scheduled 21 December (Wire, 20 Dec). Japan: BIS adds 47 entities to the Entity List, including Tokyo-based Ubitus, Visual Technology and NHP Solution, over diversion of advanced AI chips and servers (Wire, 18 Dec). United States: Amazon, Vistra and X-energy advance a 960 MW, 12-unit Xe-100 SMR project at Beaver Valley; Amazon signs a 20-year PPA for the existing 1,872 MW plant in PJM (Wire, 21 Dec). Lithuania: Funding signed for the EUR 130 million LitAI AI factory at Telecentras in Vilnius, backed by the state budget, EuroHPC and Horizon Europe, operating from 2028 (Wire, 21 Dec).</description>
+    <guid isPermaLink="true">https://compute.world/brief#2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>On 21 December the US House passed S.6088, the Export Controls Modernization Act of 2026, 331-0 under suspension of the rules, a day after the Senate passed it by unanimous consent; the enrolled bill now goes to President Trump. Singapore appointed an inspector under the Companies Act to investigate Megaspeed, Monster Investment, Aurica and Luxuriate Your Life over suspected illicit movement of advanced semiconductors, and Reuters reported Intel secured Chinese commitments for more than 2 million Crescent Island AI chips worth $16 billion to $22 billion. BIS published its 47-entity rule in the Federal Register on 22 December, while PJM&#x27;s 2029/30 capacity auction results are due after 4 PM ET. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved. Countries: United States: House passes S.6088 Export Controls Modernization Act 331-0 under suspension of the rules, sending the AI Overwatch, Chip Security and MATCH Act package to President Trump (Wire, 21 Dec). Singapore: Ministry of Finance appoints inspector Nicky Tan under the Companies Act to investigate Megaspeed, Monster Investment, Aurica and Luxuriate Your Life over suspected illicit movement of advanced semiconductors (Wire, 21 Dec). China: Reuters reports Intel secured Chinese commitments for more than 2 million Crescent Island AI chips worth $16 billion to $22 billion, with ByteDance, Alibaba and Tencent among prospective buyers (Wire, 22 Dec). United States: Trane Technologies agrees to buy cooling tower and dry cooler maker Baltimore Aircoil from Amsted Industries for $6.75 billion, with data centers 61% of BAC&#x27;s projected revenue (Wire, 21 Dec).</description>
   </item>
   <item>
     <title>H100 SXM · $4.59 on-demand</title>
     <link>https://compute.world/brief#lambda-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/lambda-h100-od</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 SXM: display $4.59 on-demand at Lambda as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/lambda-h100-od</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 SXM: display $4.59 on-demand at Lambda as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>B200 SXM6 · $7.69 on-demand</title>
     <link>https://compute.world/brief#lambda-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/lambda-b200-od</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/lambda-b200-od</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>B300 SXM6 · $9.50 on-demand</title>
     <link>https://compute.world/brief#lambda-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/lambda-b300-od</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/lambda-b300-od</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>H100 HGX · $8.07 on-demand</title>
     <link>https://compute.world/brief#coreweave-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/coreweave-h100-od</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 21 Dec 2026. Confirm vs 18 Dec print; node $64.56</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/coreweave-h100-od</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 22 Dec 2026. Confirm vs 21 Dec print; node $64.56</description>
   </item>
   <item>
     <title>B200 HGX · $14.38 on-demand</title>
     <link>https://compute.world/brief#coreweave-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/coreweave-b200-od</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 21 Dec 2026. Confirm vs 18 Dec print; node $115.04</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/coreweave-b200-od</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 22 Dec 2026. Confirm vs 21 Dec print; node $115.04</description>
   </item>
   <item>
     <title>H100 HGX · $4.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/crusoe-h100-od</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/crusoe-h100-od</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>H200 HGX · $5.40 on-demand</title>
     <link>https://compute.world/brief#crusoe-h200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/crusoe-h200-od</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/crusoe-h200-od</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>B200 HGX · $8.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/crusoe-b200-od</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/crusoe-b200-od</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $9.90 on-demand</title>
     <link>https://compute.world/brief#crusoe-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/crusoe-b300-od</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/crusoe-b300-od</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $6.17 spot</title>
     <link>https://compute.world/brief#do-b300-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/do-b300-spot</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/do-b300-spot</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>MI355X · $4.50 spot</title>
     <link>https://compute.world/brief#do-mi355x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/do-mi355x-spot</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI355X: display $4.50 spot at DigitalOcean as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/do-mi355x-spot</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI355X: display $4.50 spot at DigitalOcean as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>MI350X · $3.00 spot</title>
     <link>https://compute.world/brief#do-mi350x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/do-mi350x-spot</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI350X: display $3.00 spot at DigitalOcean as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/do-mi350x-spot</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI350X: display $3.00 spot at DigitalOcean as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $16.146 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-b300</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/aws-cb-b300</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 21 Dec 2026. Confirm vs 18 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/aws-cb-b300</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 22 Dec 2026. Confirm vs 21 Dec print</description>
   </item>
   <item>
     <title>Vera Rubin NVL72 · $28.93 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-vera-rubin</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-21/aws-cb-vera-rubin</guid>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 21 Dec 2026. Confirm vs 18 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-22/aws-cb-vera-rubin</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 22 Dec 2026. Confirm vs 21 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
   </item>
 </channel></rss>

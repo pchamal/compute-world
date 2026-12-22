@@ -1,6 +1,97 @@
 {
   "items": [
     {
+      "id": "usa-house-passes-s6088-export-controls-modernization-act-331-0-sent-to-president-trump-2026-12-21",
+      "date": "2026-12-21",
+      "title": "United States: House passes S.6088 Export Controls Modernization Act 331-0 under suspension of the rules, sending the AI Overwatch, Chip Security and MATCH Act package to President Trump",
+      "summary": "On Monday 21 December the US House of Representatives passed S.6088, the Export Controls Modernization Act of 2026, on a motion to suspend the rules and pass, by 331-0 (166 Republicans and 165 Democrats; 101 not voting), per House Clerk Roll Call 382 recorded at 4:33 PM. The Senate had passed it by unanimous consent on 20 December. The enrolled bill was posted by GPO with a last action date of 22 December, and the measure now goes to President Trump; it becomes law if he signs it, and Congress could in principle override a veto given the margins. The Act requires BIS licences for exports of covered and restricted integrated circuits to countries of concern, bars general licences for that purpose, requires notice to Congress at least 15 days before approving such a licence, requires chip security mechanisms for location verification, and raises the maximum civil penalty from $300,000 to $1.2 million (as reported). The MATCH Act provisions press allied supplier countries, notably the Netherlands and Japan, to align controls on chipmaking equipment, with a 150-day deadline. Reactions: China's Commerce Ministry warned on 22 December of countermeasures, the European Commission said on 21 December that it regrets the MATCH Act and that extraterritorial export controls are not appropriate between close partners, and ASML warned on 22 December that the Act could weaken its ability to service equipment in China. Country conversion: Congress has voted to write advanced AI chip licensing, chip tracking and allied chipmaking-tool alignment into statute, shifting discretion away from the executive once the bill becomes law.",
+      "url": "https://clerk.house.gov/evs/2026/roll382.xml",
+      "source": "Office of the Clerk, US House of Representatives, Roll Call 382, 21 Dec 2026; Courthouse News Service, 21 Dec 2026; The Verge, 21 Dec 2026; GovInfo S.6088 (ENR); European Commission statement 21 Dec 2026; Tom's Hardware, 22 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "CHN",
+        "NLD",
+        "JPN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Policy",
+        "Silicon",
+        "Enforcement"
+      ],
+      "score": 46
+    },
+    {
+      "id": "singapore-mof-appoints-inspector-nicky-tan-companies-act-megaspeed-monster-investment-aurica-luxuriate-your-life-advanced-semiconductors-2026-12-21",
+      "date": "2026-12-21",
+      "title": "Singapore: Ministry of Finance appoints inspector Nicky Tan under the Companies Act to investigate Megaspeed, Monster Investment, Aurica and Luxuriate Your Life over suspected illicit movement of advanced semiconductors",
+      "summary": "Singapore's Ministry of Finance said on 21 December that Second Minister for Finance Indranee Rajah appointed veteran liquidator Nicky Tan as an inspector under the Companies Act 1967, on public interest grounds, to investigate Megaspeed and three other Singapore-based companies, Monster Investment, Aurica and Luxuriate Your Life, over their suspected involvement in the illicit movement of advanced semiconductors. The inspector will examine the companies' broader affairs, including business activities, financial dealings and management, complementing investigations by the Singapore Police Force and Singapore Customs since February 2025 into possible false declarations on server purchases. MOF cited financial statements Megaspeed filed on 1 December showing a substantial increase in its 2025 revenue and assets, and said the government does not condone companies using their association with Singapore to circumvent or violate other countries' laws, including export controls. Aurica was added to the US Entity List on 18 December. Separately, Home Affairs Minister K. Shanmugam told 60 Minutes that Singapore would change the law where necessary to protect the security of US chips. Country conversion: Singapore is using corporate-law inspection powers, alongside criminal probes, against firms suspected of moving advanced chips through the city-state.",
+      "url": "https://www.businesstimes.com.sg/singapore/singapore-appoints-veteran-liquidator-nicky-tan-lead-probe-megaspeed-three-other-firms",
+      "source": "The Business Times (Singapore), 21 Dec 2026, citing MOF press release; TechNode Global, 22 Dec 2026; BBC News, 21 Dec 2026; CBS News (60 Minutes), 20 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "SGP",
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇸🇬",
+      "tags": [
+        "Export controls",
+        "Enforcement",
+        "Policy",
+        "Supply chain"
+      ],
+      "score": 36
+    },
+    {
+      "id": "usa-china-intel-crescent-island-commitments-2m-chips-16bn-22bn-bytedance-alibaba-tencent-nvidia-paused-china-shipments-2026-12-22",
+      "date": "2026-12-22",
+      "title": "China: Reuters reports Intel secured Chinese purchase commitments for more than 2 million Crescent Island AI chips worth $16 billion to $22 billion as Nvidia paused China shipments",
+      "summary": "Reuters reported on 22 December that Intel has secured purchase commitments in China for more than 2 million of its upcoming Crescent Island inference accelerators, with ByteDance, Alibaba and Tencent among the prospective buyers. At a reported $8,000 to $11,000 per chip, the commitments are valued at $16 billion to $22 billion. It is not clear how binding they are: one person told Reuters no firm orders had been placed, while two others said major Chinese cloud providers had already ordered the chip. Intel is pitching Crescent Island as an alternative to Nvidia's export-compliant RTX Pro 5500; ByteDance, Alibaba and Tencent had ordered more than 3 million of those before Nvidia paused shipments to China this month. Intel has told customers it can deliver more than 500,000 Crescent Island chips a year and aims for 1 million, with mass production expected to start in the second quarter of 2027. Tom's Hardware noted the chip's performance sits above the US threshold for licence-free export to China, and that a China-tailored version's specifications are unclear. Intel said it is committed to serving customers worldwide while strictly adhering to applicable laws and regulations. Country conversion: Chinese cloud buyers are lining up non-Nvidia US accelerators, subject to supply limits and to export licensing.",
+      "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
+      "source": "Reuters exclusive, 22 Dec 2026, via StockAnalysis; Tom's Hardware, 22 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "CHN",
+        "USA"
+      ],
+      "flags": "🇨🇳",
+      "tags": [
+        "Silicon",
+        "Export controls",
+        "Demand",
+        "Supply chain"
+      ],
+      "score": 34
+    },
+    {
+      "id": "usa-trane-technologies-acquires-baltimore-aircoil-bac-6-75bn-data-center-cooling-towers-dry-coolers-close-q2-2027-2026-12-21",
+      "date": "2026-12-21",
+      "title": "United States: Trane Technologies agrees to buy cooling tower and dry cooler maker Baltimore Aircoil Company from Amsted Industries for $6.75 billion",
+      "summary": "Trane Technologies agreed to acquire Baltimore Aircoil Company (BAC) from Amsted Industries for a $6.75 billion enterprise base price, under an equity purchase agreement dated 19 December, and announced the deal on 21 December. Trane put the net price at $6.23 billion after tax benefits, to be paid with cash on hand and debt, with closing expected in the second quarter of 2027 and no financing condition. BAC, founded in 1938, makes dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers, and has more than 3,500 employees. Trane's investor presentation showed BAC unaudited revenue of about $1.2 billion and adjusted EBITDA of about $250 million for the fiscal year ended 30 September 2026, projected revenue of about $1.8 billion for fiscal 2027, and said data centers account for 61% of projected revenue, with a backlog of about $1.5 billion. The deal follows Trane's purchases of Stellar Energy Digital (December 2025) and LiquidStack (February 2026). Country conversion: thermal management suppliers are consolidating as data center cooling demand grows.",
+      "url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+      "source": "Data Center Dynamics, 22 Dec 2026; Mugglehead, 21 Dec 2026, citing Trane release, 8-K and investor presentation; WSJ, 21 Dec 2026",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Cooling",
+        "Supply chain",
+        "Economics",
+        "Data centres",
+        "M&A"
+      ],
+      "score": 30
+    },
+    {
       "id": "usa-senate-passes-s6088-export-controls-modernization-act-unanimous-consent-ai-overwatch-chip-security-match-house-vote-2026-12-20",
       "date": "2026-12-20",
       "title": "United States: Senate passes S.6088 Export Controls Modernization Act by unanimous consent, packaging AI Overwatch, Chip Security and MATCH Act measures; House takes it up 21 December",
@@ -7763,6 +7854,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-21",
-  "note": "Wire refresh 2026-12-21: added usa-senate-passes-s6088-export-controls-modernization-act-unanimous-consent-ai-overwatch-chip-security-match-house-vote-2026-12-20, usa-bis-entity-list-47-entities-ubitus-visual-technology-nhp-japan-megaspeed-indonesia-rented-compute-diversion-2026-12-18, usa-amazon-vistra-x-energy-beaver-valley-pennsylvania-960mw-12-unit-xe-100-smr-20yr-ppa-1872mw-pjm-2026-12-21, usa-ferc-approves-energy-transfer-green-chile-pipeline-oracle-openai-project-jupiter-2-5gw-new-mexico-2026-12-21, usa-terawulf-cb-4-lake-mariner-168mw-delivered-anthropic-fluidstack-270mw-revenue-generating-cb-5-q1-2027-2026-12-16, lithuania-litai-ai-factory-130m-euro-telecentras-vilnius-eurohpc-operations-2028-2026-12-21. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-22",
+  "note": "Wire refresh 2026-12-22: added usa-house-passes-s6088-export-controls-modernization-act-331-0-sent-to-president-trump-2026-12-21, singapore-mof-appoints-inspector-nicky-tan-companies-act-megaspeed-monster-investment-aurica-luxuriate-your-life-advanced-semiconductors-2026-12-21, usa-china-intel-crescent-island-commitments-2m-chips-16bn-22bn-bytedance-alibaba-tencent-nvidia-paused-china-shipments-2026-12-22, usa-trane-technologies-acquires-baltimore-aircoil-bac-6-75bn-data-center-cooling-towers-dry-coolers-close-q2-2027-2026-12-21. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }
