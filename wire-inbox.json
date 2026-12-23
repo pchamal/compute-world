@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 16:02 UTC",
+ "generated": "2026-12-23 19:00 UTC",
  "note": "Machine-gathered candidates. Human review required before any item enters wire.json.",
  "candidates": [
   {
@@ -147,10 +147,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Omantel Plans $1.5 Billion AI Data Center Campus in Oman - TOKENPOST",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EMXd3RDExblpORVlZcklJSHVJU2d4M0NydElGUHI4S1pyWnltek5XZWVqeHJsb2NISmR3c2hxWng4R0podk1ydzhlSE5QcG5fSlVfOUExdTRkQms?oc=5",
-   "source": "TOKENPOST",
-   "date": "2026-12-16",
+   "title": "Norwegian billionaire Kjell Inge Røkke loses $4.2 billion on AI data center bet - Billionaires.Africa",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWtiOERyVUlYWmNfMml1N0x2QnVfZVpIZENSaGFxY014Qk5GWUlJMDA5MzJGXzZkbXZjS3NoLTBmOVRpZUFCOFZ6cTBwaUw1ajYtMHZzZTlGRlJvVTVzTFBxdjIzZTlacXhPTGRKMFdRcG53QUlMMmdRZXM3cTBidVZ4aENzcmloQVJjdXRXUm00V3BDX05nYWRHRy1keFpTV0kwSHdDa3B2cGpvNVpnOXFuaEpnT2RjYWszYTVHMA?oc=5",
+   "source": "Billionaires.Africa",
+   "date": "2026-12-19",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -159,10 +159,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Norwegian billionaire Kjell Inge Røkke loses $4.2 billion on AI data center bet - Billionaires.Africa",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWtiOERyVUlYWmNfMml1N0x2QnVfZVpIZENSaGFxY014Qk5GWUlJMDA5MzJGXzZkbXZjS3NoLTBmOVRpZUFCOFZ6cTBwaUw1ajYtMHZzZTlGRlJvVTVzTFBxdjIzZTlacXhPTGRKMFdRcG53QUlMMmdRZXM3cTBidVZ4aENzcmloQVJjdXRXUm00V3BDX05nYWRHRy1keFpTV0kwSHdDa3B2cGpvNVpnOXFuaEpnT2RjYWszYTVHMA?oc=5",
-   "source": "Billionaires.Africa",
-   "date": "2026-12-19",
+   "title": "Omantel Plans $1.5 Billion AI Data Center Campus in Oman - TOKENPOST",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EMXd3RDExblpORVlZcklJSHVJU2d4M0NydElGUHI4S1pyWnltek5XZWVqeHJsb2NISmR3c2hxWng4R0podk1ydzhlSE5QcG5fSlVfOUExdTRkQms?oc=5",
+   "source": "TOKENPOST",
+   "date": "2026-12-16",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -195,18 +195,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-   "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-   "source": "cnbc.com",
-   "date": "2026-12-21",
-   "via": "gdelt",
-   "country_hint": "United States",
-   "tier": 2,
-   "prescore": 58,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Inside Lambda’s $33 Billion Plan for a Gigawatt-Scale Alabama Data Center Campus - Data Center Frontier",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYUJqNHRTQlBRYVZxTTJudGpzaldtdTZHZncyVGRJWGN5M2dXYnM2V1VUeFpRNC1BTk1qVmFZMTFGV01IblowU1dfZmx3OGxJaWFWTGo1Zl9GR1NSYXQ1R1ZkZzExbERmeU4zcWNTaXB2ZnJTYm9KV0ZNWks2bzJaMjNjQzRjYUc4QktBMkdScFN1TnBtS3V1V1JjcWVsY1F5ZVA3VERZVHV3eVNta0JHZFBxcGpKQ2Q2aTlIT1Q1THYtSDdSTTZrdlYwNXVlTEdKbGxyaVIzT3o?oc=5",
    "source": "Data Center Frontier",
@@ -234,6 +222,18 @@
    "title": "Sharon AI Secures $400 Million GPU-Backed Debt Facility From Brookfield - citybiz",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkxMY0lGWXpzTUpvMHU1ZnJ2SG1HNk0wZXpIOC1vUk0tdnlnbVVNM1JpOWVHVW5QWjVibTQwNGo2eUZqbndPbElEeGhMcE5ZbVk1Y0ZmWGo3bF9xdER1YUJFak1IeVlJM0hjZEZsLWFPTlBxWXB3X0tkV011OG1JYXMxajVRNnFZZnFWTmZ1cFZpVW8tcWhpUEUxRHBFVVhCZmpPQ05aVFpqQTdqUVE?oc=5",
    "source": "citybiz",
+   "date": "2026-12-18",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNUxfLUl3YUJZREllQVE0OFRDWjFlSk5pZUQ2N2RGSDh6Y2VCMUVzOUliRUdIMjVWYlBrcVVZQXZ3a1U5SmNoNUwzYjZDcGZEYVhiajdZeXdOaGtOR3ZCLW9CWG9DbHVwM1FpaFVtUXdISEVDZVJPb3dyVHlFTGMtVHZWaDJHd1lCNXdtMHpCTk5OYzlKWlZJOUhEUDl4OHd0SlRkNXA4Nmp4ZHJnXzRpS3Q4ZGNqNkZKeFE2a2NITF9VOHY0MHlFeXVZNW9henc?oc=5",
+   "source": "TradingView",
    "date": "2026-12-18",
    "via": "gnews",
    "country_hint": "",
@@ -279,18 +279,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield - Big News Network.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcE1UcUdVZjdZMnVkTV9hTkI1d2R5c0Q4TFhNenQ4RjdxZ1JTV1AyYk42QkdUSlVzVmlsU0F3bXJsM0Jic2thcWdzeXJZd2tlU2h0UG1fYUZSSGd6WTlGQURsSkZZa2R4dGIwdVdGaEk2VURNanVNeTk4ODZoOTVrTVJ5eEdCZFhqTEpsb3dxekhJRDJsVWRWTmoyYlJocklNMmdRaG4yTGludTNoVnRUaDF0ZUdvQVZaeVE?oc=5",
-   "source": "Big News Network.com",
-   "date": "2026-12-18",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Nebius Lands $778 Million AI Infrastructure Deal With Israel as Sovereign AI Gains Momentum - TipRanks",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjdkN2swZWxtQ2Rxam9tMnhneUpZMUd0Y1ZmN3lNVTlXdXc0alNQQUd0OWpUMWlIUFUzRUJac3VVeFF3WWZFa3hjYy01UXU0Z1FKaWRUNnpYQzhNcnJJdWszUnVWcEpjbEF6QXB3U2pUMTBsUklGRjVkcy0tU2drTE5TOWF2UnpPWEZBblNkeWF2V1lheFNCSHFSNENSbjJiSTN2OEVmbFQ4ZS1vZG9vQmVtZ1RObFJXNWFmNA?oc=5",
    "source": "TipRanks",
@@ -303,9 +291,9 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNUxfLUl3YUJZREllQVE0OFRDWjFlSk5pZUQ2N2RGSDh6Y2VCMUVzOUliRUdIMjVWYlBrcVVZQXZ3a1U5SmNoNUwzYjZDcGZEYVhiajdZeXdOaGtOR3ZCLW9CWG9DbHVwM1FpaFVtUXdISEVDZVJPb3dyVHlFTGMtVHZWaDJHd1lCNXdtMHpCTk5OYzlKWlZJOUhEUDl4OHd0SlRkNXA4Nmp4ZHJnXzRpS3Q4ZGNqNkZKeFE2a2NITF9VOHY0MHlFeXVZNW9henc?oc=5",
-   "source": "TradingView",
+   "title": "Sharon AI secures $400 million GPU-backed debt from Brookfield - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNkh3QW1Vc1doWU5TOEt2bU0xM0ZMeGtNS2tVUEZMNWlDUy1fM3ZSZzBnYWpnTVU2bnFMWVdockZPZEt3eTFMdzZLLVVaY2N1aHZXcTRLSmJlWUNYQTE5SUg1RmxELV9La2Jpa0YyUmgtVFQ3MTkwNGt1ZGNQaldmd3NXRjZWQkRqamk3TUhMT2tnamJfYjRRYjJmWnFIX1o3RjI3QTlDdFFKalY4YUU2SUNzT2NQUQ?oc=5",
+   "source": "MLQ.ai",
    "date": "2026-12-18",
    "via": "gnews",
    "country_hint": "",
@@ -315,10 +303,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Sharon AI secures $400 million GPU-backed debt from Brookfield - MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNkh3QW1Vc1doWU5TOEt2bU0xM0ZMeGtNS2tVUEZMNWlDUy1fM3ZSZzBnYWpnTVU2bnFMWVdockZPZEt3eTFMdzZLLVVaY2N1aHZXcTRLSmJlWUNYQTE5SUg1RmxELV9La2Jpa0YyUmgtVFQ3MTkwNGt1ZGNQaldmd3NXRjZWQkRqamk3TUhMT2tnamJfYjRRYjJmWnFIX1o3RjI3QTlDdFFKalY4YUU2SUNzT2NQUQ?oc=5",
-   "source": "MLQ.ai",
-   "date": "2026-12-18",
+   "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity - Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5",
+   "source": "Tom's Hardware",
+   "date": "2026-12-23",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -459,18 +447,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Hyundai signs deals for $7.47 bln AI data center in South Korea — Korea Herald - UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjRlSWV4akd0dHllNjBnVHh4Z20xVVdTSk1tcnNoZDJZV1VEam9YUjZ1NjgwU0E3a0VDdGoweGhQY3F1SldYWUtZRERWTnJMbHdIeXdmREh1Q1JtaWxxcGRYbHc2czF3R21zQmluU1gyTTJzanZzZDZvOTdzTEppcHJGblkwLXhqdWVOajU4MFdaTjBMRmcxTjgxSjdpNlNkc3J6SDhaN3B0QVlRYUtpUWQ2cURvOVdXcy1xZ2xXMHdhdm1mZC1V?oc=5",
-   "source": "UA.NEWS",
-   "date": "2026-12-19",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "SK chairman Chey wants Korea to share the risk of a $1 trillion AI buildout - MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMEZQZC1ISUlqLWM0VEY1ZFpVQWw5Rm90Y19VVzJGNFV2OURJTE4xcEYwQnBLZlNOTk9RQ2ljU0MtcUVQTEx4R3R2MVE4YS1WWTlCLXBMSHJia3Z1UnBQWEhnVGJzUnJPWUY1cUY1RmFvd3JLN2dONEhXZXpsbm1QaDdCakQ4NVNIUkd3TzF1dEdaUzJFeGVfdEtKTQ?oc=5",
    "source": "MLQ.ai",
@@ -495,18 +471,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "$200M Nvidia chip heist exposes growing weak link in AI supply chain",
-   "url": "https://www.bostonherald.com/2026/12/22/nvidia-chip-heist-ai-supply-chain/",
-   "source": "bostonherald.com",
-   "date": "2026-12-22",
-   "via": "gdelt",
-   "country_hint": "United States",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Israel inks NIS 2.6 billion deal with Nebius for Nvidia AI computing power - The Times of Israel",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU003UlBJM2wtS28wcDhnNVRRVnVzUklmcDNWUWJqeEdiQ1diWF83bzhKaENzc3Blc0hlZW80SkxnT2lIU3A5OHJJR05vN0NTa3FYV1Azc0UzMy01MnJYbDJjcW03Z093OUFGU3QwaFFLUVJBU0hmV085R3EwcXFoZmk3bC1Cc2I0N2dtVHJaZ0o0cHZlb0NPd0lxZXMzNmVLWXkwaksxUVDSAa4BQVVfeXFMUFhDU2VETkhWVG1ycEE5VVVuZzdENi1PV2t5ZkRwVGR5SFcyelpkV0w4dUFsZmE5VE1OV2p4LVEzMnk1MHdYX3l0TEotaUo3ZVM4b2dGUmR2QUJKS3Z5Z05wb0Nua2FYcVBDSkxPNi04RGhZQlJCYlptcEhwT0lteVJSMDY5U0NJaEo5MHdaZUhYLXJMWTVlLUJEaWU3WTdqTnk4SklCaUgwVVNBdXF3?oc=5",
    "source": "The Times of Israel",
@@ -523,6 +487,18 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EY0xEazV0bEhNaTNxMERzdmpROFJabDREai1JUGg0d21rR1BqUU10RXgtdTViQjNmblM1TkhCajYyQ2VfR28yZ05tX2FKS0FKSTJpWEJOR2thZjEwMmpqR1BGRjN5WmtOUENPVVpYeFdUZWRlMWc?oc=5",
    "source": "BigGo Finance",
    "date": "2026-12-16",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Nebius Falls 7% Despite Landing a $778 Million AI Computing Deal With Israel as Chip Curbs Rattle AI Infrastructure Stocks - The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPVmY5c0tTZ0dJaThjLVBWS2RPV2xORXNRUE5PRnFFbko1VTRWekIxT0NOd05JU2p0cnQwWEI0YzUyYjVWMFJtUkVSajhoUWZuOGxHOUYxMFl2cFNEMXdBQWloR251b1paNmRyUmtUenNMUzdicW5MTW96b2xIZHhDN25XNTVPWVFVODBfOG9naWdQQjZqNW1ZUkZ0eTlkUzBBbzdGUHhJZVZhdkZLUGlqYWdhSEVfOXFrdkQ1NXNZbmlnd2w2RHpZNDdiZUp3M3BNMzRUZFdTdWhHQXZOWVFmM3FjZm9PNlk2TXZtb2o5bmVlVE9SSWtuSllSd25OUGNBY2diRHR1SnlvMGNCMVoxbWdtUWVZQUR5MEs2ejZnSVEwT0gyX1djdHRmVFhldw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -714,6 +690,30 @@
    "title": "U.S. Data Center Tracker: Power, Facilities & Growth (2026) - Electric Choice",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9acDEzM3A0SWNlUWl6NjN3UXUyZkxpRE9hZ3BtNVJkMUZ2M2dyVWkyQ0RESC1OLWZHY2oxYzlXMW1vSHdXUjNHWjZIMmNLRjhtU2d4dk53?oc=5",
    "source": "Electric Choice",
+   "date": "2026-12-18",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "AutoInference launches TokCAN, a sovereign Canadian token factory with zero data retention - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGdFS0doUnpPSm9zYnBoZ2RncUh1VVBJN2huZXBsU3ZYSFozdnJ5R2diSVhORkNfcm9XWWpqWV9qalUySEhsZk9ja3VVMVBmUkJwdXg0bnNVNGZoenpMWXdQZ0FQNzlYTlpvUW9LRklhU2RNM21vblROTWZnX1JRT01SNjJUS0F3VWRNc2pMTzBsQnZ6LXJpZ1pzLXVmdUVTWkNTaW13Ni1rMVNPNnFzVW1n?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Open Innovation AI goes global as the race for AI sovereignty intensifies - Fast Company Middle East",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdzltcm1oeUJBVHNXNWtEZVhocDhPRzJuYmRFVEJMSXIwVUxlSE5JWHZmYmFsYThQOTY0UjY1RXV2ODVMLU5pakJnbTRlaC1NbmJOelVELXRCYzZ3c28wSHdRX2ZOamc3WnpVeE84N0xkZFN1NzFqUjZGaUMxaU1oNU1WZG9ZbmtOaFdkTTFNVFhESFNKZkstVGRIUGN2cFNvYnlDVmtjT1dlSDA?oc=5",
+   "source": "Fast Company Middle East",
    "date": "2026-12-18",
    "via": "gnews",
    "country_hint": "",
