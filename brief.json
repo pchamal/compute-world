@@ -1,33 +1,27 @@
 {
-  "updated": "2026-12-22",
-  "title": "Compute brief - 22 December 2026",
-  "description": "House passes S.6088 Export Controls Modernization Act 331-0, sending the AI Overwatch, Chip Security and MATCH Act package to President Trump; Singapore appoints an inspector to investigate Megaspeed and three other firms over suspected illicit movement of advanced semiconductors; Reuters reports Intel won Chinese commitments for more than 2 million Crescent Island AI chips; BIS 47-entity rule published in the Federal Register. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
-  "og_kicker": "Congress sends the chip rules to the White House.",
-  "lede": "On 21 December the US House passed S.6088, the Export Controls Modernization Act of 2026, 331-0 under suspension of the rules, a day after the Senate passed it by unanimous consent; the enrolled bill now goes to President Trump. Singapore appointed an inspector under the Companies Act to investigate Megaspeed, Monster Investment, Aurica and Luxuriate Your Life over suspected illicit movement of advanced semiconductors, and Reuters reported Intel secured Chinese commitments for more than 2 million Crescent Island AI chips worth $16 billion to $22 billion. BIS published its 47-entity rule in the Federal Register on 22 December, while PJM's 2029/30 capacity auction results are due after 4 PM ET. Tape: 70 confirms, 0 ticks, 0 NEW. No list price moved.",
+  "updated": "2026-12-23",
+  "title": "Compute brief - 23 December 2026",
+  "description": "PJM 2029/2030 capacity auction falls 16,313 MW short of its reliability requirement at the $337.83/MW-day cap; CoreWeave plans a more than $6.1 billion, 140 MW AI data center in Ellisville, Mississippi; HUMAIN contracts Saudi Energy subsidiaries for six mobile substations ahead of a Q1 2027 campus opening; President Trump stays noncommittal on signing S.6088. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
+  "og_kicker": "PJM falls 16.3 GW short at the cap.",
+  "lede": "PJM Interconnection's 2029/2030 Base Residual Auction cleared 131,466 MW at the federally approved $337.83/MW-day cap ($16.2 billion total) while falling 16,313 MW short of its reliability requirement, more than double the prior two shortfalls. CoreWeave announced a phased investment of more than $6.1 billion for a 140 MW AI data center in Ellisville, Mississippi, while Saudi state-backed HUMAIN contracted Saudi Energy subsidiaries for six high-voltage mobile substations to bring AI capacity online ahead of permanent grid builds. On export controls, President Trump told reporters 'We'll see, I'm looking at it now' when asked whether he will sign S.6088, and reports in London said UK ministers could pause post-2030 grid connection offers. Tape: 70 confirms, 0 ticks, 0 NEW; thirteenth straight flat session.",
   "countries": [
     {
-      "id": "usa-s6088-house-passage",
+      "id": "usa-pjm-2029-2030-bra",
       "name": "United States",
       "slug": "united-states",
-      "note": "House passes S.6088 Export Controls Modernization Act 331-0 under suspension of the rules, sending the AI Overwatch, Chip Security and MATCH Act package to President Trump (Wire, 21 Dec)."
+      "note": "PJM 2029/2030 capacity auction clears at the $337.83/MW-day cap ($16.2 billion) and falls 16,313 MW short of its reliability requirement as forecasted peak load rises 6,000 MW to 171,916 MW (Wire, 22 Dec)."
     },
     {
-      "id": "sgp-inspector-megaspeed",
-      "name": "Singapore",
-      "slug": "singapore",
-      "note": "Ministry of Finance appoints inspector Nicky Tan under the Companies Act to investigate Megaspeed, Monster Investment, Aurica and Luxuriate Your Life over suspected illicit movement of advanced semiconductors (Wire, 21 Dec)."
-    },
-    {
-      "id": "chn-intel-crescent-island",
-      "name": "China",
-      "slug": "china",
-      "note": "Reuters reports Intel secured Chinese commitments for more than 2 million Crescent Island AI chips worth $16 billion to $22 billion, with ByteDance, Alibaba and Tencent among prospective buyers (Wire, 22 Dec)."
-    },
-    {
-      "id": "usa-trane-bac",
+      "id": "usa-coreweave-ellisville",
       "name": "United States",
       "slug": "united-states",
-      "note": "Trane Technologies agrees to buy cooling tower and dry cooler maker Baltimore Aircoil from Amsted Industries for $6.75 billion, with data centers 61% of BAC's projected revenue (Wire, 21 Dec)."
+      "note": "CoreWeave plans more than $6.1 billion in phased investment for a 140 MW AI data center with closed-loop cooling at the I-59 South Industrial Site in Ellisville, Mississippi (Wire, 21 Dec)."
+    },
+    {
+      "id": "sau-humain-mobile-substations",
+      "name": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "note": "HUMAIN signs two contracts with Saudi Energy subsidiaries Solutions Valley and PDC for six high-voltage mobile substations and distribution networks ahead of a targeted Q1 2027 first campus opening (Wire, 17 Dec)."
     }
   ],
   "silicon": [
@@ -37,10 +31,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -48,10 +42,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "lambda-b300-od",
@@ -59,10 +53,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 9.5,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 9.5,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -70,10 +64,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print; node $64.56"
+      "note": "Confirm vs 22 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -81,10 +75,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print; node $115.04"
+      "note": "Confirm vs 22 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -92,10 +86,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -103,10 +97,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -114,10 +108,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -125,10 +119,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -136,10 +130,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -147,10 +141,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -158,10 +152,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -169,10 +163,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print"
+      "note": "Confirm vs 22 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -180,42 +174,32 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 21 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 22 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
       "id": "trump-s6088",
       "name": "President Trump's decision on S.6088",
-      "note": "The enrolled bill goes to the president; watch for a signature, a veto, or the bill becoming law without signature, and for the MATCH Act entry-into-force timeline."
+      "note": "Trump said 'We'll see, I'm looking at it now' on 22 December and told the WSJ he worries the bill could drive chip stocks down; watch for signature, veto, or pocket-veto dynamics before the 119th Congress ends on 3 January."
     },
     {
-      "id": "pjm-bra",
-      "name": "PJM 2029/30 capacity auction results, 22 December",
-      "note": "Scheduled after 4 PM ET Tuesday; price cap $337.83 per MW-day; PJM needs 158,712 MW of accredited capacity."
+      "id": "uk-grid-pause",
+      "name": "UK post-2030 grid connection pause decision, as early as 24 December",
+      "note": "FT and DCD report UK ministers could pause post-2030 grid connection offers; Ofgem counts 75.8 GW of data center projects in the UK queue, including 65 GW post-2030."
     },
     {
-      "id": "match-act-allies",
-      "name": "EU, Dutch and Japanese response to the MATCH Act",
-      "note": "The Commission says there is still time to engage before the MATCH Act enters into force; ASML warns on servicing in China."
-    },
-    {
-      "id": "china-countermeasures",
-      "name": "China countermeasures and the 10 January 2027 trade truce expiry",
-      "note": "China's Commerce Ministry warned of countermeasures on 22 December; the suspended rare earths measures are due to expire 10 January 2027."
-    },
-    {
-      "id": "commerce-tracker-rule",
-      "name": "Commerce chip location-tracking and shutdown rule",
-      "note": "Lutnick testified on 17 December that the rule is expected within a month; S.6088 would put chip security mechanisms into statute."
+      "id": "pjm-backstop-ferc",
+      "name": "PJM FERC reliability backstop auction, March 2027",
+      "note": "Following the 16,313 MW shortfall and 7.1% RPM reserve margin, PJM plans a reliability backstop auction starting in March 2027 subject to FERC approval."
     },
     {
       "id": "micron-hbm-reset",
       "name": "1 January 2027 HBM pricing reset",
-      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; watch accelerator BOM and cloud pricing pass-through."
+      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; SK hynix HBM4 wafer tester orders with Unitest and DI run through June 2027."
     },
     {
       "id": "aeso-byog",
@@ -223,79 +207,84 @@
       "note": "First bring-your-own-generation window under Alberta's 20 MW large data centre threshold."
     },
     {
-      "id": "nscale-monarch",
-      "name": "Nscale Monarch financing, Q1 2027",
-      "note": "Nscale expects construction to resume after project financing closes, expected in Q1 2027."
+      "id": "china-truce-expiry",
+      "name": "US-China trade truce expiry, 10 January 2027",
+      "note": "Beijing warned of countermeasures over S.6088 on 22 December; suspended rare earth measures expire 10 January."
+    },
+    {
+      "id": "commerce-tracker-rule",
+      "name": "Commerce chip location-tracking and shutdown rule",
+      "note": "Lutnick testified on 17 December that the rule is expected within about a month."
+    },
+    {
+      "id": "humain-q1-2027",
+      "name": "HUMAIN first AI complex opening, Q1 2027",
+      "note": "CEO Tareq Amin targets Q1 2027 opening and 250 MW of powered land using interim mobile substations."
     }
   ],
   "sources": [
     {
-      "name": "Office of the Clerk, US House of Representatives: Roll Call 382, S. 6088, 21 Dec 2026",
-      "url": "https://clerk.house.gov/evs/2026/roll382.xml",
-      "note": "Lead and Wire: House passage 331-0 under suspension of the rules."
+      "name": "PJM Interconnection (Inside Lines): PJM Capacity Auction Underscores Urgent Need for New Electricity Supply, 22 Dec 2026",
+      "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+      "note": "Lead and Wire: 2029/2030 BRA 131,466 MW cleared, 16,313 MW shortfall, $337.83/MW-day cap."
     },
     {
-      "name": "Courthouse News Service: House unanimously passes microchip export overhaul amid Nvidia scandal, 21 Dec 2026",
-      "url": "https://www.courthousenews.com/house-unanimously-passes-microchip-export-overhaul-amid-nvidia-scandal",
-      "note": "Lead: provisions and EU reaction."
+      "name": "Office of Maryland Governor Wes Moore: Governor Moore Announces PJM Price Cap Saves Ratepayers $16.2 Billion, 22 Dec 2026",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-announces-pjm-price-cap-saves-ratepayers-162-billion",
+      "note": "Lead: $16.2B December auction savings and $29.5B combined with July 2026 auction."
     },
     {
-      "name": "The Verge: Nvidia scandal propels Congress to crack down on chip exports, 21 Dec 2026",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "note": "Lead: package sent to the president; veto override math."
+      "name": "Office of Mississippi Governor Tate Reeves: CoreWeave Plans More Than $6.1 Billion Multiyear Investment in Ellisville, 21 Dec 2026",
+      "url": "https://governorreeves.ms.gov/coreweave-plans-more-than-6-1-billion-multiyear-investment-in-ellisville/",
+      "note": "Signal and Wire: CoreWeave 140 MW, >$6.1B Ellisville, MS project."
     },
     {
-      "name": "GovInfo: S. 6088 (ENR) Export Controls Modernization Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
-      "note": "Lead: enrolled bill, last action 22 Dec 2026."
+      "name": "CoreWeave: Ellisville, Mississippi AI Data Center project page",
+      "url": "https://www.coreweave.com/ai-data-center-development/ellisville-mississippi",
+      "note": "Signal and Wire: W.G. Yates general contractor, closed-loop one-time fill cooling."
     },
     {
-      "name": "European Commission: Statement on the adoption by the US Congress of the MATCH Act, 21 Dec 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/statement_26_2902/STATEMENT_26_2902_EN.pdf",
-      "note": "Signal: EU reaction to the MATCH Act."
+      "name": "Saudi Press Agency (SPA): Two Contracts Signed to Develop Power Infrastructure for HUMAIN's AI Data Centers, 17 Dec 2026",
+      "url": "https://www.spa.gov.sa/en/N2757409",
+      "note": "Signal and Wire: six high-voltage mobile substations via Solutions Valley and PDC."
     },
     {
-      "name": "Tom's Hardware: ASML and EU condemn new US bans on chipmaking equipment for China, 22 Dec 2026",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
-      "note": "Signal: ASML statement on servicing in China."
+      "name": "Data Center Dynamics: Humain signs deals for AI data center power infrastructure, 23 Dec 2026",
+      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+      "note": "Signal and Wire: Q1 2027 opening target and 250 MW powered land."
     },
     {
-      "name": "The Straits Times: China threatens countermeasures over US chip Bill, 22 Dec 2026",
-      "url": "https://www.straitstimes.com/asia/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time",
-      "note": "Signal: China Commerce Ministry response."
+      "name": "Data Center Dynamics: UK government could pause post-2030 grid connection offers, 22 Dec 2026",
+      "url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
+      "note": "Signal: FT report and Ofgem 75.8 GW UK data center queue breakdown."
     },
     {
-      "name": "The Business Times: Singapore appoints veteran liquidator Nicky Tan to lead probe into Megaspeed, three other firms, 21 Dec 2026",
-      "url": "https://www.businesstimes.com.sg/singapore/singapore-appoints-veteran-liquidator-nicky-tan-lead-probe-megaspeed-three-other-firms",
-      "note": "Signal and Wire: Singapore inspector appointment."
+      "name": "ABC News: 'We'll see': Trump noncommittal on signing chip export control bill, 22 Dec 2026",
+      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+      "note": "Signal: Trump Mar-a-Lago remarks and WSJ stock-price reservations on S.6088."
     },
     {
-      "name": "StockAnalysis (via Reuters): Chinese tech giants commit to buy over 2M Intel AI chips worth up to $22B, 22 Dec 2026",
-      "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
-      "note": "Signal and Wire: Intel Crescent Island commitments in China."
+      "name": "The Herald Business: SK hynix to build AI testbed in Silicon Valley to sharpen custom HBM edge, 23 Dec 2026",
+      "url": "https://biz.heraldcorp.com/article/10977856",
+      "note": "Signal: 1-5 MW San Jose AI memory verification testbed."
     },
     {
-      "name": "Federal Register: Additions and Revisions to the Entity List, 91 FR 84485, 22 Dec 2026",
-      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
-      "note": "Signal: publication of the 47-entity rule, effective 18 Dec 2026."
+      "name": "TechTimes: SK hynix Hands Unitest Its Biggest HBM4 AI Memory Chip Tester Order So Far, 22 Dec 2026",
+      "url": "https://www.techtimes.com/articles/332854/20261222/sk-hynix-hands-unitest-its-biggest-hbm4-ai-memory-chip-tester-order-so-far.htm",
+      "note": "Signal: Unitest KRW 35.64B and DI KRW 49.2B HBM4 wafer tester contracts."
     },
     {
-      "name": "Data Center Dynamics: Trane Technologies to pay $6.75bn for cooling vendor BAC, 22 Dec 2026",
-      "url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
-      "note": "Signal and Wire: Trane acquisition of Baltimore Aircoil."
+      "name": "CNBC: Nvidia's $70 billion investment spree in 2026 deepens AI exposure, 23 Dec 2026",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "note": "Signal: $70B 2026 investments, 148 Dealroom rounds, $58.1B 9M FY27 equity purchases."
     },
     {
-      "name": "Tom's Hardware: Custom AI chips projected to outsell AI GPUs for the first time in 2027, 22 Dec 2026",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
-      "note": "Signal: DigiTimes Research HBM demand shares."
+      "name": "ANI (citing Morgan Stanley): AI Infrastructure Financing to Touch USD 940 Billion in 2027, 23 Dec 2026",
+      "url": "https://www.aninews.in/news/business/ai-infrastructure-financing-to-touch-usd-940-billion-in-2027-before-easing-in-2028-morgan-stanley20261223143128/",
+      "note": "Signal: $940B 2027 AI infrastructure debt issuance forecast and shift to 5-year maturities."
     },
     {
-      "name": "TokenPost: PJM Sets Dec. 22 Release for Capacity Auction Results, 22 Dec 2026",
-      "url": "https://www.tokenpost.com/news/business/80171",
-      "note": "Watchlist: results after 4 PM ET; cap $337.83 per MW-day."
-    },
-    {
-      "name": "Lambda Cloud pricing (live re-read 22 Dec 2026)",
+      "name": "Lambda Cloud pricing (live re-read 23 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 / B300 $9.50 confirm."
     },

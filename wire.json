@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "id": "usa-pjm-2029-2030-bra-capacity-auction-16313mw-shortfall-337-83-cap-16-2bn-2026-12-22",
+      "date": "2026-12-22",
+      "title": "United States: PJM 2029/2030 capacity auction clears at the $337.83/MW-day cap ($16.2 billion) while falling 16,313 MW short of its reliability requirement",
+      "summary": "On Tuesday 22 December PJM Interconnection released results of its 2029/2030 Base Residual Auction, which secured 131,466 MW of unforced capacity (UCAP) and Demand Response across the 13-state and D.C. grid at the federally approved $337.83/MW-day price cap, a total cleared value of $16.2 billion (down from $16.4 billion in 2028/2029). Combined with capacity committed outside the auction, resources fell 16,313 MW short of PJM's Reliability Requirement, more than double the roughly 6,800 MW shortfall in 2028/2029 and 6,500 MW in 2027/2028. Forecasted peak load rose about 6,000 MW to 171,916 MW, driven primarily by data center development; actual Installed Reserve Margin fell to 7.1% for RPM (8.0% total RTO) against a 20.4% target. PJM COO Stu Bresler cited existing generation contracting directly with new large loads outside the auction on more lucrative bilateral terms. PJM noted it requested DOE emergency orders nine times in 2026, warned that constrained areas could face controlled customer outages on peak days as early as summer 2027, and proposed a FERC-approved reliability backstop auction starting in March 2027. Maryland Governor Wes Moore said the price cap saved PJM ratepayers $16.2 billion in the December auction. Country conversion: US mid-Atlantic and Midwest power markets are hitting physical reserve limits as data center load grows twice as fast as new generation can clear.",
+      "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+      "source": "PJM Interconnection (Inside Lines), 22 Dec 2026; Office of Maryland Governor Wes Moore, 22 Dec 2026; Vistra Corp. Form 8-K, 22 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Energy",
+        "Grid",
+        "Policy",
+        "Data centers"
+      ],
+      "score": 44
+    },
+    {
+      "id": "usa-coreweave-ellisville-mississippi-6-1bn-140mw-ai-data-center-2026-12-21",
+      "date": "2026-12-21",
+      "title": "United States: CoreWeave plans more than $6.1 billion, 140 MW AI data center at I-59 South Industrial Site in Ellisville, Mississippi",
+      "summary": "Mississippi Governor Tate Reeves announced on 21 December that CoreWeave plans to invest more than $6.1 billion in phases tied to project milestones to build a 140 MW AI data center at the I-59 South Industrial Site in Ellisville, Jones County, Mississippi. CoreWeave selected Mississippi-based W.G. Yates & Sons Construction Company as general contractor and said the campus will use closed-loop cooling with a one-time fill while CoreWeave pays for required power infrastructure. The Mississippi Development Authority is providing a sales and use tax exemption on computing equipment and software under the state's Data Center Incentive, with local support from Jones County and Ellisville. The project is projected to generate more than $300 million in local tax revenue over its first 10 years, includes a $20 million 10-year community benefits agreement, and is expected to create 40 local full-time jobs plus roughly 1,100 skilled trades jobs at peak construction. Country conversion: neocloud capital is extending into non-traditional Gulf South industrial sites backed by state equipment tax exemptions.",
+      "url": "https://governorreeves.ms.gov/coreweave-plans-more-than-6-1-billion-multiyear-investment-in-ellisville/",
+      "source": "Office of Mississippi Governor Tate Reeves, 21 Dec 2026; CoreWeave Ellisville project page; Data Center Dynamics, 23 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Neocloud",
+        "Capital",
+        "Data centers",
+        "Energy"
+      ],
+      "score": 34
+    },
+    {
+      "id": "saudi-humain-saudi-energy-six-mobile-substations-interim-power-ai-data-centers-2026-12-17",
+      "date": "2026-12-17",
+      "title": "Saudi Arabia: HUMAIN signs two interim power contracts with Saudi Energy subsidiaries for six high-voltage mobile substations to bring AI data centers online ahead of permanent grid build",
+      "summary": "Under the patronage of Energy Minister Prince Abdulaziz bin Salman, Saudi state-backed AI company HUMAIN signed two contracts in Riyadh on 17 December with Saudi Energy subsidiaries Solutions Valley Company and Saudi Electricity Project Development Company (PDC) to supply six high-voltage mobile substations, transmission grid connections and distribution networks for its AI data centers during initial operations before permanent substations are completed. The scope covers engineering, installation, operation, maintenance and project oversight. On 23 December Data Center Dynamics reported CEO Tareq Amin told Asharq Bloomberg that HUMAIN's first AI complex (one-third the size of Manhattan) is in testing and preparation for a Q1 2027 opening to host clients including Amazon and Luma, with 250 MW of powered land on track across its phased rollout of seven AI complexes. Country conversion: Saudi Arabia is deploying state-utility mobile substations to bypass permanent substation lead times and pull sovereign AI campus energization into Q1 2027.",
+      "url": "https://www.spa.gov.sa/en/N2757409",
+      "source": "Saudi Press Agency (SPA), 17 Dec 2026; Data Center Dynamics, 23 Dec 2026, citing Asharq Bloomberg",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "SAU"
+      ],
+      "flags": "🇸🇦",
+      "tags": [
+        "Energy",
+        "Grid",
+        "Data centers",
+        "Sovereign AI"
+      ],
+      "score": 32
+    },
+    {
       "id": "usa-house-passes-s6088-export-controls-modernization-act-331-0-sent-to-president-trump-2026-12-21",
       "date": "2026-12-21",
       "title": "United States: House passes S.6088 Export Controls Modernization Act 331-0 under suspension of the rules, sending the AI Overwatch, Chip Security and MATCH Act package to President Trump",
@@ -7854,6 +7917,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-22",
-  "note": "Wire refresh 2026-12-22: added usa-house-passes-s6088-export-controls-modernization-act-331-0-sent-to-president-trump-2026-12-21, singapore-mof-appoints-inspector-nicky-tan-companies-act-megaspeed-monster-investment-aurica-luxuriate-your-life-advanced-semiconductors-2026-12-21, usa-china-intel-crescent-island-commitments-2m-chips-16bn-22bn-bytedance-alibaba-tencent-nvidia-paused-china-shipments-2026-12-22, usa-trane-technologies-acquires-baltimore-aircoil-bac-6-75bn-data-center-cooling-towers-dry-coolers-close-q2-2027-2026-12-21. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-23",
+  "note": "Wire refresh 2026-12-23: added usa-pjm-2029-2030-bra-capacity-auction-16313mw-shortfall-337-83-cap-16-2bn-2026-12-22, usa-coreweave-ellisville-mississippi-6-1bn-140mw-ai-data-center-2026-12-21, saudi-humain-saudi-energy-six-mobile-substations-interim-power-ai-data-centers-2026-12-17. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }
