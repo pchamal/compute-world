@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "usa-china-extend-busan-trade-truce-six-months-to-july-2027-amid-s6088-chip-bill-2026-12-23",
+      "date": "2026-12-23",
+      "title": "United States and China: Busan trade truce extended six months to July 10, 2027 while Trump warns S.6088 chip bill risks a trade war",
+      "summary": "Treasury Secretary Scott Bessent and USTR Jamieson Greer announced a six-month extension of the US-China Busan Agreement to July 10, 2027, confirmed by China's Ministry of Commerce on December 24. On the same day, President Trump told the Wall Street Journal that S.6088 would likely cause a large-scale trade war and said the US should shield only Nvidia Blackwell and future elite chips, while China's foreign ministry warned of resolute countermeasures if the bill is implemented.",
+      "url": "https://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce",
+      "source": "CNN / SCMP / Axios",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Policy",
+        "Silicon"
+      ],
+      "score": 44
+    },
+    {
+      "id": "singapore-criminal-charges-megaspeed-international-section-54-dec-28-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Singapore: Megaspeed International to face two Section 54 criminal proceeds charges on December 28",
+      "summary": "Singapore court records show Megaspeed International will be charged on December 28 with two offences under Sections 54(1)(b) and 54(2)(b) of the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, following the December 21 appointment of a corporate inspector. Each charge carries a corporate fine of up to S$1 million or twice the value of the criminal proceeds, whichever is higher.",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476",
+      "source": "CNA / The Business Times",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "SGP",
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇸🇬",
+      "tags": [
+        "Export controls",
+        "Enforcement",
+        "Silicon"
+      ],
+      "score": 38
+    },
+    {
+      "id": "usa-new-york-hochul-signs-responsible-data-center-development-act-moratorium-2026-12-23",
+      "date": "2026-12-23",
+      "title": "United States: New York Gov. Kathy Hochul signs Responsible Data Center Development Act, extending 36 MW+ moratorium and ending state tax and NYPA power breaks",
+      "summary": "Governor Kathy Hochul signed the Responsible Data Center Development Act, requiring data centers of 20 MW or more to reach 70% renewable power by 2040, ending state sales tax breaks and discounted NYPA hydropower for 20 MW+ sites, mandating at least $1 million per MW in community investment funds and binding community agreements for 36 MW+ projects, and extending the 36 MW+ hyperscale moratorium by six months after the state GEIS environmental review completes.",
+      "url": "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york",
+      "source": "NY Governor / Spectrum News / Gothamist",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Grid",
+        "Power",
+        "Policy",
+        "Stall",
+        "Data centres"
+      ],
+      "score": 38
+    },
+    {
+      "id": "japan-meti-foreign-exchange-act-overseas-remote-compute-controls-2027-diet-2026-12-22",
+      "date": "2026-12-22",
+      "title": "Japan: METI plans 2027 Diet amendment to regulate overseas remote cloud access to Japanese data center compute",
+      "summary": "Japan's Ministry of Economy, Trade and Industry plans to submit an amendment to the Foreign Exchange and Foreign Trade Act during the 2027 regular Diet session to extend export controls to computing services supplied to overseas users from Japanese data centers and tighten third-country chip brokering, while excluding routine commercial uses such as e-commerce.",
+      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
+      "source": "Reuters",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "JPN"
+      ],
+      "flags": "🇯🇵",
+      "tags": [
+        "Export controls",
+        "Policy",
+        "Cloud",
+        "Sovereign"
+      ],
+      "score": 34
+    },
+    {
       "id": "usa-pjm-2029-2030-bra-capacity-auction-16313mw-shortfall-337-83-cap-16-2bn-2026-12-22",
       "date": "2026-12-22",
       "title": "United States: PJM 2029/2030 capacity auction clears at the $337.83/MW-day cap ($16.2 billion) while falling 16,313 MW short of its reliability requirement",
@@ -7917,6 +8003,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-23",
-  "note": "Wire refresh 2026-12-23: added usa-pjm-2029-2030-bra-capacity-auction-16313mw-shortfall-337-83-cap-16-2bn-2026-12-22, usa-coreweave-ellisville-mississippi-6-1bn-140mw-ai-data-center-2026-12-21, saudi-humain-saudi-energy-six-mobile-substations-interim-power-ai-data-centers-2026-12-17. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-24",
+  "note": "Wire refresh 2026-12-24: added usa-china-extend-busan-trade-truce-six-months-to-july-2027-amid-s6088-chip-bill-2026-12-23, singapore-criminal-charges-megaspeed-international-section-54-dec-28-2026-12-24, usa-new-york-hochul-signs-responsible-data-center-development-act-moratorium-2026-12-23, japan-meti-foreign-exchange-act-overseas-remote-compute-controls-2027-diet-2026-12-22. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }
