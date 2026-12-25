@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 15:57 UTC",
+ "generated": "2026-12-25 18:44 UTC",
  "note": "Machine-gathered candidates. Human review required before any item enters wire.json.",
  "candidates": [
   {
@@ -207,9 +207,9 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield - Taiwan News",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTSXJmRXZwcFZFdkFhT2liaExrN2pXdFZSQjdsNjBCRmI0T1RYd1ZUSktYSU5CaUxQVWNIaWU1SE0ySFRLdk1GdW1WWHY3ZkJYdUMtQXFaTV8?oc=5",
-   "source": "Taiwan News",
+   "title": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield - Big News Network.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcE1UcUdVZjdZMnVkTV9hTkI1d2R5c0Q4TFhNenQ4RjdxZ1JTV1AyYk42QkdUSlVzVmlsU0F3bXJsM0Jic2thcWdzeXJZd2tlU2h0UG1fYUZSSGd6WTlGQURsSkZZa2R4dGIwdVdGaEk2VURNanVNeTk4ODZoOTVrTVJ5eEdCZFhqTEpsb3dxekhJRDJsVWRWTmoyYlJocklNMmdRaG4yTGludTNoVnRUaDF0ZUdvQVZaeVE?oc=5",
+   "source": "Big News Network.com",
    "date": "2026-12-18",
    "via": "gnews",
    "country_hint": "",
@@ -399,18 +399,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Oracle AI Campus Gas Pipeline Clears FERC Hurdle, $165 Billion \"Project Jupiter\" Passes Key Milestone - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKZEF1M1N3RDhnRmJuTG40T3lqMTFEU2hwRU9JODdvVnlZeVVtLXBKSXZHc3RrOWNhTXV3bFlTZzBmdzd0bzFsNXNCMzRNY3NUekFQZ0Z1STJZV1hPOWU1djlUVEdZLVdPR1pMVk1tbHgtT1BFZUE?oc=5",
-   "source": "BigGo Finance",
-   "date": "2026-12-17",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "SK chairman Chey wants Korea to share the risk of a $1 trillion AI buildout - MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMEZQZC1ISUlqLWM0VEY1ZFpVQWw5Rm90Y19VVzJGNFV2OURJTE4xcEYwQnBLZlNOTk9RQ2ljU0MtcUVQTEx4R3R2MVE4YS1WWTlCLXBMSHJia3Z1UnBQWEhnVGJzUnJPWUY1cUY1RmFvd3JLN2dONEhXZXpsbm1QaDdCakQ4NVNIUkd3TzF1dEdaUzJFeGVfdEtKTQ?oc=5",
    "source": "MLQ.ai",
@@ -579,22 +567,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Israel Nebius $778M AI Compute Deal: What Is Confirmed - explainx.ai",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYms2LXVVQVZDX01RMExrb1BIQmtrWjNzOXdzeFZzZWIzRVR4U01QOEI5dm9SVmZRMFdEX2tTQ19lOFJPODFkV1pNWk1XSThVMTQxaHI3ek82OGF3LW9IVXVEQjYxSUhTZ3oybXpZM1lNdURCLTRxRjMwT2FyOVdOc2FIU0M2dkhjckZ5dkd6SlpmUWhEOTFLdW5aako4ODNaTTFnUXJmVGhUZjloNWptN3lwelM0UQ?oc=5",
-   "source": "explainx.ai",
-   "date": "2026-12-22",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Israel signs NIS 2.59 billion, six-year AI compute deal with Nebius - MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbFdHUmVEXy1UWDFQSl85MXcyYWUtSVVaX0NrQkhDcl9RWVRCWmVVSnJBSDktakxKeXB4OWJzVzluUUdOaVJVSzJwV3VjN192NV9CUTNnXzk1SUx2YzZNWVU5bGpTVW5VeFMwSGhfMzdreERDcTVqWXMxRGJYWGVWSlB0RE1DWklLNTl3cW9aVQ?oc=5",
-   "source": "MLQ.ai",
-   "date": "2026-12-22",
+   "title": "Freedom Holding details planned $400M Nvidia equipment order - TipRanks",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0t5dlBDcVBETGFaZ3JsN19VdGR0UWVHUFdXa3gydDg4MUYxZW13eXB1UTFCeFYzVVpiYmVEOS00SEZtRXFXMjd4ZUt6UHdYZUVvY2NYTzJHaXQyMDdkR0VuSC1CV19ZNVlna01ibFUtRVdXZF9ESThlc2loODhLbU1oT3B5Mks5YnpYdi1ialZnQ1lNQzJKSnBLdVJCYXhKZS00QWZ2bHV2Q3V3MHc?oc=5",
+   "source": "TipRanks",
+   "date": "2026-12-23",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -715,6 +691,30 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ua3J4akE0d1hqalF6NVZKcS13ak44N1RzRElBczBpSTlOVmYyLTlNOGhWdzZlb1N5N2IxSXJ5QjRkd2JuTlAwRF95ckREUTdHVHYzRkZaYVVkVENM?oc=5",
    "source": "inria",
    "date": "2026-12-18",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Telekom Bavaria AI Gigafactory: What Is Confirmed (Dec 2026) - explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObzNFNkVMelZnYVdlZGNLTDhUZzhubFNrUmpIVTY4TTJYVWo1bnpYZWk2SkstMVQ2MkdsVXY0YUNoX2hhTWFZOXR4Z0d1cm1VVklzMVItM3ZQMkxBamlyWFNKeXhPenRiNDFLald1N0dlemE2V01YT2hxamdhTmVkeDBmMlNJakNRQzZrR0x6S1podjBET01zTHpISGtLN2liaXRBbEpXaWxyX3B6THUzcmd2akJxUEJMOXJtTlQyZFVOSUQ2Wmc?oc=5",
+   "source": "explainx.ai",
+   "date": "2026-12-21",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Flexential CEO Ryan Mallory on Colorado's hidden data-centre cluster and the inference wave - Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRUhQYTdCS09tUkVxOTMwR3ZZTTFsV2ZiZ3daZ0gxTElaQkI5VGs3RlhBeWI0MjhsRXlCaENzTkFDQkJHNUZBS0dQZ1dQaGFHTy1Xa2NrcXBEekpEQ2lnTFpHa2xRWnpOLVJRVWNpMTItYWJHdzR5X3BxdzNMRW9rLU9xSUNUN3VKWXVhejVhZ0ZOQ1R2SkNiRzNaNGZCRldMQXVLLXQ3UUhlbnh6T3hKSWl0aHJPVmE3OTl6RXNzdWgwbmM?oc=5",
+   "source": "Dealroom",
+   "date": "2026-12-21",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
