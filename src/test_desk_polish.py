@@ -415,6 +415,45 @@ class SitemapLastmod(unittest.TestCase):
             self.assertEqual(urls[path]["lastmod"], day, path)
 
 
+class Trainium2AwsQuote(unittest.TestCase):
+    def test_quote_slot_is_stamped_and_page_has_one_aws_row(self):
+        import json
+        from desk_chrome import fmt_date
+
+        with open(os.path.join(ROOT, "silicon.json"), encoding="utf-8") as fh:
+            silicon = json.load(fh)
+        chip = next(c for c in silicon.get("chips") or [] if c.get("id") == "amazon-trainium2")
+        day = silicon.get("updated") or silicon.get("snapshot")
+        disp = chip.get("display") or {}
+        quote = (chip.get("quotes") or [None])[0]
+        self.assertIsNotNone(quote)
+        self.assertEqual(quote.get("venue"), "AWS")
+        self.assertEqual(quote.get("term"), "Capacity Blocks")
+        self.assertEqual(quote.get("term"), disp.get("term"))
+        self.assertEqual(quote.get("usd_per_gpu_hr"), 2.235)
+        self.assertEqual(disp.get("usd_per_gpu_hr"), 2.235)
+        self.assertEqual(quote.get("as_of"), day)
+        self.assertEqual(disp.get("as_of"), day)
+        ticks = "1h / 24h / 7d ticks (US lists do not tick daily)"
+        self.assertEqual((chip.get("cannot_show") or []).count(ticks), 1)
+
+        with open(os.path.join(ROOT, "silicon", "trainium2", "index.html"), encoding="utf-8") as fh:
+            html = fh.read()
+        start = html.index('<table class="quotes">')
+        end = html.index("</table>", start)
+        table = html[start:end]
+        self.assertNotIn("Capacity Blocks trn2.48xlarge", table)
+        self.assertNotIn("18 Aug 2026", table)
+        self.assertEqual(table.count("<tr"), 2)
+        self.assertEqual(table.count('<tr class="lead">'), 1)
+        self.assertIn(">Capacity Blocks</td>", table)
+        self.assertIn(f">{fmt_date(day)}</td>", table)
+        cannot_start = html.index("What this page refuses to show")
+        cannot_end = html.index("</ul>", cannot_start)
+        cannot = html[cannot_start:cannot_end]
+        self.assertEqual(cannot.count(ticks), 1)
+
+
 class NotFound(unittest.TestCase):
     def test_unknown_paths_are_a_real_404(self):
         with open(os.path.join(ROOT, "404.html"), encoding="utf-8") as fh:

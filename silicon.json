@@ -6300,16 +6300,15 @@
         "An on-demand print",
         "A neocloud print",
         "1h / 24h / 7d ticks (US lists do not tick daily)",
-        "1h / 24h / 7d ticks (US lists do not tick daily)",
         "An invented 30d / 90d / 1y without two dated prints"
       ],
       "quotes": [
         {
           "venue": "AWS",
-          "term": "Capacity Blocks trn2.48xlarge",
+          "term": "Capacity Blocks",
           "usd_per_gpu_hr": 2.235,
           "unit": "chip-hr",
-          "as_of": "2026-08-18",
+          "as_of": "2026-12-25",
           "source_id": "aws-cb",
           "note": "16 chips per instance. Not on-demand.",
           "config": "cb"
