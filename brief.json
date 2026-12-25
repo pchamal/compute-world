@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-24",
-  "title": "Compute brief - 24 December 2026",
-  "description": "US and China extend the Busan trade truce six months to July 10, 2027 as President Trump warns S.6088 risks a trade war and China threatens resolute countermeasures; Singapore to charge Megaspeed International with two Section 54 criminal proceeds offences on December 28; New York Gov. Kathy Hochul signs the Responsible Data Center Development Act; Japan plans 2027 export controls on overseas remote access to domestic data center compute. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
-  "og_kicker": "US-China truce extended to July 10, 2027.",
-  "lede": "The United States and China extended the Busan Agreement trade truce by six months to July 10, 2027, announced by Treasury Secretary Scott Bessent and USTR Jamieson Greer on 23 December and confirmed by China's Ministry of Commerce on 24 December. The extension collides with the S.6088 Export Controls Modernization Act awaiting President Trump's signature: Trump told the Wall Street Journal the bill would likely cause a large-scale trade war and said the US should shield only Nvidia Blackwell and future elite chips, while China's foreign ministry warned on 24 December that Beijing will take resolute countermeasures if the legislation is implemented. In Singapore, court records show Megaspeed International will be charged on 28 December with two criminal proceeds offences under Section 54 of the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act. New York Governor Kathy Hochul signed the Responsible Data Center Development Act, extending the 36 MW+ hyperscale moratorium and ending state sales tax breaks and discounted NYPA hydropower for 20 MW+ data centers, and Japan plans a 2027 Diet amendment to control overseas remote access to compute in Japanese data centers. Tape: 70 confirms, 0 ticks, 0 NEW; fourteenth straight flat session.",
+  "updated": "2026-12-25",
+  "title": "Compute brief - 25 December 2026",
+  "description": "President Trump confirms he will sign S.6088 without a veto as Beijing warns of resolute countermeasures; SK hynix commits $10 billion in 2027 to an externally managed AI and semiconductor fund and builds a 1 to 5 MW San Jose testbed for custom HBM validation; blocked Nvidia AI servers create a US resale supply shock testing GPU-backed debt collateral; Cerebras faces a Northern California securities class action over CS-3 wafer-scale chip lifespan and 80% idle power draw. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
+  "og_kicker": "Trump confirms he will sign S.6088.",
+  "lede": "President Donald Trump told NBC News on 24 December that he will not veto the Export Controls Modernization Act (S.6088) and will sign it soon after it reaches him, ending speculation over a Christmas pocket veto even as the Chinese Embassy in Washington warned Reuters of resolute countermeasures. In South Korea, SK hynix disclosed a $10 billion 2027 commitment to an externally managed AI and semiconductor fund funded in quarterly cash installments after posting record 83.3 trillion won quarterly profit, while simultaneously building a 1 to 5 MW SK AI Testbed in southern San Jose to validate custom HBM4E memory directly on Nvidia and AMD platforms. In the US secondary market, blocked China-bound Nvidia AI servers are surfacing as ready-to-ship inventory on exchanges such as GPU Mart, creating an early collateral mark for GPU-backed neocloud debt, while Cerebras Systems faces a federal securities class action alleging its CS-3 wafer-scale chips wear out in 1.5 to 2.5 years and idle at 80% of rated power. Tape: 70 confirms, 0 ticks, 0 NEW; fifteenth straight flat session.",
   "countries": [
     {
-      "id": "usa-china-busan-truce-extension",
+      "id": "usa-trump-sign-s6088",
       "name": "United States",
       "slug": "united-states",
-      "note": "Bessent and Greer announce a six-month extension of the US-China Busan Agreement to July 10, 2027, while Trump tells the WSJ that S.6088 would likely cause a large-scale trade war (Wire, 23 Dec)."
+      "note": "Trump tells NBC News on 24 December he is not going to veto S.6088 and will sign it soon after it reaches him, maintaining an 18-month ban on Blackwell-class exports to China and mandating location-tracking safeguards (Wire, 24 Dec)."
     },
     {
-      "id": "chn-mofcom-confirms-truce-countermeasures",
+      "id": "chn-embassy-countermeasures",
       "name": "China",
       "slug": "china",
-      "note": "Ministry of Commerce confirms the truce extension on 24 December; foreign ministry spokesman Guo Jiakun says the chip legislation severely damages ties and warns of resolute countermeasures if implemented (Wire, 23 Dec)."
+      "note": "Chinese Embassy in Washington tells Reuters on 24 December that the US must halt S.6088 or face resolute countermeasures, days after extending the Busan trade truce to July 10, 2027 (Wire, 24 Dec)."
     },
     {
-      "id": "sgp-megaspeed-section-54-charges",
+      "id": "kor-sk-hynix-10bn-fund-testbed",
+      "name": "South Korea",
+      "slug": "south-korea",
+      "note": "SK hynix commits $10 billion in 2027 via an externally managed AI and semiconductor fund (Dec 24 filing) and builds a 1 to 5 MW San Jose testbed for custom HBM validation with Nvidia and AMD (Wire, 24 Dec)."
+    },
+    {
+      "id": "sgp-megaspeed-dec-28",
       "name": "Singapore",
       "slug": "singapore",
-      "note": "Court records show Megaspeed International will be charged on 28 December with two offences under Sections 54(1)(b) and 54(2)(b) of the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act (Wire, 24 Dec)."
-    },
-    {
-      "id": "jpn-meti-remote-compute-controls",
-      "name": "Japan",
-      "slug": "japan",
-      "note": "METI plans to submit a Foreign Exchange and Foreign Trade Act amendment in the 2027 regular Diet session to extend export controls to computing services supplied to overseas users from Japanese data centers (Wire, 22 Dec)."
+      "note": "Megaspeed International faces its December 28 court appearance on two Section 54 criminal proceeds charges, each carrying a corporate fine of up to S$1 million or twice the proceeds (Wire, 24 Dec)."
     }
   ],
   "silicon": [
@@ -37,10 +37,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -48,10 +48,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "lambda-b300-od",
@@ -59,10 +59,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 9.5,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 9.5,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -70,10 +70,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print; node $64.56"
+      "note": "Confirm vs 24 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -81,10 +81,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print; node $115.04"
+      "note": "Confirm vs 24 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -92,10 +92,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -103,10 +103,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -114,10 +114,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -125,10 +125,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -136,10 +136,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -147,10 +147,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -158,10 +158,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -169,10 +169,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print"
+      "note": "Confirm vs 24 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -180,32 +180,27 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 23 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 24 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
-      "id": "trump-s6088",
-      "name": "President Trump's decision on S.6088",
-      "note": "Trump told the WSJ the bill would likely cause a large-scale trade war, and worse; watch for signature, veto, or pocket-veto dynamics, with 1 January 2027 as the near-term marker before the 119th Congress ends on 3 January."
+      "id": "trump-s6088-signing",
+      "name": "S.6088 formal signing and Beijing response",
+      "note": "Trump confirmed on 24 December he will sign S.6088 without a veto; watch for the formal signing before the 119th Congress ends on 3 January 2027 and any retaliatory measures from Beijing."
     },
     {
       "id": "megaspeed-dec-28",
       "name": "Megaspeed International court appearance, 28 December 2026",
-      "note": "Megaspeed International is set to be charged in Singapore on Monday 28 December with two Section 54 criminal proceeds offences, each carrying a corporate fine of up to S$1 million or twice the value of the proceeds."
-    },
-    {
-      "id": "ny-geis-moratorium",
-      "name": "New York GEIS environmental review and 36 MW+ moratorium extension",
-      "note": "The Responsible Data Center Development Act extends the hyperscale moratorium by six months after the state completes its GEIS; lawmakers are expected to take up chapter amendments when they return in January 2027."
+      "note": "Megaspeed International is set to be charged in Singapore on Monday 28 December with two Section 54 criminal proceeds offences, each carrying a corporate fine of up to S$1 million or twice the proceeds."
     },
     {
       "id": "micron-hbm-reset",
       "name": "1 January 2027 HBM pricing reset",
-      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; SK hynix HBM4 wafer tester orders with Unitest and DI run through June 2027."
+      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; SK hynix begins quarterly cash installments into its $10 billion AI and semiconductor fund across 2027."
     },
     {
       "id": "aeso-byog",
@@ -213,14 +208,19 @@
       "note": "First bring-your-own-generation window under Alberta's 20 MW large data centre threshold."
     },
     {
-      "id": "china-truce-expiry",
-      "name": "US-China Busan trade truce expiry, 10 July 2027",
-      "note": "The truce now runs to July 10, 2027 after the six-month extension; China warned of resolute countermeasures if S.6088 is implemented, and Reuters reported Chinese officials are weighing a rare-earth export ban."
+      "id": "ny-geis-moratorium",
+      "name": "New York GEIS environmental review and chapter amendments, January 2027",
+      "note": "The Responsible Data Center Development Act extends the 36 MW+ hyperscale moratorium by six months after New York completes its GEIS; chapter amendments are expected when lawmakers return in January."
     },
     {
       "id": "commerce-tracker-rule",
       "name": "Commerce chip location-tracking and shutdown rule",
-      "note": "Lutnick testified on 17 December that the rule is expected within about a month."
+      "note": "Commerce Secretary Lutnick testified on 17 December that the rule is expected within about a month, running alongside S.6088's statutory tracking mandate."
+    },
+    {
+      "id": "china-truce-expiry",
+      "name": "US-China Busan trade truce expiry, 10 July 2027",
+      "note": "Extended six months to July 10, 2027, now under immediate pressure from S.6088 enactment and Beijing's warning of resolute countermeasures."
     },
     {
       "id": "humain-q1-2027",
@@ -230,52 +230,37 @@
   ],
   "sources": [
     {
-      "name": "CNN: US and China extend trade truce by another six months, 23 Dec 2026 (updated 24 Dec)",
-      "url": "https://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce",
-      "note": "Lead and Wire: Bessent and Greer six-month Busan Agreement extension to July 10, 2027; MOFCOM confirmation via CCTV."
+      "name": "Reuters: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation, 24 Dec 2026",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "note": "Lead and Wire: Trump NBC News interview confirming no veto and intent to sign S.6088; Chinese Embassy resolute countermeasures warning."
     },
     {
-      "name": "Axios: U.S. and China agree to extend trade truce by 6 months, 23 Dec 2026",
-      "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips",
-      "note": "Lead and Wire: Trump told the WSJ the chip legislation would likely cause a large-scale trade war, and worse."
+      "name": "Al Jazeera (AFP / Reuters): China accuses US of weaponising trade as Trump to sign chip export bill, 25 Dec 2026",
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+      "note": "Lead and Signal: 18-month Blackwell-class export ban, location tracking, Beijing embassy warning."
     },
     {
-      "name": "CNA (AFP): China says US chip legislation 'severely damages' ties, 24 Dec 2026",
-      "url": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
-      "note": "Lead and Wire: Guo Jiakun resolute countermeasures warning; Trump Blackwell and future elite chips quote."
+      "name": "Reuters / The Straits Times: SK Hynix says it will invest US$10 billion in AI, semiconductors, 23-24 Dec 2026",
+      "url": "https://www.straitstimes.com/business/sk-hynix-says-it-will-invest-us10-billion-in-ai-semiconductors",
+      "note": "Signal and Wire: Dec 24 regulatory filing, Dec 23 board approval, quarterly 2027 cash installments, 83.3 trillion won quarterly profit."
     },
     {
-      "name": "CNA: Megaspeed International to be charged with offences linked to alleged criminal proceeds, 24 Dec 2026",
-      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476",
-      "note": "Signal and Wire: 28 December charging, Sections 54(1)(b) and 54(2)(b), corporate fine up to S$1 million or twice the proceeds."
+      "name": "TrendForce (citing Yonhap News / The Chosun Daily): SK hynix reportedly builds US testbed to validate memory with NVIDIA, AMD AI chips amid custom HBM push, 24 Dec 2026",
+      "url": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push/",
+      "note": "Signal and Wire: 1 to 5 MW SK AI Testbed in southern San Jose ($49.5M 10,250-sq-m building), LLM serving validation for custom HBM4E+."
     },
     {
-      "name": "Spectrum News: Hochul signs new data center protections into law in New York, 24 Dec 2026",
-      "url": "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york",
-      "note": "Signal and Wire: 70% renewable by 2040 for 20 MW+, end of state sales tax breaks, $1 million per MW community investment, six-month moratorium extension."
+      "name": "TechSpot (citing The Guardian): Nvidia AI GPUs blocked from China are showing up on the resale market, 24 Dec 2026",
+      "url": "https://www.techspot.com/news/115106-blocked-nvidia-orders-flooding-secondhand-gpu-market.html",
+      "note": "Signal: GPU Mart reports hundreds of millions of dollars in orders and a supply shock of ready-to-ship blocked Nvidia servers."
     },
     {
-      "name": "ABC7 New York (AP): NY Gov. Hochul signs new data center protections into law, 24 Dec 2026",
-      "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/",
-      "note": "Signal and Wire: NYPA discounted hydropower ineligibility, binding community benefits agreements for 36 MW+, extension after the environmental review."
+      "name": "Kehoe Law Firm / Tom's Hardware: Cerebras Systems securities class action (N.D. Cal.), 24-25 Dec 2026",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+      "note": "Signal: Dec 22 N.D. Cal. class action alleging 1.5 to 2.5 year CS-3 lifespan vs 3 to 5 year depreciation and 80% idle power draw (Harvard/Meta study)."
     },
     {
-      "name": "Gothamist: NY Gov. Hochul cuts deal to sign data center moratorium bill, 24 Dec 2026",
-      "url": "https://gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
-      "note": "Signal: signed late 23 December with chapter amendments expected in January 2027."
-    },
-    {
-      "name": "Reuters: Japan plans curbs on overseas access to data centre computing power, 22 Dec 2026",
-      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
-      "note": "Signal and Wire: Foreign Exchange and Foreign Trade Act amendment, third-country chip brokering, e-commerce exclusion."
-    },
-    {
-      "name": "Yomiuri Shimbun: Government to regulate cloud services using advanced semiconductors provided to foreign companies, 22 Dec 2026",
-      "url": "https://www.yomiuri.co.jp/politics/20261222-GYT1T00271/",
-      "note": "Signal: amendment bill targeted for the 2027 regular Diet session."
-    },
-    {
-      "name": "Lambda Cloud pricing (live re-read 24 Dec 2026)",
+      "name": "Lambda Cloud pricing (live re-read 25 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 / B300 $9.50 confirm."
     },

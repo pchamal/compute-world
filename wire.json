@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "id": "usa-china-trump-confirms-will-sign-s6088-no-veto-beijing-warns-countermeasures-2026-12-24",
+      "date": "2026-12-24",
+      "title": "United States and China: Trump says he will sign S.6088 chip export bill without a veto as Beijing warns of resolute countermeasures",
+      "summary": "In a December 24 interview with NBC News, President Donald Trump said he is not going to veto the Export Controls Modernization Act (S.6088) and will sign it soon after it reaches him, stating we can live with it despite earlier economic warnings. The Chinese Embassy in Washington told Reuters on December 24 that China urges the United States to halt the legislation or face resolute countermeasures, while the bill keeps a ban on exports of Nvidia Blackwell and comparable AI chips to China for at least 18 months and mandates location-tracking safeguards.",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "source": "Reuters / Al Jazeera / NBC News",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Policy",
+        "Silicon"
+      ],
+      "score": 44
+    },
+    {
+      "id": "kor-sk-hynix-10bn-2027-ai-semiconductor-managed-fund-filing-2026-12-24",
+      "date": "2026-12-24",
+      "title": "South Korea: SK hynix commits $10 billion in 2027 to externally managed AI and semiconductor investment fund",
+      "summary": "In a December 24 regulatory filing following December 23 board approval, SK hynix announced it will invest $10 billion in 2027 across AI and semiconductor industry opportunities through a fund run by an external asset manager, funded in quarterly cash installments. The commitment follows record quarterly profits of 83.3 trillion won driven by AI memory demand and leaves its roughly $75 billion 2026 shareholder return policy unchanged.",
+      "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+      "source": "Reuters / The Straits Times",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "KOR",
+        "USA"
+      ],
+      "flags": "🇰🇷",
+      "tags": [
+        "Memory",
+        "Capital",
+        "Silicon"
+      ],
+      "score": 36
+    },
+    {
+      "id": "kor-usa-sk-hynix-san-jose-1-5mw-ai-testbed-custom-hbm-validation-2026-12-24",
+      "date": "2026-12-24",
+      "title": "South Korea and United States: SK hynix builds 1 to 5 MW San Jose AI testbed to validate custom HBM with Nvidia and AMD chips",
+      "summary": "SK hynix is preparing to build a phased 1 to 5 MW validation data center tentatively named the SK AI Testbed inside a 10,250-square-meter southern San Jose building acquired in April for $49.5 million, TrendForce reported on December 24 citing Yonhap News and The Chosun Daily. The facility will run LLM serving workloads on Nvidia and AMD AI chip platforms to benchmark latency, throughput, power and thermal efficiency ahead of customized HBM4E base-die deployments.",
+      "url": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push/",
+      "source": "TrendForce / Yonhap News / The Chosun Daily",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "KOR",
+        "USA"
+      ],
+      "flags": "🇰🇷",
+      "tags": [
+        "Memory",
+        "Data centers",
+        "Silicon"
+      ],
+      "score": 30
+    },
+    {
       "id": "usa-china-extend-busan-trade-truce-six-months-to-july-2027-amid-s6088-chip-bill-2026-12-23",
       "date": "2026-12-23",
       "title": "United States and China: Busan trade truce extended six months to July 10, 2027 while Trump warns S.6088 chip bill risks a trade war",
@@ -8003,6 +8066,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-24",
-  "note": "Wire refresh 2026-12-24: added usa-china-extend-busan-trade-truce-six-months-to-july-2027-amid-s6088-chip-bill-2026-12-23, singapore-criminal-charges-megaspeed-international-section-54-dec-28-2026-12-24, usa-new-york-hochul-signs-responsible-data-center-development-act-moratorium-2026-12-23, japan-meti-foreign-exchange-act-overseas-remote-compute-controls-2027-diet-2026-12-22. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-25",
+  "note": "Wire refresh 2026-12-25: added usa-china-trump-confirms-will-sign-s6088-no-veto-beijing-warns-countermeasures-2026-12-24, kor-sk-hynix-10bn-2027-ai-semiconductor-managed-fund-filing-2026-12-24, kor-usa-sk-hynix-san-jose-1-5mw-ai-testbed-custom-hbm-validation-2026-12-24. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }
