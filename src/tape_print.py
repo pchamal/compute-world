@@ -1101,11 +1101,12 @@ def expected_grid_pcts(silicon, history):
 
     # Windows are anchored on the snapshot day. By 2026-12-14 the 90d window
     # pairs with the mid-September on-demand prints already on the tape.
+    # By 2026-12-25 the 1y window pairs with the 9 Jan 2026 Lambda prints.
     checks.append(("h100-90d", pct("nvidia-h100-sxm-80gb", "Lambda", "on-demand", "8x-sxm", "d90"), 15.0))
-    checks.append(("h100-1y", pct("nvidia-h100-sxm-80gb", "Lambda", "on-demand", "8x-sxm", "d1y"), None))
+    checks.append(("h100-1y", pct("nvidia-h100-sxm-80gb", "Lambda", "on-demand", "8x-sxm", "d1y"), 53.5))
     checks.append(("h100-30d", pct("nvidia-h100-sxm-80gb", "Lambda", "on-demand", "8x-sxm", "d30"), 0.0))
     checks.append(("b200-90d", pct("nvidia-b200-sxm6", "Lambda", "on-demand", "8x-sxm", "d90"), 14.9))
-    checks.append(("b200-1y-lambda", pct("nvidia-b200-sxm6", "Lambda", "on-demand", "8x-sxm", "d1y"), None))
+    checks.append(("b200-1y-lambda", pct("nvidia-b200-sxm6", "Lambda", "on-demand", "8x-sxm", "d1y"), 54.1))
     checks.append(("b200-1y-cw", pct("nvidia-b200-sxm6", "CoreWeave", "on-demand", "list", "d1y"), None))
     checks.append(("a100-90d", pct("nvidia-a100-sxm-80gb", "Lambda", "on-demand", "8x-sxm", "d90"), 14.3))
     checks.append(("cw-h100-1y", pct("nvidia-h100-sxm-80gb", "CoreWeave", "on-demand", "list", "d1y"), None))
@@ -1327,10 +1328,10 @@ if __name__ == "__main__":
         print("\n".join(bad))
         sys.exit(1)
     wx = {f"{w['id']}:{w['window']}": w["pct"] for w in silicon.get("weather") or []}
-    if wx.get("nvidia-h100-sxm-80gb:1Q") != 15.0:
-        sys.exit(f"weather H100 1Q: {wx}")
-    if wx.get("nvidia-b200-sxm6:1M") != 0.0:
-        sys.exit(f"weather B200 1M: {wx}")
+    if wx.get("nvidia-h100-sxm-80gb:1Y") != 53.5:
+        sys.exit(f"weather H100 1Y: {wx}")
+    if wx.get("nvidia-b200-sxm6:1Q") != 14.9:
+        sys.exit(f"weather B200 1Q: {wx}")
     for name, got, exp in expected_terms(silicon):
         if got != exp:
             bad.append(f"{name}: got {got} expected {exp}")
@@ -1409,10 +1410,28 @@ if __name__ == "__main__":
                 for q in (by[cid].get("quotes") or [])
                 if q.get("venue") == "AWS" and q.get("term") == term
             ),
-            by[cid].get("display") if (by[cid].get("display") or {}).get("term") == term else None,
+            None,
         )
         if slot is None or slot.get("usd_per_gpu_hr") != px or slot.get("as_of") != day:
             sys.exit(f"AWS {cid} {term}: {slot}")
+    trn2 = by.get("amazon-trainium2") or {}
+    trn2_disp = trn2.get("display") or {}
+    trn2_quote = next(
+        (q for q in (trn2.get("quotes") or []) if q.get("venue") == "AWS"),
+        None,
+    )
+    if (
+        not trn2_quote
+        or trn2_quote.get("term") != "Capacity Blocks"
+        or trn2_quote.get("term") != trn2_disp.get("term")
+        or trn2_quote.get("usd_per_gpu_hr") != 2.235
+        or trn2_quote.get("as_of") != day
+        or trn2_disp.get("as_of") != day
+    ):
+        sys.exit(f"amazon-trainium2 AWS quote slot {trn2_quote} display {trn2_disp}")
+    ticks = "1h / 24h / 7d ticks (US lists do not tick daily)"
+    if (trn2.get("cannot_show") or []).count(ticks) != 1:
+        sys.exit(f"amazon-trainium2 cannot_show ticks: {trn2.get('cannot_show')}")
     b200_also = (by["nvidia-b200-sxm6"].get("also") or {}).get("text") or ""
     b300_also = (by["nvidia-b300-hgx"].get("also") or {}).get("text") or ""
     if "$12.355" in b200_also or "$14.208" not in b200_also:
