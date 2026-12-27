@@ -1,7 +1,19 @@
 {
- "generated": "2026-12-26 17:41 UTC",
+ "generated": "2026-12-27 18:05 UTC",
  "note": "Machine-gathered candidates. Human review required before any item enters wire.json.",
  "candidates": [
+  {
+   "title": "🧭 Amazon's 1,872MW Nuclear Deal, Khazna's ~$1.3B Loans, Trane's $6.75B Buy - Global Data Center Hub",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15RDk1NEprem5SQ2ExSGc5RC0xNTE4dm5RT0REUktFMWUzNzV1OTVfQXJnSVFLNUhPMWRWSDRDbWlld0pkZWdUaGtlUDEyUjNEM20tM28wUzYxRlZJRzc2M3h4SkxlVmd6TERab252ZWFQWUMyOGc3d2NOWDhqQQ?oc=5",
+   "source": "Global Data Center Hub",
+   "date": "2026-12-27",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 73,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
   {
    "title": "CoreWeave plans $6.1 billion AI data center investment in Ellisville - Tippah News",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWZUZEE1RE1LWGhnbXlWcERHQnBwaWxGVF9rdERrM1N5UHVRNXQ4Y0w0b3JkaGFDUEZmTElFUGxHN29iTUlYa3hDdUljV01DdngxOTFPbjdod2VreDVVT25STThscWtwYjdCa3F2OVhCNUZ3VmhsR0VYbWJHOEFhSUpLTEpncWgzMFhxaGJKbmxGd1FZREZUVGRSMElNd2thRnJJQWt1dmllMGZV?oc=5",
@@ -75,6 +87,18 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
+   "title": "CoreWeave Plans Multiyear Investment of More Than $6.1 Billion in Ellisville AI Data Center, Create 40 Jobs - Tippah News",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ0taQWVfRlhXblNKbkZyNERPb01pLUtRRHZWV0hFdUdraWsxb0VJSkJiOVIySFJHSUZqYTN6cDNVYjhXTHdScXhPbmRIY0NXdU1mSEdEODk3SGVWemN3bXZjSnlRaTRNUk50Z0tzcHJ6U3h0blpJYi00T1VlWk85b19RMnNoMldDejRzaGJKMWV1eTlNZHNzaGZBakpnNHItMjZlQzE1Y3ZmNXRaajNuR0FZRDlnZ3BsdFZ4NDVxOUotS0tF?oc=5",
+   "source": "Tippah News",
+   "date": "2026-12-21",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 73,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
    "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines - Tom's Hardware",
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNd2xZb2t5RHlfVlFFVEhDT08wU003SGREUGxwWW1naVBqUmhQZ0dJRWpkRFN6aUdUYUc4LXRlVEJ3eDBXS0lnUGRhcGs0R0NNWUp6b0dENzhNNEdFb0dxcWswZE44SWRxYk03TzdPdVU3WmtMMnpmSWp4bW1RTXd5SVRQSmRSUncwQVBaZ0lvR0xjazNXR3hNaEJmN2ZlS0NfRmoyanpvRDJNWC1jVGctb1dNVE5XNXVGdTVEMm1JZTBsSk04QjF1QkRGOXFSODUwQV9wbmtMREpyVzcxLVhIVzhVVHhKd0lQN1lsNDV1S2N0TlJ5MnBmcUlOS0dpM0hWNmhNQWxQaDFmb1R5b283eEtreklvMFA4c1lWWXY0ekpxNjNjcU1MclJvd0M?oc=5",
    "source": "Tom's Hardware",
@@ -91,18 +115,6 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXNzl2RGM1anM3bmZWaFJUTzRzaFZfODVZSlQ2RnN1aURVcG9fOTZ2X29QSjRUT3dDalBtU1JPc0RlR0VVdkkxLU5LNlBucDZLU1kwQlI5MUJudnI1bC1uR1V5Rng5SWdNSGxtNkVZVDhpSVpSUWc?oc=5",
    "source": "BigGo Finance",
    "date": "2026-12-25",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 73,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "BP establishes $6.1 billion trust for remaining Deepwater Horizon obligations - Tippah News",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0I2UUpnSS1QNHFFcWFOTk1EN2QwZ0xhRnE3c0JNNmoyWlU2NGN3bDhZM2RrbkFweW56anB6VUJCZ3ZQR3dXcHBLX29SRzVfYlkteE00Y3ByN2R4UWdncVduTTNIMmc2d01hdnE1UjNrM2ZsaThzbGhtRURwaDFkaV9tbExPejFST25fM25ENXVDNF9SWTNQaHlvSGd1V05uT01wRGdmamM0UkJWVFE3bGM3TG0zZ2hC?oc=5",
-   "source": "Tippah News",
-   "date": "2026-12-24",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -131,6 +143,18 @@
    "country_hint": "",
    "tier": 4,
    "prescore": 73,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+   "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+   "source": "cnbc.com",
+   "date": "2026-12-21",
+   "via": "gdelt",
+   "country_hint": "United States",
+   "tier": 2,
+   "prescore": 58,
    "corroboration": "Single-source",
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
@@ -291,10 +315,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "SK chairman Chey wants Korea to share the risk of a $1 trillion AI buildout - MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMEZQZC1ISUlqLWM0VEY1ZFpVQWw5Rm90Y19VVzJGNFV2OURJTE4xcEYwQnBLZlNOTk9RQ2ljU0MtcUVQTEx4R3R2MVE4YS1WWTlCLXBMSHJia3Z1UnBQWEhnVGJzUnJPWUY1cUY1RmFvd3JLN2dONEhXZXpsbm1QaDdCakQ4NVNIUkd3TzF1dEdaUzJFeGVfdEtKTQ?oc=5",
-   "source": "MLQ.ai",
-   "date": "2026-12-20",
+   "title": "Larry Ellison's $86 Billion Net Worth Wipeout in 2026: The Complete Untold Full Story - 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51R2hHLXlMWEtjVWQ5TUJ0UUR2N2xDR0hnR05tM3hSMURCeUVIX2pnaXYtVTdhSXJTY19MQ1pBbEVMQ0Y0c3VNb1BuZ1g5UjAta1gw?oc=5",
+   "source": "36Kr",
+   "date": "2026-12-27",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -303,10 +327,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Hyundai signs deals for $7.47 bln AI data center in South Korea — Korea Herald - UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjRlSWV4akd0dHllNjBnVHh4Z20xVVdTSk1tcnNoZDJZV1VEam9YUjZ1NjgwU0E3a0VDdGoweGhQY3F1SldYWUtZRERWTnJMbHdIeXdmREh1Q1JtaWxxcGRYbHc2czF3R21zQmluU1gyTTJzanZzZDZvOTdzTEppcHJGblkwLXhqdWVOajU4MFdaTjBMRmcxTjgxSjdpNlNkc3J6SDhaN3B0QVlRYUtpUWQ2cURvOVdXcy1xZ2xXMHdhdm1mZC1V?oc=5",
-   "source": "UA.NEWS",
-   "date": "2026-12-19",
+   "title": "SK chairman Chey wants Korea to share the risk of a $1 trillion AI buildout - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMEZQZC1ISUlqLWM0VEY1ZFpVQWw5Rm90Y19VVzJGNFV2OURJTE4xcEYwQnBLZlNOTk9RQ2ljU0MtcUVQTEx4R3R2MVE4YS1WWTlCLXBMSHJia3Z1UnBQWEhnVGJzUnJPWUY1cUY1RmFvd3JLN2dONEhXZXpsbm1QaDdCakQ4NVNIUkd3TzF1dEdaUzJFeGVfdEtKTQ?oc=5",
+   "source": "MLQ.ai",
+   "date": "2026-12-20",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -339,12 +363,12 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Billionaire Elon Musk's SpaceX could double Mississippi data center spending to $40 billion - Billionaires.Africa",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWldsSEZTNFZBYUNtY0ZLc3YyUW04SU9qNzF0TUFYVEhtdWZNc05uUVhZYVMwMXJjcXR1cEF1QWpkbUh5M190UUloM3IzSEI5UkpjMG1wZDF0emJOVG1UNjlGanpndWpsMjlEVUpycHdkT3pUbGxkdjkxWGNSMDVqWDV2QTVsQjRyVVROaDJkN3JnNER3VWlFanNpeG9mRlhhQ3Q3UWpFT0ZPbmRUN3JWRl9lTzFQUENJUnJLRW9LUFN4UlFMV1hPV2twMWRRZw?oc=5",
-   "source": "Billionaires.Africa",
-   "date": "2026-12-19",
-   "via": "gnews",
-   "country_hint": "",
+   "title": "$200M Nvidia chip heist exposes growing weak link in AI supply chain",
+   "url": "https://www.bostonherald.com/2026/12/22/nvidia-chip-heist-ai-supply-chain/",
+   "source": "bostonherald.com",
+   "date": "2026-12-22",
+   "via": "gdelt",
+   "country_hint": "United States",
    "tier": 4,
    "prescore": 55,
    "corroboration": "Single-source",
@@ -399,42 +423,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Freedom Holding plans $400M Nvidia order for Kazakhstan AI hub - StreetInsider",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMGlnYU1aaDhVVU9uaXVLTmJQNnNrUjUxRVVUcGlKRHpLRk10Q1R1ZjcwRjNTZUxIYzhsUFYwelA5TmZuOGdXUXdUMXlCaHFSbzFJblFTdDE0RjFfejE3WjRTbkhvSmZ3ZXVtd2Z6bE1RQ2dnakxOUnZLUzdkb3JEV2FHTVlQdG81QTJobl9ZaVZhZjFqdUJpNzNfbURJemJ0RFNQS0hLblRYek1YVDktYzFWbmtjRERXLUducVpvd0I?oc=5",
-   "source": "StreetInsider",
-   "date": "2026-12-23",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Freedom Holding to Buy $400 Million in NVIDIA Equipment for Kazakhstan Sovereign AI Hub - International Business Times",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52NTZFWE1wMGZoYnpPLWJkQUh6U0JEMDZJaXlGTWUzY0o1V0FhV1pyWkV3M1dNcGFwMnc4ZWJiUm5LaVJPUG5hUzdUUmZ6UVk4NDNEYWdGRHQwdFREcHhlQnNFY1IySG9iUi1HMlRn?oc=5",
-   "source": "International Business Times",
-   "date": "2026-12-25",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield - ACROFAN USA",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmNXVoZUl1a0IzbjlJZTh6V0J5Qmc0WjBLd2tBNVJWZnBhTm1PYll6VGtUeVp0QXBQcTMybzBHTGxfMFBkS280UFpUazU5bFlBbTNBRGItTC05ekw0?oc=5",
-   "source": "ACROFAN USA",
-   "date": "2026-12-19",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Freedom Holding Corp. (FRHC) Plans $400M NVIDIA Equipment Order - TradingView",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMHZlLWd5aTdSRG9JZVdkTmlKRnI1TThnOEZQeFU3UDMzcHVQRzJ1QXcwYVlISEdFeXhqOTlHSktydzFlNmZRa1QxbXpTUHVsLTFRckgzcV9NbDlGY2Y5VjZvWGo3eS1LMEZfbW9JSHl0M010aFhYSE9oNUk1RmVsaUJ4R0J0b2RYa3pBek5nV0xiakpIRkdja1ptVHdrZ1FPQXVUWTdxVGlocFFSc1dVOUdIU2h5NDdkZzZQZTR3?oc=5",
    "source": "TradingView",
@@ -459,6 +447,18 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
+   "title": "Freedom Holding plans $400M Nvidia order for Kazakhstan AI hub - StreetInsider",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMGlnYU1aaDhVVU9uaXVLTmJQNnNrUjUxRVVUcGlKRHpLRk10Q1R1ZjcwRjNTZUxIYzhsUFYwelA5TmZuOGdXUXdUMXlCaHFSbzFJblFTdDE0RjFfejE3WjRTbkhvSmZ3ZXVtd2Z6bE1RQ2dnakxOUnZLUzdkb3JEV2FHTVlQdG81QTJobl9ZaVZhZjFqdUJpNzNfbURJemJ0RFNQS0hLblRYek1YVDktYzFWbmtjRERXLUducVpvd0I?oc=5",
+   "source": "StreetInsider",
+   "date": "2026-12-23",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
    "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for About $400 Million - Securities.io",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYk1LWEM4WkdVWjl4Rzk1Z2pBaDVqT0dtbFVEd3dUN2Y2dUZmTzNrZmtmQ1l6aC1tMVc4cExrZGYwcHg3bklpTXdqbUZLNG1rSlpwQUw3LWtQanJjMGNydGl1akJoYTJNQmRTbFAyR3N2RlVXbFZpbGNmN3ZtTUp0R1R2aHdta09zdURXXzltV19BeGZXVWFvV0Jn?oc=5",
    "source": "Securities.io",
@@ -474,18 +474,6 @@
    "title": "Intel secures up to $22bn in potential China AI chip commitments as Nvidia restrictions mount - Tekedia",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWW5hRlBLNlEwOW9HbkFQSVN5eWw1cWoxbnJ3Zy1kVTJNdVQzMndHZFd3dkU2dDRadHEwSmtqRjdjcDBnNnlmU2RSZnhEb1JzcEQwVTRYeGt2VG92Y1lOdWpka3gtQkJSdmhZWDdmZWNyLTZxTGJEcGprdm1yV1p4NmZWV0EzeUFjX19NOC1oT1h4S21PUHlYYk5FdUJvQ2VrcDlRel8zWGoxNHlNaFR3dXNoTWhPMC1K?oc=5",
    "source": "Tekedia",
-   "date": "2026-12-22",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Israel Nebius $778M AI Compute Deal: What Is Confirmed - explainx.ai",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYms2LXVVQVZDX01RMExrb1BIQmtrWjNzOXdzeFZzZWIzRVR4U01QOEI5dm9SVmZRMFdEX2tTQ19lOFJPODFkV1pNWk1XSThVMTQxaHI3ek82OGF3LW9IVXVEQjYxSUhTZ3oybXpZM1lNdURCLTRxRjMwT2FyOVdOc2FIU0M2dkhjckZ5dkd6SlpmUWhEOTFLdW5aako4ODNaTTFnUXJmVGhUZjloNWptN3lwelM0UQ?oc=5",
-   "source": "explainx.ai",
    "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
@@ -519,9 +507,9 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Israel signs NIS 2.59 billion, six-year AI compute deal with Nebius - MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbFdHUmVEXy1UWDFQSl85MXcyYWUtSVVaX0NrQkhDcl9RWVRCWmVVSnJBSDktakxKeXB4OWJzVzluUUdOaVJVSzJwV3VjN192NV9CUTNnXzk1SUx2YzZNWVU5bGpTVW5VeFMwSGhfMzdreERDcTVqWXMxRGJYWGVWSlB0RE1DWklLNTl3cW9aVQ?oc=5",
-   "source": "MLQ.ai",
+   "title": "US$200 million Nvidia chip heist exposes growing weak link in AI supply chain - The Business Times",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUG41U040dGhDYTJXU2RvbnA3cDUxZUpQMFJGYVRBZjk2Zzd6Rkd0WS13X2Z5Wmo0cFNXQ0ZEQ1RVUWFsOVdQQ3lWU2xLTmtOZXpFNjdFNmxQYlFPWGhJamxyVjNMS2IyS2x5Q25YMnA3WjQwN2RxSXhyaWxGNDJiSmZ2ZDlLdWowUjc0RHA3cHg0VUxrd2NyaWtKcGx1c1BZUFhhbHYycXBPRFZDZFdMdUl5VjJ5UjllV3IwaVVpRGw5LUh6d1BYdzMyYw?oc=5",
+   "source": "The Business Times",
    "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
@@ -531,9 +519,21 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Nebius Drops 4.4% Despite $778 Million Israeli Government AI Contract - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OeExmS2l0QzJIOUpBTXN3RTVCY0I0TmhRdFZER1hXeV9GdGdDb2hfcEhJbERtOTgteGcyYmNsc3MtYVVIVkNoS2tocGtSRkN1cUt6VjJ2d2ZvQVo2NGtsYWl3?oc=5",
-   "source": "재경일보",
+   "title": "Nvidia’s $5 GPU Rental Model Reshapes AI Economics - varindia",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmxuUmNCaC1VdXJkNTNZS2JrU0x0LWhWNEdmU0Z1T0h5RGk3el83S043eU5FSUNoaHA1S0twYkRYY0tEZ0Mwd3Z1aFZILUtVbzJxUTJfY010cVVKSFFhWVNFNHVYX0pSUldVY2RocGFscUFKLUNHR2xYTnBZZHpLUDJfVjRVTGpWNlF3dEdpb2FSdw?oc=5",
+   "source": "varindia",
+   "date": "2026-12-21",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Israel signs NIS 2.59 billion, six-year AI compute deal with Nebius - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbFdHUmVEXy1UWDFQSl85MXcyYWUtSVVaX0NrQkhDcl9RWVRCWmVVSnJBSDktakxKeXB4OWJzVzluUUdOaVJVSzJwV3VjN192NV9CUTNnXzk1SUx2YzZNWVU5bGpTVW5VeFMwSGhfMzdreERDcTVqWXMxRGJYWGVWSlB0RE1DWklLNTl3cW9aVQ?oc=5",
+   "source": "MLQ.ai",
    "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
@@ -579,14 +579,14 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Duos Technologies Group Announces $127 Million Five-Year Service Order with Axe Compute for Columbus AI Campus Expansion - Quiver Quantitative",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcTMza1lhcF9QWkdyTS16NkpiQm9uUm9FYlEzUkZ0aXFXWmI5LXJYWjZ4b0ExbGxSM2ZvT3lsazlURldvMjJlQkdEZWRXcTFhNlVvbUFYMnpMLW5Rd3VoWU85QUtZUVoxay1VSmZTdFRJNms2NzY5dkdGRzA5OFVwdUZlR3JoV2pDV2RERUxnTF95YmFDVjVHV0dxeG9zOGtZdlR2OFZjS0xvbmYzQ1I1NUR3U19mMUtkaUZCOThfajRkc3JNWkJVQTc5Q2NFNUhGazFKd0oxZWQ2ZnQ3eXRPandVdmRSS191eVJN?oc=5",
-   "source": "Quiver Quantitative",
+   "title": "South Korea’s AI Push Leans on Nvidia Infrastructure - TechRepublic",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaG41YXJ3bUlPMkhHZWduRnhuSWQ0WTFyUHF2V0RrNmpDbEZrNWY2ckxyUWFGRFRWMWpLb2ZDbFFhTE0wRU8yVmVaRzd0dVRpdWZRQ1g2eUlfM2hEQWRKT3JtWGxOc0tYcWxXWWdhZm1SZV96emt0djVmZkJPeDQtNUFQMzc?oc=5",
+   "source": "TechRepublic",
    "date": "2026-12-23",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
-   "prescore": 55,
+   "prescore": 39,
    "corroboration": "Single-source",
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
@@ -615,10 +615,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Seven predictions for Australian data centres in 2027 - Certified Strategic",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOek1CQnY4QUJpdTFUdHhnZ1NaOWplb2FKMzRhdkFlNTZrMEpvU2J5ZnFKSzRvSmhhdWZzSloyWHB3bnJ2LUdzYW5aMnN3X19nTVVwaWVvOFpUSUtMTjQyMW93RFdyMFEtQWxEbXJKOWpLRndUei1GZW1ocFN1X1FxMTFDV1d1UQ?oc=5",
-   "source": "Certified Strategic",
-   "date": "2026-12-22",
+   "title": "Telekom Bavaria AI Gigafactory: What Is Confirmed (Dec 2026) - explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObzNFNkVMelZnYVdlZGNLTDhUZzhubFNrUmpIVTY4TTJYVWo1bnpYZWk2SkstMVQ2MkdsVXY0YUNoX2hhTWFZOXR4Z0d1cm1VVklzMVItM3ZQMkxBamlyWFNKeXhPenRiNDFLald1N0dlemE2V01YT2hxamdhTmVkeDBmMlNJakNRQzZrR0x6S1podjBET01zTHpISGtLN2liaXRBbEpXaWxyX3B6THUzcmd2akJxUEJMOXJtTlQyZFVOSUQ2Wmc?oc=5",
+   "source": "explainx.ai",
+   "date": "2026-12-21",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -627,10 +627,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Telekom Bavaria AI Gigafactory: What Is Confirmed (Dec 2026) - explainx.ai",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObzNFNkVMelZnYVdlZGNLTDhUZzhubFNrUmpIVTY4TTJYVWo1bnpYZWk2SkstMVQ2MkdsVXY0YUNoX2hhTWFZOXR4Z0d1cm1VVklzMVItM3ZQMkxBamlyWFNKeXhPenRiNDFLald1N0dlemE2V01YT2hxamdhTmVkeDBmMlNJakNRQzZrR0x6S1podjBET01zTHpISGtLN2liaXRBbEpXaWxyX3B6THUzcmd2akJxUEJMOXJtTlQyZFVOSUQ2Wmc?oc=5",
-   "source": "explainx.ai",
-   "date": "2026-12-21",
+   "title": "Seven predictions for Australian data centres in 2027 - Certified Strategic",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOek1CQnY4QUJpdTFUdHhnZ1NaOWplb2FKMzRhdkFlNTZrMEpvU2J5ZnFKSzRvSmhhdWZzSloyWHB3bnJ2LUdzYW5aMnN3X19nTVVwaWVvOFpUSUtMTjQyMW93RFdyMFEtQWxEbXJKOWpLRndUei1GZW1ocFN1X1FxMTFDV1d1UQ?oc=5",
+   "source": "Certified Strategic",
+   "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -663,22 +663,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Powered by AMD, the Lux Supercomputer Accelerates US Science and Sovereign AI - AMD",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUWQyZ2UteHFVaUdxajBzM0RSVnMyM2cxZV9UZW11MkxjNVJGT18xUEF0UGVfUFZhampuWGpSTGFfWlA0bHhtNUVPbXBsbHdTeE5ndXdrZHJYOWEzc3FZQ280dnQtUnNlMDZwQUFhSnF3aEwyNDJuMHgxYVJnd2t4V0tLOVlWbl9NdHY1WloySTVzVlE1bDhGYktrRVVRVUZYckg0RVZkTnZBUUk?oc=5",
-   "source": "AMD",
-   "date": "2026-12-18",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 39,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Sovereign AI Compute Center: The bet is right, but the reason given is wrong - TechPana",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVk1OWN0YlRXd3BSRmlSZkdkN3AwU3FVUWxhLTN6RDdJZFZtSTl6b2htakxpczVSOGJEdDlOX0ViOV9MRXY0bFpoMW9FbmwxNnBkTFhsZnY2cmtHOHp6TEZEejd1ckUyLUttcWQya2Z0THdTYjBVV3Ntal9RYVpCOHBR?oc=5",
-   "source": "TechPana",
-   "date": "2026-12-19",
+   "title": "Canadian govt invests more in quantum computing programme - Telecompaper",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3Y2Mi0zaktXZVNpWGZMY3FpQ1FWdkJvSmFGT1duQjhBaktsV2t2QWNEb25ENXVDemlkb1JmT1B4dm96RlVvY3Q0UWtWcTVuemZnZXc5eTV1dlhVSjhZTW1wUXdBT1FmcnMwWExQMnVuR0ZaWGhrVms2dS0tUXRJYVZ3RHc1NmlvZnRBU2c1cUlZZFdzaU5nR3Q4QlZ2cW1MNkE?oc=5",
+   "source": "Telecompaper",
+   "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -699,10 +687,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Press Kit: AMD Supports the Lux Supercomputer and Genesis Mission - AMD",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVDFxWEwxZ2R3eUVLdGFYRTJqblUtOVRId1g1dkNxTy1sTUtNM3BsUzZZQzhhRXB0LXVRVUdzelQtUXh0VW5lb01MbVNZamNMcUlIX2VGbDlMaW05YkRCdE44RGltRTJXWXJsWDhEY3hhOHF6OHozZFVaYWtJYU5PSTA3S0p3bXJ3cUtz?oc=5",
-   "source": "AMD",
-   "date": "2026-12-18",
+   "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine - GOV.UK",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaWduN1JwYUc4aTg5bzZNV2Q4UlI0c0dGZXZTbzB5bW5FMFhCWTFQVEJ6bTJZZGZnNUI5SUdLVU9NSzFMb3J2X1RjczIycDk3MDNTaVJxTk9jZ3dBZXZfQlVyOHpuelRuVTAyY1o3N3VfZXJYQzNrdWpvOFdPUEJpaXJFNV9pZTNtZ2N0TUlkbENPQTdheTBnbFcxeTRFcjRuWGEwRmNpTkNuRHo5REo4M0VhWUtIa01vbUZtT0RTWU8?oc=5",
+   "source": "GOV.UK",
+   "date": "2026-12-20",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -711,10 +699,22 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Deutsche Telekom stock and Bavaria sign AI factory MoU - AD HOC NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXdVUnNlR3puaGhfTTdwTWNSMFpfLVlHZVQtUzUxTk5vcWNteFAxUkpRbWdBclBzTnVsRHItWXZ1bGVsM2JwMFFsZ2FYYVBqRnZVVFV0bk4zS2ZiWEY1ZWxPbVBtaUdhQkxzZi1uQVZLcEpFdFk5REdOSUlVYXZRQUFfOVVIMXhwRTNYSkdJV1JOWlZlcnZXY3VEYThqZndHRlF5eS12a1FqNnFMNnBuZ09GdDlXTV96?oc=5",
-   "source": "AD HOC NEWS",
-   "date": "2026-12-21",
+   "title": "Submer advances GCC ambitions for sovereign AI infrastructure - TahawulTech.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0dVQzFuZnBKNGQxVXZHeS1qX3ZQc0Z6ZklsbnJLS1BFX0FWTW5BTVJLMlV1czAwQ2dGT2hPS3c4cnRFckZpbW5STjlMemhMSnpQTnVZTmtNN0lob3pzQTJ0NUR4Qk8wX1EwQVpIN3hOSHVyMm5Hb21vbGFwTnRRb3RQS1MzS21FUUl0SEFabjhTakRuSlRuOS0zZWlzYUZiUEtB?oc=5",
+   "source": "TahawulTech.com",
+   "date": "2026-12-22",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "data2cloud advances Oman’s sovereign AI capabilities - The Energy Year",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmdDM2NYVkplLWlIUHJRMHdYR0FYWXc3Y2UxZ2V4N2JMWU9jb1l3dFJEbTJNY08zTmVJR3hRdHdtUVpET0N2bWpmLVYzNy05Y1c2ZElBNlRtclFhVWk1ZUg2U28tODNSMVd1SmJvbU1oOE1BRTlmdmJybW1CXzZDRlk1bW15dnN5U19Ud0F6X2E?oc=5",
+   "source": "The Energy Year",
+   "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
