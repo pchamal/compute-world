@@ -1,6 +1,114 @@
 {
   "items": [
     {
+      "id": "usa-china-trump-will-not-sign-s6088-allows-law-without-signature-jan-1-2026-12-27",
+      "date": "2026-12-27",
+      "title": "United States and China: Trump reverses course and says he will not sign S.6088 but will let the chip export bill become law without his signature",
+      "summary": "In a December 27 Truth Social post, President Donald Trump said he is not going to sign the Export Controls Modernization Act of 2026 (S.6088) because it is not necessary and does serious damage to the US relationship with China, reversing his December 24 statement to NBC News that he would sign it, but said he will allow the legislation to move forward. NBC News reported the bill was transmitted to Trump on December 21, so it becomes law automatically if he neither signs nor vetoes it by January 1, 2027. Trump also wrote that China's pledge to buy large amounts of US farm products was now dead because of the bill, and Taiwan's foreign ministry said on December 28 that Taiwan is Taiwan after Trump wrote that Taiwan is in China.",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+      "source": "NBC News / CBS News / CNBC / USA Today",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA",
+        "CHN",
+        "TWN"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Export controls",
+        "Policy",
+        "Silicon"
+      ],
+      "score": 46
+    },
+    {
+      "id": "chn-foreign-ministry-mao-ning-urges-us-not-implement-s6088-resolute-countermeasures-2026-12-28",
+      "date": "2026-12-28",
+      "title": "China: Foreign Ministry spokeswoman Mao Ning urges US not to implement S.6088 or face resolute countermeasures",
+      "summary": "At a December 28 regular press briefing, Chinese Foreign Ministry spokeswoman Mao Ning said the Export Controls Modernization Act departs significantly from the consensus reached by the two countries' leaders and the China-US economic and trade consultation arrangements, and urged the United States not to push ahead with implementing the bill, otherwise China will take resolute countermeasures. She did not specify what the countermeasures would be, and said attempts to contain China would only strengthen its resolve to become self-reliant in science and technology.",
+      "url": "https://www.zaobao.com.sg/en/news/china/chinas-foreign-ministry-urges-us-stop-politicising-economic-trade-and-technology-issues",
+      "source": "Lianhe Zaobao / ArabHardware / Reuters",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "CHN",
+        "USA"
+      ],
+      "flags": "🇨🇳",
+      "tags": [
+        "Export controls",
+        "Policy",
+        "Silicon"
+      ],
+      "score": 38
+    },
+    {
+      "id": "sgp-megaspeed-charged-conspiring-transfer-576-nvidia-h800-servers-161-84m-adjourned-feb-22-2027-2026-12-28",
+      "date": "2026-12-28",
+      "title": "Singapore: Megaspeed International charged with conspiring to illegally transfer 576 Nvidia H800 servers worth about US$161.84 million, case adjourned to February 22, 2027",
+      "summary": "On December 28, Singapore charged cloud computing firm Megaspeed International with two amalgamated charges under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, alleging it conspired with Aperia International to illegally transfer servers that were benefits of fraud to Superphi: 512 Dell H800 servers worth US$142.8 million and 64 Asus H800 servers worth US$19.04 million. Each charge carries a fine of up to S$1 million or twice the value of the benefits, and the court may impose up to twice that maximum for amalgamated charges. Defence lawyer Sreenivasan Narayanan sought an eight-week adjournment to study the charges, the prosecution did not object, and the next hearing is set for February 22, 2027. Police said Megaspeed is the seventh company charged in the Nvidia chip investigations, alongside five individuals.",
+      "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers",
+      "source": "The Business Times / The Straits Times / Mothership / Reuters",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "SGP",
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇸🇬",
+      "tags": [
+        "Enforcement",
+        "Export controls",
+        "Silicon"
+      ],
+      "score": 38
+    },
+    {
+      "id": "kor-sk-hynix-hbm4e-8-high-32gb-mass-production-pulled-forward-nvidia-rubin-ultra-2026-12-27",
+      "date": "2026-12-27",
+      "title": "South Korea: SK hynix completes development and starts mass production of 8-High 32GB HBM4E, ahead of a planned first quarter 2027 start",
+      "summary": "SK hynix said on December 27 that it has completed development of HBM4E and started mass production of the 8-High 32GB version, which stacks eight 32Gb 1c DRAM dies on a 12nm base die with Advanced MR-MUF packaging and delivers more than 16Gbps per pin with over 20% better power efficiency than HBM4. The company said it is supplying production-grade units for qualification to multiple global customers, and Seoul Economic Daily reported the start was pulled forward from around the first quarter of 2027 as customer orders concentrated on 8-High products, with volumes known to be destined for Nvidia's Rubin Ultra.",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "source": "SK hynix Newsroom / Seoul Economic Daily / Bloomberg",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "KOR",
+        "USA"
+      ],
+      "flags": "🇰🇷",
+      "tags": [
+        "Memory",
+        "Silicon",
+        "Supply chain"
+      ],
+      "score": 34
+    },
+    {
+      "id": "usa-jpn-softbank-pauses-sb-energy-ipo-5bn-7bn-ohio-openai-campus-malaysia-backup-2026-12-25",
+      "date": "2026-12-25",
+      "title": "United States and Japan: SoftBank pauses SB Energy IPO that targeted $5 billion to $7 billion to help fund OpenAI's Ohio data center campus",
+      "summary": "Bloomberg reported on December 25, citing people familiar with the matter, that SoftBank Group put on hold plans to list SB Energy, the developer of the planned $500 billion, 8 GW Ohio data center campus for OpenAI, a listing that had hoped to raise $5 billion to $7 billion. SB Energy's November prospectus put contracted project costs at about $176 billion over roughly six years, planned about 90% debt and 10% equity funding, and showed just under $1 billion of unrestricted cash at the end of September; Nvidia's guarantee of up to $105 billion covers about 4.25 GW and pays only on finished buildings. Some people told Bloomberg SoftBank executives are preparing for Ohio falling years behind schedule, with added capacity in Malaysia as one option, while SB Energy said Ohio is on track for a first phase opening in 2028; a wetlands permit decision slipped 37 days to January 29.",
+      "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+      "source": "Bloomberg via The Next Web / OpenTools",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA",
+        "JPN",
+        "MYS"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Finance",
+        "Capital",
+        "Data centres"
+      ],
+      "score": 36
+    },
+    {
       "id": "usa-china-trump-confirms-will-sign-s6088-no-veto-beijing-warns-countermeasures-2026-12-24",
       "date": "2026-12-24",
       "title": "United States and China: Trump says he will sign S.6088 chip export bill without a veto as Beijing warns of resolute countermeasures",
@@ -8066,6 +8174,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-25",
-  "note": "Wire refresh 2026-12-25: added usa-china-trump-confirms-will-sign-s6088-no-veto-beijing-warns-countermeasures-2026-12-24, kor-sk-hynix-10bn-2027-ai-semiconductor-managed-fund-filing-2026-12-24, kor-usa-sk-hynix-san-jose-1-5mw-ai-testbed-custom-hbm-validation-2026-12-24. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-28",
+  "note": "Wire refresh 2026-12-28: added usa-china-trump-will-not-sign-s6088-allows-law-without-signature-jan-1-2026-12-27, chn-foreign-ministry-mao-ning-urges-us-not-implement-s6088-resolute-countermeasures-2026-12-28, sgp-megaspeed-charged-conspiring-transfer-576-nvidia-h800-servers-161-84m-adjourned-feb-22-2027-2026-12-28, kor-sk-hynix-hbm4e-8-high-32gb-mass-production-pulled-forward-nvidia-rubin-ultra-2026-12-27, usa-jpn-softbank-pauses-sb-energy-ipo-5bn-7bn-ohio-openai-campus-malaysia-backup-2026-12-25. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }

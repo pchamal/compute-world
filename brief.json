@@ -1,33 +1,39 @@
 {
-  "updated": "2026-12-25",
-  "title": "Compute brief - 25 December 2026",
-  "description": "President Trump confirms he will sign S.6088 without a veto as Beijing warns of resolute countermeasures; SK hynix commits $10 billion in 2027 to an externally managed AI and semiconductor fund and builds a 1 to 5 MW San Jose testbed for custom HBM validation; blocked Nvidia AI servers create a US resale supply shock testing GPU-backed debt collateral; Cerebras faces a Northern California securities class action over CS-3 wafer-scale chip lifespan and 80% idle power draw. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
-  "og_kicker": "Trump confirms he will sign S.6088.",
-  "lede": "President Donald Trump told NBC News on 24 December that he will not veto the Export Controls Modernization Act (S.6088) and will sign it soon after it reaches him, ending speculation over a Christmas pocket veto even as the Chinese Embassy in Washington warned Reuters of resolute countermeasures. In South Korea, SK hynix disclosed a $10 billion 2027 commitment to an externally managed AI and semiconductor fund funded in quarterly cash installments after posting record 83.3 trillion won quarterly profit, while simultaneously building a 1 to 5 MW SK AI Testbed in southern San Jose to validate custom HBM4E memory directly on Nvidia and AMD platforms. In the US secondary market, blocked China-bound Nvidia AI servers are surfacing as ready-to-ship inventory on exchanges such as GPU Mart, creating an early collateral mark for GPU-backed neocloud debt, while Cerebras Systems faces a federal securities class action alleging its CS-3 wafer-scale chips wear out in 1.5 to 2.5 years and idle at 80% of rated power. Tape: 70 confirms, 0 ticks, 0 NEW; fifteenth straight flat session.",
+  "updated": "2026-12-28",
+  "title": "Compute brief - 28 December 2026",
+  "description": "Trump reverses course and says he will not sign S.6088 but will let the chip export bill become law without his signature, with January 1 the automatic date; China's foreign ministry again urges the US not to implement it or face resolute countermeasures; Singapore charges Megaspeed over 576 Nvidia H800 servers worth about US$161.84 million and adjourns to February 22, 2027; SK hynix starts 8-High HBM4E mass production early; SoftBank pauses the SB Energy IPO behind OpenAI's Ohio campus. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
+  "og_kicker": "Trump will not sign S.6088, but lets it become law.",
+  "lede": "President Donald Trump said in a December 27 Truth Social post that he is not going to sign the Export Controls Modernization Act of 2026 (S.6088) because it is not necessary and does serious damage to the US relationship with China, reversing his December 24 statement to NBC News that he would sign it, while adding that he will allow the legislation to move forward. NBC News reported the bill was transmitted to Trump on December 21, so it becomes law automatically if he neither signs nor vetoes it by January 1, 2027. China's Foreign Ministry spokeswoman Mao Ning said on December 28 that Beijing urges the US not to push ahead with implementing the bill or China will take resolute countermeasures, and Asian chip stocks fell, with SMIC down 5.6%, Samsung Electronics down 2.7% and SK hynix down 2.4%. In Singapore, Megaspeed International was charged on December 28 with conspiring to illegally transfer 576 Nvidia H800 servers worth about US$161.84 million, and the case was adjourned to February 22, 2027. On hardware, SK hynix said on December 27 it has started mass production of 8-High 32GB HBM4E ahead of a planned first quarter 2027 start, while Bloomberg reported on December 25 that SoftBank paused the SB Energy IPO that had hoped to raise $5 billion to $7 billion to help fund OpenAI's Ohio campus. Tape: 70 confirms, 0 ticks, 0 NEW; sixteenth straight flat session.",
   "countries": [
     {
-      "id": "usa-trump-sign-s6088",
+      "id": "usa-trump-not-sign-s6088",
       "name": "United States",
       "slug": "united-states",
-      "note": "Trump tells NBC News on 24 December he is not going to veto S.6088 and will sign it soon after it reaches him, maintaining an 18-month ban on Blackwell-class exports to China and mandating location-tracking safeguards (Wire, 24 Dec)."
+      "note": "Trump says on December 27 he will not sign S.6088 but will let it become law without his signature; the bill becomes law automatically on January 1, 2027 if he neither signs nor vetoes it (Wire, 27 Dec)."
     },
     {
-      "id": "chn-embassy-countermeasures",
+      "id": "chn-mao-ning-countermeasures",
       "name": "China",
       "slug": "china",
-      "note": "Chinese Embassy in Washington tells Reuters on 24 December that the US must halt S.6088 or face resolute countermeasures, days after extending the Busan trade truce to July 10, 2027 (Wire, 24 Dec)."
+      "note": "Foreign Ministry spokeswoman Mao Ning urges the US on December 28 not to implement S.6088, otherwise China will take resolute countermeasures, without specifying them (Wire, 28 Dec)."
     },
     {
-      "id": "kor-sk-hynix-10bn-fund-testbed",
-      "name": "South Korea",
-      "slug": "south-korea",
-      "note": "SK hynix commits $10 billion in 2027 via an externally managed AI and semiconductor fund (Dec 24 filing) and builds a 1 to 5 MW San Jose testbed for custom HBM validation with Nvidia and AMD (Wire, 24 Dec)."
-    },
-    {
-      "id": "sgp-megaspeed-dec-28",
+      "id": "sgp-megaspeed-charged",
       "name": "Singapore",
       "slug": "singapore",
-      "note": "Megaspeed International faces its December 28 court appearance on two Section 54 criminal proceeds charges, each carrying a corporate fine of up to S$1 million or twice the proceeds (Wire, 24 Dec)."
+      "note": "Megaspeed International is charged on December 28 with conspiring to illegally transfer 576 Nvidia H800 servers worth about US$161.84 million; next hearing February 22, 2027 (Wire, 28 Dec)."
+    },
+    {
+      "id": "kor-sk-hynix-hbm4e",
+      "name": "South Korea",
+      "slug": "south-korea",
+      "note": "SK hynix starts mass production of 8-High 32GB HBM4E on December 27, pulled forward from around the first quarter of 2027, with volumes reportedly destined for Nvidia Rubin Ultra (Wire, 27 Dec)."
+    },
+    {
+      "id": "jpn-softbank-sb-energy-ipo",
+      "name": "Japan",
+      "slug": "japan",
+      "note": "SoftBank pauses the SB Energy IPO that targeted $5 billion to $7 billion for OpenAI's Ohio campus, Bloomberg reported December 25, with Malaysia cited as a backup capacity option (Wire, 25 Dec)."
     }
   ],
   "silicon": [
@@ -37,10 +43,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -48,10 +54,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "lambda-b300-od",
@@ -59,10 +65,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 9.5,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 9.5,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -70,10 +76,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print; node $64.56"
+      "note": "Confirm vs 25 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -81,10 +87,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print; node $115.04"
+      "note": "Confirm vs 25 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -92,10 +98,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -103,10 +109,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -114,10 +120,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -125,10 +131,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -136,10 +142,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -147,10 +153,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -158,10 +164,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -169,10 +175,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print"
+      "note": "Confirm vs 25 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -180,27 +186,32 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 24 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 25 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
-      "id": "trump-s6088-signing",
-      "name": "S.6088 formal signing and Beijing response",
-      "note": "Trump confirmed on 24 December he will sign S.6088 without a veto; watch for the formal signing before the 119th Congress ends on 3 January 2027 and any retaliatory measures from Beijing."
-    },
-    {
-      "id": "megaspeed-dec-28",
-      "name": "Megaspeed International court appearance, 28 December 2026",
-      "note": "Megaspeed International is set to be charged in Singapore on Monday 28 December with two Section 54 criminal proceeds offences, each carrying a corporate fine of up to S$1 million or twice the proceeds."
+      "id": "s6088-jan-1",
+      "name": "S.6088 becomes law without signature, January 1, 2027",
+      "note": "Trump says he will not sign but will let the bill move forward; watch for any veto, the automatic enactment, and Beijing's countermeasures, which Mao Ning did not specify."
     },
     {
       "id": "micron-hbm-reset",
       "name": "1 January 2027 HBM pricing reset",
-      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; SK hynix begins quarterly cash installments into its $10 billion AI and semiconductor fund across 2027."
+      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; SK hynix has now started 8-High HBM4E mass production."
+    },
+    {
+      "id": "congress-jan-3",
+      "name": "119th Congress ends, January 3, 2027",
+      "note": "CBS News noted lawmakers could vote to override a veto on January 3 before the new Congress convenes; Trump has said he will not veto."
+    },
+    {
+      "id": "ces-2027",
+      "name": "CES 2027, January 6 to 9, 2027",
+      "note": "TrendForce reports Jensen Huang may discuss Nvidia's proposed AI server leasing model, under which Nvidia would retain ownership of infrastructure used by third-party cloud providers."
     },
     {
       "id": "aeso-byog",
@@ -213,66 +224,86 @@
       "note": "The Responsible Data Center Development Act extends the 36 MW+ hyperscale moratorium by six months after New York completes its GEIS; chapter amendments are expected when lawmakers return in January."
     },
     {
-      "id": "commerce-tracker-rule",
-      "name": "Commerce chip location-tracking and shutdown rule",
-      "note": "Commerce Secretary Lutnick testified on 17 December that the rule is expected within about a month, running alongside S.6088's statutory tracking mandate."
+      "id": "sb-energy-wetlands",
+      "name": "SB Energy Ohio wetlands permit decision, January 29, 2027",
+      "note": "The decision slipped 37 days; SB Energy says the first Ohio phase still opens in 2028 while its IPO is paused."
+    },
+    {
+      "id": "megaspeed-feb-22",
+      "name": "Megaspeed next hearing, February 22, 2027",
+      "note": "Adjourned from December 28 so the defence can study the two charges."
     },
     {
       "id": "china-truce-expiry",
       "name": "US-China Busan trade truce expiry, 10 July 2027",
-      "note": "Extended six months to July 10, 2027, now under immediate pressure from S.6088 enactment and Beijing's warning of resolute countermeasures."
-    },
-    {
-      "id": "humain-q1-2027",
-      "name": "HUMAIN first AI complex opening, Q1 2027",
-      "note": "CEO Tareq Amin targets Q1 2027 opening and 250 MW of powered land using interim mobile substations."
+      "note": "Extended to July 10, 2027; Beijing says S.6088 departs from the leaders' consensus and the consultation arrangements."
     }
   ],
   "sources": [
     {
-      "name": "Reuters: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation, 24 Dec 2026",
-      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-      "note": "Lead and Wire: Trump NBC News interview confirming no veto and intent to sign S.6088; Chinese Embassy resolute countermeasures warning."
+      "name": "NBC News: In a reversal, Trump says he will not sign export control bill but will allow it to become law, 27 Dec 2026",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+      "note": "Lead and Wire: December 27 Truth Social post, transmitted December 21, sign or veto by January 1."
     },
     {
-      "name": "Al Jazeera (AFP / Reuters): China accuses US of weaponising trade as Trump to sign chip export bill, 25 Dec 2026",
-      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
-      "note": "Lead and Signal: 18-month Blackwell-class export ban, location tracking, Beijing embassy warning."
+      "name": "CBS News: Trump says he won't sign chip export control bill, but will allow it to move forward, 27 Dec 2026",
+      "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+      "note": "Lead: farm purchase pledge described as dead, override vote possible January 3."
     },
     {
-      "name": "Reuters / The Straits Times: SK Hynix says it will invest US$10 billion in AI, semiconductors, 23-24 Dec 2026",
-      "url": "https://www.straitstimes.com/business/sk-hynix-says-it-will-invest-us10-billion-in-ai-semiconductors",
-      "note": "Signal and Wire: Dec 24 regulatory filing, Dec 23 board approval, quarterly 2027 cash installments, 83.3 trillion won quarterly profit."
+      "name": "CNBC: Trump says he will let export control bill become law without his signature, 27 Dec 2026",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "note": "Lead: bill provisions on location verification, penalties, Blackwell ban."
     },
     {
-      "name": "TrendForce (citing Yonhap News / The Chosun Daily): SK hynix reportedly builds US testbed to validate memory with NVIDIA, AMD AI chips amid custom HBM push, 24 Dec 2026",
-      "url": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push/",
-      "note": "Signal and Wire: 1 to 5 MW SK AI Testbed in southern San Jose ($49.5M 10,250-sq-m building), LLM serving validation for custom HBM4E+."
+      "name": "Lianhe Zaobao: China's foreign ministry urges US to stop politicising economic, trade and technology issues, 28 Dec 2026",
+      "url": "https://www.zaobao.com.sg/en/news/china/chinas-foreign-ministry-urges-us-stop-politicising-economic-trade-and-technology-issues",
+      "note": "Signal and Wire: Mao Ning December 28 briefing, resolute countermeasures."
     },
     {
-      "name": "TechSpot (citing The Guardian): Nvidia AI GPUs blocked from China are showing up on the resale market, 24 Dec 2026",
-      "url": "https://www.techspot.com/news/115106-blocked-nvidia-orders-flooding-secondhand-gpu-market.html",
-      "note": "Signal: GPU Mart reports hundreds of millions of dollars in orders and a supply shock of ready-to-ship blocked Nvidia servers."
+      "name": "Fortune via Yahoo Finance: Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature, 28 Dec 2026",
+      "url": "https://finance.yahoo.com/technology/articles/asian-chip-stocks-slide-trump-094832999.html",
+      "note": "Signal: SMIC -5.6%, SK hynix -2.4%, Samsung -2.7%, KOSPI -2%, Nikkei -0.5%; Taiwan foreign ministry response."
     },
     {
-      "name": "Kehoe Law Firm / Tom's Hardware: Cerebras Systems securities class action (N.D. Cal.), 24-25 Dec 2026",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
-      "note": "Signal: Dec 22 N.D. Cal. class action alleging 1.5 to 2.5 year CS-3 lifespan vs 3 to 5 year depreciation and 80% idle power draw (Harvard/Meta study)."
+      "name": "The Business Times: Megaspeed charged with conspiring to illegally transfer Nvidia-chip servers, 28 Dec 2026",
+      "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers",
+      "note": "Signal and Wire: 512 Dell and 64 Asus H800 servers, US$161.84 million, adjourned to February 22, 2027."
     },
     {
-      "name": "Lambda Cloud pricing (live re-read 25 Dec 2026)",
+      "name": "SK hynix Newsroom: SK hynix Completes Development and Begins Mass Production of HBM4E, 27 Dec 2026",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "note": "Signal and Wire: 8-High 32GB HBM4E, over 16Gbps per pin, over 20% better power efficiency than HBM4."
+    },
+    {
+      "name": "Seoul Economic Daily: SK hynix Starts World's First HBM4E Mass Production, Beginning With 8-Layer, 27 Dec 2026",
+      "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-8-layer-first",
+      "note": "Signal: pulled forward from around Q1 2027, volumes known to be destined for Rubin Ultra."
+    },
+    {
+      "name": "The Next Web (Bloomberg): SoftBank pauses IPO of its $500bn data centre builder, 25 Dec 2026",
+      "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+      "note": "Signal and Wire: $5bn to $7bn IPO paused, $176bn contracted project cost, Malaysia backup, wetlands decision January 29."
+    },
+    {
+      "name": "TrendForce: CES 2027 Preview, 28 Dec 2026",
+      "url": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/",
+      "note": "Watchlist: CES January 6 to 9, possible Nvidia server leasing model discussion."
+    },
+    {
+      "name": "Lambda Cloud pricing (live re-read 28 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 / B300 $9.50 confirm."
     },
     {
       "name": "CoreWeave pricing",
       "url": "https://www.coreweave.com/pricing",
-      "note": "HGX H100 $8.07, B200 $14.38, B300 OD $18.80 per GPU-hour confirm."
+      "note": "HGX H100 $8.07, B200 $14.38 per GPU-hour confirm."
     },
     {
       "name": "Crusoe Cloud pricing",
       "url": "https://www.crusoe.ai/cloud/pricing",
-      "note": "H100 $4.50, H200 $5.40, B200 $8.50, B300 $9.90 confirm."
+      "note": "H100 $4.50, H200 $5.40, B200 $8.50, B300 $9.90 confirm; single On-demand column, no scheduled step-up shown."
     },
     {
       "name": "DigitalOcean GPU Droplets pricing",
