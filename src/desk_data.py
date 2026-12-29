@@ -106,7 +106,7 @@ PREC = [
 DOMAINS = {
     "Lambda": "lambda.ai", "CoreWeave": "coreweave.com", "CoreWeave NA": "coreweave.com",
     "CoreWeave EU": "coreweave.com", "Crusoe": "crusoe.ai", "AWS": "aws.amazon.com",
-    "GCP": "cloud.google.com", "GCP TPU": "cloud.google.com", "GCP / Azure": "cloud.google.com",
+    "GCP": "cloud.google.com", "GCP TPU": "cloud.google.com",
     "Oracle": "oracle.com", "DigitalOcean": "digitalocean.com", "SemiAnalysis": "semianalysis.com",
     "SMM Beijing": "metal.com", "Cerebras": "cerebras.ai", "Groq": "groq.com",
     "Vast": "vast.ai", "TensorWave": "tensorwave.com", "NVIDIA": "nvidia.com",
