@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 22:29 UTC",
+ "generated": "2026-12-29 19:59 UTC",
  "note": "Machine-gathered candidates. Human review required before any item enters wire.json.",
  "candidates": [
   {
@@ -7,18 +7,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWZUZEE1RE1LWGhnbXlWcERHQnBwaWxGVF9rdERrM1N5UHVRNXQ4Y0w0b3JkaGFDUEZmTElFUGxHN29iTUlYa3hDdUljV01DdngxOTFPbjdod2VreDVVT25STThscWtwYjdCa3F2OVhCNUZ3VmhsR0VYbWJHOEFhSUpLTEpncWgzMFhxaGJKbmxGd1FZREZUVGRSMElNd2thRnJJQWt1dmllMGZV?oc=5",
    "source": "Tippah News",
    "date": "2026-12-22",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 73,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "CoreWeave plans $6.1 billion AI data center in Mississippi - ET Datacenters",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbTRfdnFGVWhmcEVLbm13MjlBY0JhV3hTUFQzOGpGZllZdVlhS19XaVdTY2h4bVVqLXpCaWpCM2l5WnJwdVZPdHdUa2YxWDF0bXhQbmoyamw0MFBJUzVBS3VPS2lfekV3QkxjTUNmaWxpbG1KM3cta09qYmlkYVVEcUtfeVcwZVVmeWhGMTdXQlRmZ19xRFlFa3FSS2FxNV9OVEFYMkhrQmJ5R2tXSm9vVnRTdTJnNzBoOHdCbWxWUGlCWXlJVnNCaHRwQ2pUeFA1WnZqcF9n0gHbAUFVX3lxTFBJdEdadFNLWlNTc0JQamZSVXJ4SFFWT2VpeXhackFZaVlXcHdaSl9tOTJyQmhGcUR1Y2t4cVUzWjhia3ZuYkk3NlRINGhrTmNUNU1iVEdDUkNDXzdjRzNXQmYzNTAyRmhtZzRNOThfbnMyN3BndjhhWjV1bTUtaEtWWFhNSWRnRWpBSE9QcDZzb3p5YTExeVhKdzgzUm02NklmU1cyT3RYTXlIUzhzYmYzQTJ5VDZUemFPV0J0cG9FVUpIbWVuS2ZialVGWWtYejlJMWRpdEhKeFMxYw?oc=5",
-   "source": "ET Datacenters",
-   "date": "2026-12-23",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -39,10 +27,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "$2.1 Billion SGI-HCM AI Data Center Campus Breaks Ground in April, Vietnam - Construction Review",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHo3UGZRaFFmSE5LVUR6clpZT096c2xTSlZZQXA4R2JPbl85YkNNOVlRSjZidDU3dXc5RzBGS09mWEdEVDg3SEJxWUZSTnFoQnFGZHh6YnF6MTczZXVyWmFuaFRoVFRaQ1BTZkJDTkxrQjFyaUNxaTB0cUFhT0xMR0E4ZDd0RGJwYWRlekFlZnpFWkVZYjlyTW95NjRzbWdOUklabVhrY3dfOVd0LUw3WHQ5RkhERFFPaHVHQmprT3dmdHpQTDBlNmFB?oc=5",
-   "source": "Construction Review",
-   "date": "2026-12-22",
+   "title": "CoreWeave plans $6.1 billion AI data center in Mississippi - ET Datacenters",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbTRfdnFGVWhmcEVLbm13MjlBY0JhV3hTUFQzOGpGZllZdVlhS19XaVdTY2h4bVVqLXpCaWpCM2l5WnJwdVZPdHdUa2YxWDF0bXhQbmoyamw0MFBJUzVBS3VPS2lfekV3QkxjTUNmaWxpbG1KM3cta09qYmlkYVVEcUtfeVcwZVVmeWhGMTdXQlRmZ19xRFlFa3FSS2FxNV9OVEFYMkhrQmJ5R2tXSm9vVnRTdTJnNzBoOHdCbWxWUGlCWXlJVnNCaHRwQ2pUeFA1WnZqcF9n0gHbAUFVX3lxTFBJdEdadFNLWlNTc0JQamZSVXJ4SFFWT2VpeXhackFZaVlXcHdaSl9tOTJyQmhGcUR1Y2t4cVUzWjhia3ZuYkk3NlRINGhrTmNUNU1iVEdDUkNDXzdjRzNXQmYzNTAyRmhtZzRNOThfbnMyN3BndjhhWjV1bTUtaEtWWFhNSWRnRWpBSE9QcDZzb3p5YTExeVhKdzgzUm02NklmU1cyT3RYTXlIUzhzYmYzQTJ5VDZUemFPV0J0cG9FVUpIbWVuS2ZialVGWWtYejlJMWRpdEhKeFMxYw?oc=5",
+   "source": "ET Datacenters",
+   "date": "2026-12-23",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -51,10 +39,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Trane bets on AI data center demand with $6.75 billion Baltimore Aircoil buyout - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNem9JODY5WFc0N3ZWb0ljaTRCbWhkeE9uel9sYVRxaVRlenV6UGZlNEdUaVlCanpxSXRpbHE3OW1LTFdFYWlCMG1hdU5YdVBkT1JZUmpBREZnU1JscmM0YjI2NDlmNlc2VFZJa0NndGVQS1RKYnUzcXFRMXhZejdEYkcyWGpFV3RzYi1fUWpXNkJOQnVSM0JwV1RfZlkyVXJ1WjBRcmUxSEJsV0lR?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-21",
+   "title": "$2.1 Billion SGI-HCM AI Data Center Campus Breaks Ground in April, Vietnam - Construction Review",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHo3UGZRaFFmSE5LVUR6clpZT096c2xTSlZZQXA4R2JPbl85YkNNOVlRSjZidDU3dXc5RzBGS09mWEdEVDg3SEJxWUZSTnFoQnFGZHh6YnF6MTczZXVyWmFuaFRoVFRaQ1BTZkJDTkxrQjFyaUNxaTB0cUFhT0xMR0E4ZDd0RGJwYWRlekFlZnpFWkVZYjlyTW95NjRzbWdOUklabVhrY3dfOVd0LUw3WHQ5RkhERFFPaHVHQmprT3dmdHpQTDBlNmFB?oc=5",
+   "source": "Construction Review",
+   "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -111,6 +99,18 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
+   "title": "Digi Power X Receives $21.4 Million Customer Deposit for $171.6 Million, 1.6 MW AI Compute Contract - Kitsap Sun",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZjM1dFZyX3ZNeHBKUkEya3llRldHbm9iT0pwWjktYUZYTUNXeS1hMm1sQ0ZxcFdRNllHS09lR0JVU0FVaUJyMWVuTWxZS1g2RDR2ay1ETFpLYmI3dHFxUjBsUXBZbU9wYzdtMzU4Y1I4dXNGQzY1ekpoOHBQLU92Um1aZHlad3VIbDFsQk1xLWlIZHVMV2tVUkVWTWNiU0FpQ2ViY0psQ2JiMFhzbVdhSTJwRnJkTFRhdmZuaUtia1dIQUFZRDdTUU9QeGk2cFdTREc0MG1ITmtEZ0ZBRzUxNGdmZDE?oc=5",
+   "source": "Kitsap Sun",
+   "date": "2026-12-29",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 73,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
    "title": "Freedom Holding Corp. to Launch $2 Billion Sovereign AI Hub with NVIDIA B300 Infrastructure - FF News",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOblhtQ0l3dDJZVWZhN2xDXzRBSEplMlZzLTFqU3FfQ0dPdFF4ZW1JYm5DaXZXVXprR1JkVmpRNEluZ2M4QTRNQ3hrdVp6Y0l6RVNkSFJpUWw0X3FvdHRQaTZ1OW1CbFQwYUZsZVVKMGlsZy1aWkx2MjJGTUFIaHdhd1c5cUJZbXl0SGZxbVJtSDVLdXI2S05qRFVvRTlxdU1hVGZqdHl6QzhEVFBLWS1qTTdJQQ?oc=5",
    "source": "FF News",
@@ -135,18 +135,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Nebius Lands $778 Million AI Infrastructure Deal With Israel as Sovereign AI Gains Momentum - TipRanks",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjdkN2swZWxtQ2Rxam9tMnhneUpZMUd0Y1ZmN3lNVTlXdXc0alNQQUd0OWpUMWlIUFUzRUJac3VVeFF3WWZFa3hjYy01UXU0Z1FKaWRUNnpYQzhNcnJJdWszUnVWcEpjbEF6QXB3U2pUMTBsUklGRjVkcy0tU2drTE5TOWF2UnpPWEZBblNkeWF2V1lheFNCSHFSNENSbjJiSTN2OEVmbFQ4ZS1vZG9vQmVtZ1RObFJXNWFmNA?oc=5",
-   "source": "TipRanks",
-   "date": "2026-12-22",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Freedom Holding details $400M Nvidia B300 server order for Kazakhstan hub - MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVNfU0l6QmtFMmlybUNKQW95S2tISk40Q0duRkF6MHlkdXZfVGNjZ19oSmtUaExfMTZrSlZRZmRpSUhPQTZuQzBTUFdIX1dFZTNIMnI1a3ZSNXV2MEFoRXFha1ZQUHlsZnpPUEhGTmFyR19zbExtQXExSDdma1NYRTNfQmpyT3lEdGI1Zlc1cUw1LXE4SW1kNUhQS3g?oc=5",
    "source": "MLQ.ai",
@@ -159,22 +147,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Indium Phosphide Substrates Market to Reach USD 2 . 15 Billion",
-   "url": "https://www.openpr.com/news/4724815/indium-phosphide-substrates-market-to-reach-usd-2-15-billion",
-   "source": "openpr.com",
-   "date": "2026-12-28",
-   "via": "gdelt",
-   "country_hint": "United States",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "New Era Signs AI Data Center Lease, Commits Up to $720M for Tenant Modules - Tech Times",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT0hrbjFjYUZqZ0VpdUtydkl6SnpYbFRLTGpkdHZqZjg3S1NhY3RLWXJpRTNRV2VhQ0xiTVBSM1VZSUo1a3pwTlVqLTUtVDZBMkxSZXZ2aDdtY0N1VzZZbW1rN1RfamV0YTZLZk5jQzNoQmNqbWU1eEhqTVlDVXRKek5BQk4yMmxZdG1PdTJXT2pmLU9sanUwS3k1bGt0M0pLb1MzaFE4Y0RZNTVFTlV6eExDajg0U2R2?oc=5",
+   "title": "Japan AI Data Center Plan Approved: Grid Forecast Covers Only About 4 of 15 GW Power Goal - Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGZuQ1hOMlMxSk5tUTZfUVlHNkYxMFI5UWE5bWhTRW1LcGg2M3A3Z3lKbUh1Q0lJQThfWXdUc21yTmk3bmRMQ3hON0Fyc3lXbV84Yk4yUFdKQkhZNTJFVEY4Q3YwclJYY2FORVBZdmF0aTFXdkFCLV9QOV9xVnlRbTlSbFoxNlBDS0lqa2VSWDlva25BcEFORWpBS0RJenhLM1pES0pCWXpjekZ6RHUzWlgtQzRna1ZEYVN4RFhBZHlMWTFXWGMyVXYyQXRKWFhtWUZ3V2Jxaw?oc=5",
    "source": "Tech Times",
-   "date": "2026-12-24",
+   "date": "2026-12-29",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -195,10 +171,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "South Korea's Jangseong AI Data Center to Add ₩519.1 Billion Expansion; Selected as 13th Regional Fund Project - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yc1ZTZ3Y5ZS04NHRNekxsZ05tdktxSC1hWDJBd1pjaEhlMHFFWnBTekdreklnOGJXVEt5VUI0VUxKU1BMNDFabFdtZUhHbG9qLUsyeWgwY0FkYTF5blN2SWstbFluUTlxVUNNZHNTaHAxZDZ4Snc?oc=5",
-   "source": "BigGo Finance",
-   "date": "2026-12-28",
+   "title": "New Era Signs AI Data Center Lease, Commits Up to $720M for Tenant Modules - Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT0hrbjFjYUZqZ0VpdUtydkl6SnpYbFRLTGpkdHZqZjg3S1NhY3RLWXJpRTNRV2VhQ0xiTVBSM1VZSUo1a3pwTlVqLTUtVDZBMkxSZXZ2aDdtY0N1VzZZbW1rN1RfamV0YTZLZk5jQzNoQmNqbWU1eEhqTVlDVXRKek5BQk4yMmxZdG1PdTJXT2pmLU9sanUwS3k1bGt0M0pLb1MzaFE4Y0RZNTVFTlV6eExDajg0U2R2?oc=5",
+   "source": "Tech Times",
+   "date": "2026-12-24",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -207,10 +183,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Morgan Stanley projects AI infrastructure debt issuance to reach $940 billion - ET Datacenters",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeUE2eTNTVzVaX29YeXVPUlM0TmpaSy1TTXhRT0tfaEdzWUtTZFZyZndLbm9pUmFLZmhmNE5WUWxidVM2alNhNGpmdzMxUm5jYzZaTzhyekw3M0xBcmxadnlIUHhvMkVyN2U3MTJMSzFHclVoY1EtcXFmeHBfeXUtNmNOTFBzNnBqTThfTE51aGh1bFhqLWtRUjFpTmtJY21ISUhRZnpReEtJWFdQSEJoc252eXBTamNJYnA5MEprZ0VTbDNYMFRFdk4yWFBod3lpQWJVemR0SE9pLXZHNmNGVUEtQml1QW1GMXk2RHk4TdIB9AFBVV95cUxNS2pnTE9JN2tmZGhLUXBSbVlHbWN6eHo1OWZjaWYtVDc1bFZtbVNQb0tJWkZLTVhjRVVRejB2VENJVXY5R19DSWRvblBxTDVWME84OUpVRkNsMGRmVFdySzV3SVBGNWFFSmlWWHEwYmRhZUZQa3BCR240cjFaZ2oyNGZfODBVVW1zbUxNNC1GQzRySHVJUUg0R0RSOEZaaWROaTdjd0hDZTk5Q0N5V2dwS2RJd2R3WVpjWkxyME02M3Y2QUlBSEMzWUMwellERTlfVFdoUE95RFhsVGR3YTgzMDcyd0w2SFlwbHpaYm83Z1VkYkdJ?oc=5",
-   "source": "ET Datacenters",
-   "date": "2026-12-25",
+   "title": "South Korea's Jangseong AI Data Center to Add ₩519.1 Billion Expansion; Selected as 13th Regional Fund Project - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yc1ZTZ3Y5ZS04NHRNekxsZ05tdktxSC1hWDJBd1pjaEhlMHFFWnBTekdreklnOGJXVEt5VUI0VUxKU1BMNDFabFdtZUhHbG9qLUsyeWgwY0FkYTF5blN2SWstbFluUTlxVUNNZHNTaHAxZDZ4Snc?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-28",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -243,18 +219,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Larry Ellison's $86 Billion Net Worth Wipeout in 2026: The Complete Untold Full Story - 36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51R2hHLXlMWEtjVWQ5TUJ0UUR2N2xDR0hnR05tM3hSMURCeUVIX2pnaXYtVTdhSXJTY19MQ1pBbEVMQ0Y0c3VNb1BuZ1g5UjAta1gw?oc=5",
-   "source": "36Kr",
-   "date": "2026-12-27",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 55,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause - ET Telecom",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdktsMUprNWZLNWRiMmtMd3IzVVZHbVpBaFpfQlF4RjBrYWdXSFNBLV9qd2tTTmNHTUhMbTluUU9INElVa25uTmQtVGlDRExKWFRUaFdWYkVXQ1FSNzR6b21sMmM1LTRHZVhzLXlEeWhKRno1dVFISDJpMjFSQ3dWTi0zaTY2OTZhbG5ia2phWVYwUmFVYzhWTmhKVGd4dnVpTTRsZkxEUXRHc2h2R0NTdkxGX3F4bGVOQi1EWWMtaDh5aGRvaEQ5Mks0MENaRkE0WVHSAdcBQVVfeXFMTVAtMmh3cmwySU9XU0J5elFXWWd0eV9vUGlMVzZkSUxhUVhRTUlLYndFeUNoaGRkU3AyeVlFcGw4anBHNWtBMDRJVnZDRWtfaXZ6OU9sbXc3U0tGYzFnQTYzTkR1amFxbWpoNmJuMzNzMDlqYjhUd1laTWdiTWFzOW1HODVFRmtwR3U1Z285TEVYRjZ1aEtmMXVZUHFCanprV1RRbFppaGx2YThlWnN5SHlFYl9xa1dVQzJxaWF1R001dXE5SlR2cnBsNjJJQ1otbFk4OHYtQUU?oc=5",
    "source": "ET Telecom",
@@ -267,10 +231,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Entergy sues 14 landowners over power line for Meta's $50 billion Hyperion AI data center - KarloBag.eu",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjh1X0R3MDlHVUlsa280RklpYzctMDB2eWRDV01BODNGNlFFVVZBWGV3M2tzS2ZvMno4VmxTdEl2S25sc2VtZjNUZzFmUzk1UW1VY3BaWHVMRkVyOGZzZUF2UUVwTFdaQzE0NlltLUt0OFc0WkxTdG1qR3lTT2FjNHJVMGRUbXdwMU9kdmlVNjJKU0tkWGF2ZHFSS2hGakw0LVdLeTNXLTFNS3R3NHdxNGNEdDFjbVk0YWJ3Q0ZR?oc=5",
-   "source": "KarloBag.eu",
-   "date": "2026-12-24",
+   "title": "Larry Ellison's $86 Billion Net Worth Wipeout in 2026: The Complete Untold Full Story - 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51R2hHLXlMWEtjVWQ5TUJ0UUR2N2xDR0hnR05tM3hSMURCeUVIX2pnaXYtVTdhSXJTY19MQ1pBbEVMQ0Y0c3VNb1BuZ1g5UjAta1gw?oc=5",
+   "source": "36Kr",
+   "date": "2026-12-27",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -291,10 +255,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "SoftBank Pauses SB Energy IPO, Raising Red Flags for $500 Billion AI Data Center Funding - VOCO News",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dzNsQzIxVGlmYlZlR0EtY01tNGdsR09BN3ZwMlR5Ukp0Y0tTUnVOSl9pYXJrR3ZaSllzcHVFUnRlN1RUQUJqV3E2TUpJcGdzakJOTGJDRkZodkU4ZzZyYWdPeWI3VS10RmlRaEh3czg4bjlJWjNQczRNVQ?oc=5",
-   "source": "VOCO News",
-   "date": "2026-12-25",
+   "title": "Israel inks NIS 2.6 billion deal with Nebius for Nvidia AI computing power - The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU003UlBJM2wtS28wcDhnNVRRVnVzUklmcDNWUWJqeEdiQ1diWF83bzhKaENzc3Blc0hlZW80SkxnT2lIU3A5OHJJR05vN0NTa3FYV1Azc0UzMy01MnJYbDJjcW03Z093OUFGU3QwaFFLUVJBU0hmV085R3EwcXFoZmk3bC1Cc2I0N2dtVHJaZ0o0cHZlb0NPd0lxZXMzNmVLWXkwaksxUVDSAa4BQVVfeXFMUFhDU2VETkhWVG1ycEE5VVVuZzdENi1PV2t5ZkRwVGR5SFcyelpkV0w4dUFsZmE5VE1OV2p4LVEzMnk1MHdYX3l0TEotaUo3ZVM4b2dGUmR2QUJKS3Z5Z05wb0Nua2FYcVBDSkxPNi04RGhZQlJCYlptcEhwT0lteVJSMDY5U0NJaEo5MHdaZUhYLXJMWTVlLUJEaWU3WTdqTnk4SklCaUgwVVNBdXF3?oc=5",
+   "source": "The Times of Israel",
+   "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -303,9 +267,21 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Israel inks NIS 2.6 billion deal with Nebius for Nvidia AI computing power - The Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU003UlBJM2wtS28wcDhnNVRRVnVzUklmcDNWUWJqeEdiQ1diWF83bzhKaENzc3Blc0hlZW80SkxnT2lIU3A5OHJJR05vN0NTa3FYV1Azc0UzMy01MnJYbDJjcW03Z093OUFGU3QwaFFLUVJBU0hmV085R3EwcXFoZmk3bC1Cc2I0N2dtVHJaZ0o0cHZlb0NPd0lxZXMzNmVLWXkwaksxUVDSAa4BQVVfeXFMUFhDU2VETkhWVG1ycEE5VVVuZzdENi1PV2t5ZkRwVGR5SFcyelpkV0w4dUFsZmE5VE1OV2p4LVEzMnk1MHdYX3l0TEotaUo3ZVM4b2dGUmR2QUJKS3Z5Z05wb0Nua2FYcVBDSkxPNi04RGhZQlJCYlptcEhwT0lteVJSMDY5U0NJaEo5MHdaZUhYLXJMWTVlLUJEaWU3WTdqTnk4SklCaUgwVVNBdXF3?oc=5",
-   "source": "The Times of Israel",
+   "title": "Israel signs $780 million deal with Nebius for AI computing power - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3BpelRxX2Joanp5YlJIZWxEMHFjWEFiQ0JrWFA2RnZoMlhZeWpvZlBKVUY2TVA3dnVGU1JzbnJtRjlZNW5tbkFPdXB2Y1d1cHNDTzhpVlFGNXlhTFFSWnM3SGhxSkhEWGswMzNDQ2NSY0Y5d0RjNXB4REFYZlFIWkVVN0FaMUZUb2FrM05nV2RNTW54Tm1GZmpmajZBZVo0SEY0ejMyRjBHWHROY0Z6N2gzeHE?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-22",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Nebius signs $778m GPU deal with State of Israel - Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTEplbEJwQW1sZldpcDY1NmZDX2RQckxwcWNQbUl5TXVSRUFCcTdLdFhXa21rNTlLT29RUDhXLUZibWROQ3dfWEJDNm9SWVVBTWdBSjJPdXVNYVdEbW9neDZfamVFLVJjTkt2Wi1zQUxWTHB3elYyQ3I5c3l2dW1YSkhiNzBfQkp3NzBHckRpQ29WZ056dlE?oc=5",
+   "source": "Data Center Dynamics",
    "date": "2026-12-22",
    "via": "gnews",
    "country_hint": "",
@@ -351,6 +327,18 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
+   "title": "Israel signs NIS 2.59b ($877m) deal with Nebius for access to advanced Nvidia AI computing power - i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcm5xWlZPa3Rpbi00cHBzUFNLZFBITlg1TUZhZlRJNlhGYmxDdEpFWGQ2Tll5S0o5TEpnWW1nVEFZRVZraVVmZ20xRTBseG1MSk9Rd3hsc0JpRmkzVGRvQmFWYmFwTkpmSnpncDJ0ZVNtVGR0SnBTenktY2lUVGxJalRSZTd5b1FNSVIyTmUwa3pfUjNZOHdCTVRtRW1MN0N1UzFqdGgwRDZ1bDVYR1RySk5hUlhVekFKV3VVMzNMNlVxRHdiZ0tXbDIwRWQ5ZWR4YTBsU0lBQVZHT2pCMTREVFN2SlJFOVBIRlE0?oc=5",
+   "source": "i24NEWS",
+   "date": "2026-12-22",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
    "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for About $400 Million - Securities.io",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYk1LWEM4WkdVWjl4Rzk1Z2pBaDVqT0dtbFVEd3dUN2Y2dUZmTzNrZmtmQ1l6aC1tMVc4cExrZGYwcHg3bklpTXdqbUZLNG1rSlpwQUw3LWtQanJjMGNydGl1akJoYTJNQmRTbFAyR3N2RlVXbFZpbGNmN3ZtTUp0R1R2aHdta09zdURXXzltV19BeGZXVWFvV0Jn?oc=5",
    "source": "Securities.io",
@@ -387,10 +375,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "Israel Nebius $778M AI Compute Deal: What Is Confirmed - explainx.ai",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYms2LXVVQVZDX01RMExrb1BIQmtrWjNzOXdzeFZzZWIzRVR4U01QOEI5dm9SVmZRMFdEX2tTQ19lOFJPODFkV1pNWk1XSThVMTQxaHI3ek82OGF3LW9IVXVEQjYxSUhTZ3oybXpZM1lNdURCLTRxRjMwT2FyOVdOc2FIU0M2dkhjckZ5dkd6SlpmUWhEOTFLdW5aako4ODNaTTFnUXJmVGhUZjloNWptN3lwelM0UQ?oc=5",
-   "source": "explainx.ai",
-   "date": "2026-12-22",
+   "title": "CBS finds Chinese firms disclosed $512M of banned Nvidia chip deals - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ0JtTGs0bUNMV291VnU4S2l4cXprRkRxbC1YbklfT0l5d2cyY1hDenIwTnh6QWttb1NSUU1wNUlQZDBBRTJ3YWQ3ZXFDcVdzZGYyWktKeGJMLTh1bVNZRmpWUVllYW1IYVRaVWYyNkZaMFhtWkRyTTZ3b252Unh3NVduNUdNaXNiYnRmVDJ6VDM?oc=5",
+   "source": "MLQ.ai",
+   "date": "2026-12-23",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -403,6 +391,18 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbFdHUmVEXy1UWDFQSl85MXcyYWUtSVVaX0NrQkhDcl9RWVRCWmVVSnJBSDktakxKeXB4OWJzVzluUUdOaVJVSzJwV3VjN192NV9CUTNnXzk1SUx2YzZNWVU5bGpTVW5VeFMwSGhfMzdreERDcTVqWXMxRGJYWGVWSlB0RE1DWklLNTl3cW9aVQ?oc=5",
    "source": "MLQ.ai",
    "date": "2026-12-22",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 55,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "Why Is IREN (IREN) Building A 1.2 GW AI Campus In Texas? - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEY1MjFWNWRHVkh2LVZ1dlUyY05LcEFobmVtd3F6c1RWMjVhOXl4LUxnUTZYSUZlX1B1a2w0S01mMVZNODl2REU1RHJrQU9JLThvcUNfdVRZWEpiMHRpZkxTRm5ZUkZia0NESS11ZGdmWFZmb1g4aE5hd09wZHpGMG9KTW5LbXUzVzBWN3BPaVBOdw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -471,9 +471,9 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "L&T arm unveils Nvidia-backed AI computing platform; plans gigawatt-scale AI factory in India - The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUQwdWhfYUwyX2hwVC1lT0RTYWZmalA1dG9hX1pDMHJCRHpIUEVIT0UxdWxqdkREY2hRa2dFb0FScWk1YV9SaG15VUpwQ3hKdlUxMHVGSVFmbFIxNEFlMkJNdjhhT1VYR0FpZUlydFd4YTltdmVIODdtSXJlV3VXUjE2T3plYlR3UVZNNGRvUS1Weld4SVVLUngzU1dCVXI0ekd4TXh3ckROb0FQcEdUTDh6b0hrWTFNRGJrTGhZeldMaUpRNEdJc1JvQ0x4eWctWEpxY2l2OFh4WlJBS2xCeEFscTNGNFNYbVN6S3hGRTVkbk83dktHWkZ1eEVxaDE1WUFHZNIBigJBVV95cUxQazJER01hX1lNOEhlTDI5ZC1RU3VxWTlVN1Vuc3loaUlNWTVhQjhVczFFM2JDWGU5bTdsc21udG1jMUF1Y2Q0b3h3b0pxMXFnR0tHTC1MY2hTQnE5dllaaE96Y21YNUk4LVJKRXVyNmtaWkJvS25Ta21HSzBVejQ2alNzZW1JNDk0NjlCRXA3V0p5YTQxRW1PSGlPZkFqM1p6UWFCbkdLdjZsSFdZcHNocVJyYlM1Z25FWnItSHo2Q3BBRnRNOWpjTnd4dDZhZTM4dE9TNG9USFpyS3A0VDhfb3FDQkI0MGd1ekZyekg3bWN1ZGZHNng1a2Z4MktFSHJMcFpCMU9sV2xpQQ?oc=5",
-   "source": "The Economic Times",
+   "title": "L&T, NVIDIA join hands to build gigawatt-scale AI factory in India - The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0dJNG93RU8wSGdYTTA2Mkd5NGRVc1JLaEFSd0dQb3Nza0k2ek45NVQyVk9rOHJ1MlI3N0pwV2loTEhuaHhrZjl1bmtNQzluU0lzOFJUS1M5XzlicG5WUWE0cjh1OG9ST2sxZ2QzQkxYZTJPY1JBOUhDa2dITTZMLVBJTUhEdGJtTW9lNjBBMEU4d2xiWlJFUlZlSWZUa1N3cmJlSVRMZVJaNnBkUUQ1c3ZTMjc1QW5GalpPZGxvOVRPV1p1VlHSAcwBQVVfeXFMTWwxOW5tWXdNVGl5bnNxcm0xVl9LYlloeG1POGtpc0t5SkpEd3B0S19nempZWjdueDFMMUVpaENnNUZmTWVuajNBSjFMSm02QUE3LXhaeEF6dkdvWklDbU8ya2JJV0JvUENmMHBFYUh5MjBxT0JXTGM3aEFia2JSTm9MNXdhb3ZkQVltN0lqMDd6T19UbjdPZFBJYkZCUzJySDA2dmVNVThVN1lfUVJTU1QwMzZIS0Z5NUNUUGJwZVI1XzZVMVJnNjZENUp4?oc=5",
+   "source": "The Hindu",
    "date": "2026-12-28",
    "via": "gnews",
    "country_hint": "",
@@ -483,10 +483,10 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "L&T, NVIDIA join hands to build gigawatt-scale AI factory in India - The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0dJNG93RU8wSGdYTTA2Mkd5NGRVc1JLaEFSd0dQb3Nza0k2ek45NVQyVk9rOHJ1MlI3N0pwV2loTEhuaHhrZjl1bmtNQzluU0lzOFJUS1M5XzlicG5WUWE0cjh1OG9ST2sxZ2QzQkxYZTJPY1JBOUhDa2dITTZMLVBJTUhEdGJtTW9lNjBBMEU4d2xiWlJFUlZlSWZUa1N3cmJlSVRMZVJaNnBkUUQ1c3ZTMjc1QW5GalpPZGxvOVRPV1p1VlHSAcwBQVVfeXFMTWwxOW5tWXdNVGl5bnNxcm0xVl9LYlloeG1POGtpc0t5SkpEd3B0S19nempZWjdueDFMMUVpaENnNUZmTWVuajNBSjFMSm02QUE3LXhaeEF6dkdvWklDbU8ya2JJV0JvUENmMHBFYUh5MjBxT0JXTGM3aEFia2JSTm9MNXdhb3ZkQVltN0lqMDd6T19UbjdPZFBJYkZCUzJySDA2dmVNVThVN1lfUVJTU1QwMzZIS0Z5NUNUUGJwZVI1XzZVMVJnNjZENUp4?oc=5",
-   "source": "The Hindu",
-   "date": "2026-12-28",
+   "title": "L&T's Vyoma.AI Launches NVIDIA-Backed LTN Compute; Plans Gigawatt-Scale AI Factory in India - Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSzlqUElJaWUxNXRrSFE4NXA5aHN1UldkRHI4TVNoZFdNMnZ4eG1IOFpJckpCT1N3bG43MkI5cXpTQllad3lwc1pfdllvV2hSS0ZGRVgtYkc1ekJxUEw5dkJhR0FkR184Z2Raem5aekRMSTZGb1NkWmdfSUhUckJFdVpDdU1kZ09yekh0NUxnNDZGb2JuZTZGUUtpZFVTZmNUdUlhQkRwelZidUUydVBCbE9vWFg1UUVOcHd0eS1sS3RCdllFS1lTMkd3?oc=5",
+   "source": "Kotak Neo",
+   "date": "2026-12-29",
    "via": "gnews",
    "country_hint": "",
    "tier": 4,
@@ -519,18 +519,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "L&T's Vyoma.AI Unveils Nvidia-Backed AI Computing Platform - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXZpOUp3SVFpSGFTVUlFSXA1MDRaOV9kTzFOTU1HMzJOOUJKZTNlVENHdUE0bVhxT2E1MDVTcE41STBtR2tLdTFrRTcxRHhLOTVtZEJoc1dYS1dFUUtkTmRXRjEzaHJIeDJvNElWYWNwVWtQcTktWUdSSENzTTB5U2hlZzNLdkkxN0NxT3pEVXlHeEtaRTc4RXVEdmNxZDNzbGdBNEhLVUZTRlNMdGh4eXR5Y190Zw?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-28",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 39,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "L&T’s Vyoma.AI launches LTN Compute with NVIDIA backing, plans gigawatt-scale AI factory - Fortune India",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMm5LMUFzeGlFQ2FVcElPVDlJVlhxUlFXOEY5Q1lHX3FFOEZhS2FuN0JYcGJDenNocWVKYWpYQ3MtdHdOWEY0UGlkZnhFRmlCNmVCSElicFJkdnFVS2pTTXZoN3pWMUMtcFpIRkRPTFRPeXpUSXk2OUZBV24ybG81d3NxNzcwMmZobmRSSFB0bXp0MTV2R0RaY052dzB2X2dMTFktdlRkVDhzRjFmX1ZWdEZxOFVPZEFEUWRBLVRwOWtMalFORGVjbHZhc9IB2AFBVV95cUxPVC0xeEFGZGZ3ZFcwbXd4bV9vUzJjcWlDVEJxeE9sY2VBRmY3TkhqTmNidDZFMnlhdWNzbG5Ea2JyUE9fYldZOXY2enlWMDFzWnhWVDdsVVFESmhNWWNlRXl3TFpjb3pCZ3B0UjJHZkwtMndGUUNEeXRfcG9xTUd1SjFXN3dxMUlIRjNGZ3ZfZThleXlRSEVBQm91SHZ2TEUySGpscHpUYmlYU0VpbDk3RVFrZi1NekFTZkhCc2tpVnpkOUs2dGdQZm81OXRYemRBanV0b1g1S1I?oc=5",
    "source": "Fortune India",
@@ -543,9 +531,9 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India - analyticsindiamag.com",
+   "title": "NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India - Analytics India Magazine",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTAyR2FQNjlzQjdwN2RMX2huOE5VTmVMRFJJNEdGTUlUMUxRd2ZOWUtkN2t5WnpVckhveWQzNUZjLXZFcTBjeC1MSFEtRVUxVVhXY3RXWHcyYXIyOXRLVFNSWmxxNDRwY0JPcVNaalpadEtEYXRSSzdtV3VROWV0UVlsNGxNX0EwQ2lFTkRSdXNldDJuN2JvemFfZUdON0Z5bXktSElORXNNYk9tNUktLQ?oc=5",
-   "source": "analyticsindiamag.com",
+   "source": "Analytics India Magazine",
    "date": "2026-12-28",
    "via": "gnews",
    "country_hint": "",
@@ -555,9 +543,33 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "L&T's Vyoma.AI Launches LTN Compute With Nvidia Backing to Build Gigawatt-Scale AI Factory in India - SiliconIndia",
+   "title": "L&T's Vyoma.AI Unveils Nvidia-Backed AI Computing Platform - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXZpOUp3SVFpSGFTVUlFSXA1MDRaOV9kTzFOTU1HMzJOOUJKZTNlVENHdUE0bVhxT2E1MDVTcE41STBtR2tLdTFrRTcxRHhLOTVtZEJoc1dYS1dFUUtkTmRXRjEzaHJIeDJvNElWYWNwVWtQcTktWUdSSENzTTB5U2hlZzNLdkkxN0NxT3pEVXlHeEtaRTc4RXVEdmNxZDNzbGdBNEhLVUZTRlNMdGh4eXR5Y190Zw?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-28",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "L&T and Nvidia plan gigawatt AI computing hub in India - PRESS Insider",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmdKUV80NmFZRkRGV2ZNcXh2QWpNbzVYN2dGN0tzWFFwY0V0Ymt1UFNtN2FfRVdKZ0h4VXpJblZTVm1OV3VUcUw0Skd1VXZ6cXV6elZLenViaWZLa3ZqX2ZGVkhJM0w4bkROcHNmbm9CSG0ySUd1VmlSOG5yRWdCVEVYRnVoVDA?oc=5",
+   "source": "PRESS Insider",
+   "date": "2026-12-29",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "L&T's Vyoma.AI Launches LTN Compute With Nvidia Backing to Build Gigawatt-Scale AI Factory in India - siliconindia",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNazZJc19fOFpLWkN3bC1yNjFPZVhQNVZEb3Z2SW5hZVhUN3AzMVlrLXRVYU03QTYwdDVoZVVvdExDcFdaeldBMlVXWVFDU1M0RmY2UGlzSlp2cWJzZm04OUQzVzhKY1pKV0l0M1V4TGxKYXBJc2RodFM3VDRiTjEzc0VnN3FjZ01tWkJtQzNRdTFEQkt0OHhFNmJFZFhzTU41akNUQkNHUmlkajNjVVRCU2FrMXhEUE5LM09mX0dkNS11RVJQdHItSFhrWFVUUWlrZldGOUV1WjFMWjBWM3NHcVlTZnM3Y295aTVtbkR6S2s?oc=5",
-   "source": "SiliconIndia",
+   "source": "siliconindia",
    "date": "2026-12-28",
    "via": "gnews",
    "country_hint": "",
@@ -579,6 +591,18 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
+   "title": "L&T Launches NVIDIA-Backed AI Computing Platform to Build Gigawatt-Scale AI Factory in India - CXO Digitalpulse",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUVqQWptSkdxaVQtWmNPQkhmRWd2NEhuTWd6M3I2WWRaQWpGWDgzenNUTldHNkhCdXJhZlI2RlhMUkNpTEMwZ3VjLXBQUU54bFUwNWhFaUNkMVJUYUJtMHF1Zm5tdmNMMEtUVlNnc1FlLXhqalBmbDg5dkJueDN0anJCdjVtc3BVOUFWZDQtaW1CNFRxRzhmNGd0a3lDWUtNT042bjVackFVQ2NQOXdweHhJUFJXankxbGRqVV9KM1E4Zw?oc=5",
+   "source": "CXO Digitalpulse",
+   "date": "2026-12-29",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
    "title": "10,000 Nvidia B300 GPUs in Chennai: L&T unveils LTN Compute with Nvidia as founding investor - Indian Startup News",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRktxc0NucmhKSnU0LTgzdWE5WEhUU3R5WmxOVi05MkVPdlpHTmpJZzJWNzc1OXdRZVpnZG1UUGllckJ6N19IYVdQV1M2YWwxRFZEMFY0ZGEzeVlEMW5VRGRLSWJWX0RlX0ttbGxLbU4zVjh1d2FqNEdUR0t1Wm5oekJwYzhPOTVQWjR0cWR4Tmoya3ZTWk1hUXh0T0FDMWFHdUhHYW5vMFFjcEdaQmx2UG54MnVZdWNzWWxXcDloaE9EODI3Z1NXTGJZVFpPQdIBzgFBVV95cUxPRktxc0NucmhKSnU0LTgzdWE5WEhUU3R5WmxOVi05MkVPdlpHTmpJZzJWNzc1OXdRZVpnZG1UUGllckJ6N19IYVdQV1M2YWwxRFZEMFY0ZGEzeVlEMW5VRGRLSWJWX0RlX0ttbGxLbU4zVjh1d2FqNEdUR0t1Wm5oekJwYzhPOTVQWjR0cWR4Tmoya3ZTWk1hUXh0T0FDMWFHdUhHYW5vMFFjcEdaQmx2UG54MnVZdWNzWWxXcDloaE9EODI3Z1NXTGJZVFpPQQ?oc=5",
    "source": "Indian Startup News",
@@ -591,9 +615,45 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
+   "title": "Vyoma.AI Unveils LTN Compute - Electronics For You BUSINESS",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbG96U2UtTlRyeVdBZEVfSmg2LVdLb2NobXE0c2VzWm5ldDloVDZxTzZHb0RCT1dNVUlXRk02WWF0RC1PeUYzeTVGdEh6UnVTQXhKSm9EeHJvdzNWTnhYM0tWTXB3Yk96Y3pmMmhqUWtuSnNPSTU0WlpFbFFYNklGZVN0SQ?oc=5",
+   "source": "Electronics For You BUSINESS",
+   "date": "2026-12-29",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
    "title": "L&T Arm Unveils NVIDIA-Backed LTN Compute, Plans Gigawatt-Scale AI Factory - Dalal Street Investment Journal",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbTFlUzB6T0Q1WU45aUxlZ3pKeGs1UXFpS0UySEpsUGhpVDRjam94ckJnS29WQ2FPeXcyTjh1VHJvMXQ1ekFYS2dsVzZEOFY0enlzNHgydkVNQUVWZzdzQnF4WkdyZU5iRnFjd2dyQndkRUxYMVBTSE85cnl4U3NOSTVjMTlmYzBTM3BXNUdFeC01SHdBVlItV1BfenhKay1PbWJrT01jTS1fNlpqSXd6SFVCbjZsdw?oc=5",
    "source": "Dalal Street Investment Journal",
+   "date": "2026-12-28",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "L&T launches LTN Compute AI platform with Nvidia holding a 14% stake - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHBYSVFQRG9ja3BhTXpuUHdmaXhNcWp1X3VqZEhEYU9UVjZPQ2ZUd0ZtazJtTWw1ZElPcHE3UnJzX1EwU3FwdWxaWi12QUMwZ2dOY1NTVDA3bEFKTFVTUERBODk0bmIzVkRVRjROTFRacmxDZEphTkVBU3lsYlVrRnF2OHhJUHFvOFFrb2xQLVc?oc=5",
+   "source": "MLQ.ai",
+   "date": "2026-12-29",
+   "via": "gnews",
+   "country_hint": "",
+   "tier": 4,
+   "prescore": 39,
+   "corroboration": "Single-source",
+   "note": "REVIEW: verify, corroborate, summarize, tag countries"
+  },
+  {
+   "title": "L&T unit Vyoma.AI launches Nvidia-backed LTN Compute platform in India - ET Datacenters",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ1paMDNuNTNVc3ZkeGw1eEFLYWlPYldaUTBVOUFmVjJSdGQ5eW5fMHc5eDJvSE5zZkRkTTgxNDJ2YmlyWWVlckowZUV2b2ROQ3ptd3lncGliTDVVOGhoRnV0anFrQ0NrbGhuUnd0NGpWYmJoSVI1dzExOGd6Z0RXckRJRG9fM0E5Zko5WHRxdHVCTTlqb19WVW90Z18tUzBNWG9sZlVqZ2lLb3pNcVlJVWFUakxadmxmWmFKZ05tSjdrS2JIVzJNRkMyUFFZMnU2SnM0ZnBWeWdnV0xzWS14UWFYQjREWDF3MGJDNXBVOTHSAfYBQVVfeXFMTTJWb3c3S2tkYndJYlpZdHZJLVJjWjM4YUlSamxpZ0VoOW9KZjFRR1owdkJVSjdVSGE3TmpSV1RiRlJ2Q3U0TTNIOWxiWUZYV0N5Y0FVak1XcmVBRHgxQ3BIU2dSbHpnUEY0V3dFb1doZlhtbjdLaUJobXF3R2JhZlZBMl9VSnJmQ3JFb1VDT0JBVTZoRTlUNUpIR2Y5ZHRsejJ6TWRJcEttakZfV1ZWV2phRDRyQnBhTjBXbFdsZ1A5U29jMHpva05oMk1fUDR6Wnk3MmU4ckVneEpoQTcwa3FUMVpNVzRwMW9seGVodFAtSFh1ai1n?oc=5",
+   "source": "ET Datacenters",
    "date": "2026-12-28",
    "via": "gnews",
    "country_hint": "",
@@ -639,18 +699,6 @@
    "note": "REVIEW: verify, corroborate, summarize, tag countries"
   },
   {
-   "title": "L&T unit Vyoma.AI launches Nvidia-backed LTN Compute platform in India - ET Datacenters",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ1paMDNuNTNVc3ZkeGw1eEFLYWlPYldaUTBVOUFmVjJSdGQ5eW5fMHc5eDJvSE5zZkRkTTgxNDJ2YmlyWWVlckowZUV2b2ROQ3ptd3lncGliTDVVOGhoRnV0anFrQ0NrbGhuUnd0NGpWYmJoSVI1dzExOGd6Z0RXckRJRG9fM0E5Zko5WHRxdHVCTTlqb19WVW90Z18tUzBNWG9sZlVqZ2lLb3pNcVlJVWFUakxadmxmWmFKZ05tSjdrS2JIVzJNRkMyUFFZMnU2SnM0ZnBWeWdnV0xzWS14UWFYQjREWDF3MGJDNXBVOTHSAfYBQVVfeXFMTTJWb3c3S2tkYndJYlpZdHZJLVJjWjM4YUlSamxpZ0VoOW9KZjFRR1owdkJVSjdVSGE3TmpSV1RiRlJ2Q3U0TTNIOWxiWUZYV0N5Y0FVak1XcmVBRHgxQ3BIU2dSbHpnUEY0V3dFb1doZlhtbjdLaUJobXF3R2JhZlZBMl9VSnJmQ3JFb1VDT0JBVTZoRTlUNUpIR2Y5ZHRsejJ6TWRJcEttakZfV1ZWV2phRDRyQnBhTjBXbFdsZ1A5U29jMHpva05oMk1fUDR6Wnk3MmU4ckVneEpoQTcwa3FUMVpNVzRwMW9seGVodFAtSFh1ai1n?oc=5",
-   "source": "ET Datacenters",
-   "date": "2026-12-28",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 39,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
    "title": "L&T’s Vyoma.AI unveils NVIDIA backed LTN Compute platform, plans gigawatt-scale AI factory in India - Business Upturn",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOW0zNEhFblY0a3hEZHdtaTBhcVVtRThfUzBuZmtza1NTQ2Nvd1luVTlLdkVmT2xCSHFsTXBSbFl0czF3cUFfTTRmaktNZmxWWHlMT2dzUjBBdF9TN3RWalBXZmFyanlaeHdySHdNREpydU9iVTVQZmdLZ2dpSkZWZkQ0Q2tvbUF5WmN2eTlrUjhHeUE3WHM4TElmSWNtTzBzSGJmcmhKejBReVg5dDJiaHJHVDQzbkZDam9QdEZHMUFNeFQ3TTR1MEhncU43S3B1NS1rVEF4ekNUMHJJY0E?oc=5",
    "source": "Business Upturn",
@@ -666,54 +714,6 @@
    "title": "L&T’s Vyoma.AI Unveils LTN Compute Platform with NVIDIA as Founding Investor - PSU Connect",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXFxWW5RbzJZOVVBN3kwbnhlVEV6Y0RlLTI3RkNEd3VtM1pfWkxCdDU0RlVLemxjcUFGY0dKdEhxVTZvZnY5S2lSbThWMlFtUkJiRXpvdjVRXzhxOFZyS0J6Y093VXJXNGNFb1lrNE0wXzdWSFJhZWM1cGRLc09LNE5jTW9oOVRRS3NaenVVM1dNaUZOZ0dEYWFpTFNfRFdLNXExYmlYdk9uTFFBNWhBTkNHSGlJOWNXMlU3aEJB?oc=5",
    "source": "PSU Connect",
-   "date": "2026-12-28",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 39,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "L&T launches LTN Compute as an AI factory business with Nvidia as founding investor - Business Upturn",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVg1eHVpZ3RSYVVJek1KM2FGeTJCMHZwN3U2VkFQdzNIcm5CWll2U2JhbFBUT2c2OUFWOXptMkpPSVlEUkc0RkxaWTQ4bXo1eHUyb1hsdFlZMG5wczVkWWljNE9EZEdBUV9lZ3A5N1VoOE9xQ1VLdVJZdHd0LV9EaVhQVnkxREJvS2JOUGJwdk5RWFVUTEY1RVY2NW4zNkdGMm9fcWNTc3QzSkdYQ3IwWUFkN1FHYVJBTV9jd1VZRQ?oc=5",
-   "source": "Business Upturn",
-   "date": "2026-12-28",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 39,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "L&T AI Factory Plan Gets NVIDIA Backing - Urban Acres",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rck8wUm85YndSc3hJMmpOd3VzdjNpbDlQRUhpcWJKNmY5SlhHeUtkS2hPSTY2OVJsU3otYzhlX0ZIY0hMM2dKc1BkVmtUYlBrdnpaU2FLMVZJY1RuSmo2cG5HQ0tRX3VFQktXYUlzcUx5UG9PWkM1VFV3?oc=5",
-   "source": "Urban Acres",
-   "date": "2026-12-28",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 39,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "L&T, Nvidia unveil LTN Compute for gigawatt-scale AI factory - TechnoSports Media Group",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEg1RTQ2MFhoUWZXX3dxNm9VM1pnWmxRWGpyUXN5ZFRuZ3dTNjNvTlhHY1A2UWZPYUM4UGpWYi1TcF80eEJSX0t6Y0JkcWVrTEJ2dG13TnNlMDdTLWhHdVVuRllhNmVqNlplZ2dVcnRRbUpfWkRpcWxpaWhxMXBtWTJRQUhNQ2U2dUpiZnVjOEg5UFE?oc=5",
-   "source": "TechnoSports Media Group",
-   "date": "2026-12-28",
-   "via": "gnews",
-   "country_hint": "",
-   "tier": 4,
-   "prescore": 39,
-   "corroboration": "Single-source",
-   "note": "REVIEW: verify, corroborate, summarize, tag countries"
-  },
-  {
-   "title": "Nvidia Buys 14% In L&T’s LTN Compute For Rs 218.6 Crore - Bharat Fast",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXJVSFRwLVUyOHdnZXE1UXBPVV80TjdmMGJjYzY4Y1p5RmwwTmw1QjVyS1ZyUmhCUi1yZDJxWWZfQlBHUndtNmVEemQ1M2NyUnlxdVVuMWFkYlpCUk4yUFpiOTZkeGhMRG9OMlBldG5GY1ZvWDJERTlTaGpPVnhJVmo3UFE3Y3NUSjVmMWJjdw?oc=5",
-   "source": "Bharat Fast",
    "date": "2026-12-28",
    "via": "gnews",
    "country_hint": "",
