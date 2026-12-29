@@ -78722,6 +78722,54 @@
       "venue": "AWS",
       "config": "us-east-2",
       "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/"
+    },
+    {
+      "id": "nvidia-a100-sxm-80gb|GCP|on-demand|2026-12-29|5.07",
+      "chip": "nvidia-a100-sxm-80gb",
+      "date": "2026-12-29",
+      "price": 5.07,
+      "currency": "USD",
+      "unit": "gpu-hr",
+      "term": "on-demand",
+      "venue": "GCP",
+      "config": "list",
+      "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
+    },
+    {
+      "id": "nvidia-b200-sxm6|GCP|1y CUD|2026-12-29|11.12",
+      "chip": "nvidia-b200-sxm6",
+      "date": "2026-12-29",
+      "price": 11.12,
+      "currency": "USD",
+      "unit": "gpu-hr",
+      "term": "1y CUD",
+      "venue": "GCP",
+      "config": "list",
+      "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
+    },
+    {
+      "id": "nvidia-h100-sxm-80gb|GCP|on-demand|2026-12-29|11.06",
+      "chip": "nvidia-h100-sxm-80gb",
+      "date": "2026-12-29",
+      "price": 11.06,
+      "currency": "USD",
+      "unit": "gpu-hr",
+      "term": "on-demand",
+      "venue": "GCP",
+      "config": "list",
+      "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
+    },
+    {
+      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-12-29|10.6",
+      "chip": "nvidia-h200-sxm-141gb",
+      "date": "2026-12-29",
+      "price": 10.6,
+      "currency": "USD",
+      "unit": "gpu-hr",
+      "term": "on-demand",
+      "venue": "GCP / Azure",
+      "config": "list",
+      "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     }
   ]
 }

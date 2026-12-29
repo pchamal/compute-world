@@ -120,7 +120,7 @@
       "id": "gcp-accel",
       "name": "Google Cloud accelerator-optimized",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized",
-      "note": "List page fetched 2026-08-18."
+      "note": "List page fetched 2026-12-29."
     },
     {
       "id": "tw-mi300x",
@@ -272,7 +272,7 @@
           "venue": "GCP",
           "term": "1y CUD",
           "usd_per_gpu_hr": 11.12,
-          "as_of": "2026-08-31",
+          "as_of": "2026-12-29",
           "source_id": "gcp-accel",
           "note": "On-demand N/A on the fetched list."
         },
@@ -926,7 +926,7 @@
           "venue": "GCP",
           "term": "on-demand",
           "usd_per_gpu_hr": 11.06,
-          "as_of": "2026-08-31",
+          "as_of": "2026-12-29",
           "source_id": "gcp-accel"
         },
         {
@@ -1602,13 +1602,12 @@
           "note": "Not on-demand."
         },
         {
-          "venue": "GCP / Azure",
+          "venue": "GCP",
           "term": "on-demand",
           "usd_per_gpu_hr": 10.6,
-          "approx": true,
-          "as_of": "2026-08-31",
+          "as_of": "2026-12-29",
           "source_id": "gcp-accel",
-          "note": "Sourced as ~$10.60 OD across GCP/Azure. Not a precise single SKU print."
+          "note": "a3-ultragpu-8g $84.81/hr on-demand / 8 GPUs."
         },
         {
           "venue": "SemiAnalysis",
@@ -2122,7 +2121,7 @@
           "venue": "GCP",
           "term": "on-demand",
           "usd_per_gpu_hr": 5.07,
-          "as_of": "2026-08-31",
+          "as_of": "2026-12-29",
           "source_id": "gcp-accel"
         }
       ],
