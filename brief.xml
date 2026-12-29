@@ -2,111 +2,111 @@
 <rss version="2.0"><channel>
   <title>The daily tape · compute.world</title>
   <link>https://compute.world/brief</link>
-  <description>President Donald Trump said in a December 27 Truth Social post that he is not going to sign the Export Controls Modernization Act of 2026 (S.6088) because it is not necessary and does serious damage to the US relationship with China, reversing his December 24 statement to NBC News that he would sign it, while adding that he will allow the legislation to move forward. NBC News reported the bill was transmitted to Trump on December 21, so it becomes law automatically if he neither signs nor vetoes it by January 1, 2027. China&#x27;s Foreign Ministry spokeswoman Mao Ning said on December 28 that Beijing urges the US not to push ahead with implementing the bill or China will take resolute countermeasures, and Asian chip stocks fell, with SMIC down 5.6%, Samsung Electronics down 2.7% and SK hynix down 2.4%. In Singapore, Megaspeed International was charged on December 28 with conspiring to illegally transfer 576 Nvidia H800 servers worth about US$161.84 million, and the case was adjourned to February 22, 2027. On hardware, SK hynix said on December 27 it has started mass production of 8-High 32GB HBM4E ahead of a planned first quarter 2027 start, while Bloomberg reported on December 25 that SoftBank paused the SB Energy IPO that had hoped to raise $5 billion to $7 billion to help fund OpenAI&#x27;s Ohio campus. Tape: 70 confirms, 0 ticks, 0 NEW; sixteenth straight flat session.</description>
+  <description>Three cost resets land on the same day. From January 1, large Dominion Energy Virginia customers, most of them data centers, pay minimum charges on reserved capacity: a 100 MW reservation is generally billed on at least 85 MW for transmission and distribution and 60 MW for generation, after the Supreme Court of Virginia upheld the GS-5 rate class on December 23, The Center Square reported. New GS-5 customers commit for 14 years, and existing ones have until Thursday for a penalty-free cut before reductions generally need three years&#x27; notice; the court&#x27;s opinion notes Dominion had signed agreements with data centers requesting more than 40 GW by July 2025. The same day S.6088 is set to become law without Trump&#x27;s signature, starting its clocks for cloud-access and chipmaking equipment rules. Upstream, Taiwan&#x27;s Economic Daily News reported on December 29 that TSMC has settled on 5% to 10% advanced-node price increases for 2027, varying by node and volume; TSMC declined to discuss specific prices. Tape: 70 confirms, 0 ticks, 0 NEW; seventeenth straight flat session.</description>
   <language>en</language>
   <item>
-    <title>Compute brief - 28 December 2026</title>
+    <title>Compute brief - 29 December 2026</title>
     <link>https://compute.world/brief</link>
-    <guid isPermaLink="true">https://compute.world/brief#2026-12-28</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>President Donald Trump said in a December 27 Truth Social post that he is not going to sign the Export Controls Modernization Act of 2026 (S.6088) because it is not necessary and does serious damage to the US relationship with China, reversing his December 24 statement to NBC News that he would sign it, while adding that he will allow the legislation to move forward. NBC News reported the bill was transmitted to Trump on December 21, so it becomes law automatically if he neither signs nor vetoes it by January 1, 2027. China&#x27;s Foreign Ministry spokeswoman Mao Ning said on December 28 that Beijing urges the US not to push ahead with implementing the bill or China will take resolute countermeasures, and Asian chip stocks fell, with SMIC down 5.6%, Samsung Electronics down 2.7% and SK hynix down 2.4%. In Singapore, Megaspeed International was charged on December 28 with conspiring to illegally transfer 576 Nvidia H800 servers worth about US$161.84 million, and the case was adjourned to February 22, 2027. On hardware, SK hynix said on December 27 it has started mass production of 8-High 32GB HBM4E ahead of a planned first quarter 2027 start, while Bloomberg reported on December 25 that SoftBank paused the SB Energy IPO that had hoped to raise $5 billion to $7 billion to help fund OpenAI&#x27;s Ohio campus. Tape: 70 confirms, 0 ticks, 0 NEW; sixteenth straight flat session. Countries: United States: Trump says on December 27 he will not sign S.6088 but will let it become law without his signature; the bill becomes law automatically on January 1, 2027 if he neither signs nor vetoes it (Wire, 27 Dec). China: Foreign Ministry spokeswoman Mao Ning urges the US on December 28 not to implement S.6088, otherwise China will take resolute countermeasures, without specifying them (Wire, 28 Dec). Singapore: Megaspeed International is charged on December 28 with conspiring to illegally transfer 576 Nvidia H800 servers worth about US$161.84 million; next hearing February 22, 2027 (Wire, 28 Dec). South Korea: SK hynix starts mass production of 8-High 32GB HBM4E on December 27, pulled forward from around the first quarter of 2027, with volumes reportedly destined for Nvidia Rubin Ultra (Wire, 27 Dec). Japan: SoftBank pauses the SB Energy IPO that targeted $5 billion to $7 billion for OpenAI&#x27;s Ohio campus, Bloomberg reported December 25, with Malaysia cited as a backup capacity option (Wire, 25 Dec).</description>
+    <guid isPermaLink="true">https://compute.world/brief#2026-12-29</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Three cost resets land on the same day. From January 1, large Dominion Energy Virginia customers, most of them data centers, pay minimum charges on reserved capacity: a 100 MW reservation is generally billed on at least 85 MW for transmission and distribution and 60 MW for generation, after the Supreme Court of Virginia upheld the GS-5 rate class on December 23, The Center Square reported. New GS-5 customers commit for 14 years, and existing ones have until Thursday for a penalty-free cut before reductions generally need three years&#x27; notice; the court&#x27;s opinion notes Dominion had signed agreements with data centers requesting more than 40 GW by July 2025. The same day S.6088 is set to become law without Trump&#x27;s signature, starting its clocks for cloud-access and chipmaking equipment rules. Upstream, Taiwan&#x27;s Economic Daily News reported on December 29 that TSMC has settled on 5% to 10% advanced-node price increases for 2027, varying by node and volume; TSMC declined to discuss specific prices. Tape: 70 confirms, 0 ticks, 0 NEW; seventeenth straight flat session. Countries: United States: Dominion GS-5 minimum demand charges for Virginia data centers start January 1 after the Supreme Court of Virginia upheld the rate class on December 23; a 100 MW reservation is generally billed on at least 85 MW for delivery and 60 MW for generation (Wire, 28 Dec). Taiwan: Economic Daily News reports TSMC set 5% to 10% advanced-node price increases for 2027, varying by node and order volume; TSMC declined to discuss specific prices (Wire, 29 Dec, single-source). United States: Anchor Twin Sisters files for an eight-building, 4.5 million square foot, $687 million data center campus in Hockley, Harris County, Texas, with completion targeted for April 2029 (Wire, 28 Dec). China: Foreign Ministry spokeswoman Mao Ning urged the US on December 28 not to implement S.6088, otherwise China will take resolute countermeasures, without specifying them (Wire, 28 Dec). Singapore: Megaspeed International was charged on December 28 over 576 Nvidia H800 servers worth about US$161.84 million; next hearing February 22, 2027 (Wire, 28 Dec).</description>
   </item>
   <item>
     <title>H100 SXM · $4.59 on-demand</title>
     <link>https://compute.world/brief#lambda-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/lambda-h100-od</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 SXM: display $4.59 on-demand at Lambda as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/lambda-h100-od</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 SXM: display $4.59 on-demand at Lambda as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>B200 SXM6 · $7.69 on-demand</title>
     <link>https://compute.world/brief#lambda-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/lambda-b200-od</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/lambda-b200-od</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>B300 SXM6 · $9.50 on-demand</title>
     <link>https://compute.world/brief#lambda-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/lambda-b300-od</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/lambda-b300-od</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>H100 HGX · $8.07 on-demand</title>
     <link>https://compute.world/brief#coreweave-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/coreweave-h100-od</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 28 Dec 2026. Confirm vs 25 Dec print; node $64.56</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/coreweave-h100-od</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 29 Dec 2026. Confirm vs 28 Dec print; node $64.56</description>
   </item>
   <item>
     <title>B200 HGX · $14.38 on-demand</title>
     <link>https://compute.world/brief#coreweave-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/coreweave-b200-od</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 28 Dec 2026. Confirm vs 25 Dec print; node $115.04</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/coreweave-b200-od</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 29 Dec 2026. Confirm vs 28 Dec print; node $115.04</description>
   </item>
   <item>
     <title>H100 HGX · $4.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/crusoe-h100-od</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/crusoe-h100-od</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>H200 HGX · $5.40 on-demand</title>
     <link>https://compute.world/brief#crusoe-h200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/crusoe-h200-od</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/crusoe-h200-od</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>B200 HGX · $8.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/crusoe-b200-od</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/crusoe-b200-od</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $9.90 on-demand</title>
     <link>https://compute.world/brief#crusoe-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/crusoe-b300-od</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/crusoe-b300-od</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $6.17 spot</title>
     <link>https://compute.world/brief#do-b300-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/do-b300-spot</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/do-b300-spot</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>MI355X · $4.50 spot</title>
     <link>https://compute.world/brief#do-mi355x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/do-mi355x-spot</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI355X: display $4.50 spot at DigitalOcean as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/do-mi355x-spot</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI355X: display $4.50 spot at DigitalOcean as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>MI350X · $3.00 spot</title>
     <link>https://compute.world/brief#do-mi350x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/do-mi350x-spot</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI350X: display $3.00 spot at DigitalOcean as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/do-mi350x-spot</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>MI350X: display $3.00 spot at DigitalOcean as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $16.146 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-b300</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/aws-cb-b300</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 28 Dec 2026. Confirm vs 25 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/aws-cb-b300</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 29 Dec 2026. Confirm vs 28 Dec print</description>
   </item>
   <item>
     <title>Vera Rubin NVL72 · $28.93 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-vera-rubin</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-28/aws-cb-vera-rubin</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 28 Dec 2026. Confirm vs 25 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
+    <guid isPermaLink="false">compute.world/brief/2026-12-29/aws-cb-vera-rubin</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 29 Dec 2026. Confirm vs 28 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
   </item>
 </channel></rss>
