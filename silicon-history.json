@@ -448,14 +448,14 @@
       "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-08-18|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-08-18|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-08-18",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
@@ -1672,14 +1672,14 @@
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-08-19|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-08-19|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-08-19",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
@@ -2584,14 +2584,14 @@
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-08-20|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-08-20|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-08-20",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
@@ -3472,14 +3472,14 @@
       "url": "https://cloud.google.com/tpu/pricing"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-08-21|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-08-21|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-08-21",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
@@ -4564,14 +4564,14 @@
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-08-25|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-08-25|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-08-25",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
@@ -5188,14 +5188,14 @@
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-08-26|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-08-26|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-08-26",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
@@ -6064,14 +6064,14 @@
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-08-27|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-08-27|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-08-27",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
@@ -6940,14 +6940,14 @@
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-08-28|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-08-28|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-08-28",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
@@ -7816,14 +7816,14 @@
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-08-31|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-08-31|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-08-31",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
@@ -78760,14 +78760,14 @@
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     },
     {
-      "id": "nvidia-h200-sxm-141gb|GCP / Azure|on-demand|2026-12-29|10.6",
+      "id": "nvidia-h200-sxm-141gb|GCP|on-demand|2026-12-29|10.6",
       "chip": "nvidia-h200-sxm-141gb",
       "date": "2026-12-29",
       "price": 10.6,
       "currency": "USD",
       "unit": "gpu-hr",
       "term": "on-demand",
-      "venue": "GCP / Azure",
+      "venue": "GCP",
       "config": "list",
       "url": "https://cloud.google.com/products/compute/pricing/accelerator-optimized"
     }
