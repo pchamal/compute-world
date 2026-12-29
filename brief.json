@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-28",
-  "title": "Compute brief - 28 December 2026",
-  "description": "Trump reverses course and says he will not sign S.6088 but will let the chip export bill become law without his signature, with January 1 the automatic date; China's foreign ministry again urges the US not to implement it or face resolute countermeasures; Singapore charges Megaspeed over 576 Nvidia H800 servers worth about US$161.84 million and adjourns to February 22, 2027; SK hynix starts 8-High HBM4E mass production early; SoftBank pauses the SB Energy IPO behind OpenAI's Ohio campus. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
-  "og_kicker": "Trump will not sign S.6088, but lets it become law.",
-  "lede": "President Donald Trump said in a December 27 Truth Social post that he is not going to sign the Export Controls Modernization Act of 2026 (S.6088) because it is not necessary and does serious damage to the US relationship with China, reversing his December 24 statement to NBC News that he would sign it, while adding that he will allow the legislation to move forward. NBC News reported the bill was transmitted to Trump on December 21, so it becomes law automatically if he neither signs nor vetoes it by January 1, 2027. China's Foreign Ministry spokeswoman Mao Ning said on December 28 that Beijing urges the US not to push ahead with implementing the bill or China will take resolute countermeasures, and Asian chip stocks fell, with SMIC down 5.6%, Samsung Electronics down 2.7% and SK hynix down 2.4%. In Singapore, Megaspeed International was charged on December 28 with conspiring to illegally transfer 576 Nvidia H800 servers worth about US$161.84 million, and the case was adjourned to February 22, 2027. On hardware, SK hynix said on December 27 it has started mass production of 8-High 32GB HBM4E ahead of a planned first quarter 2027 start, while Bloomberg reported on December 25 that SoftBank paused the SB Energy IPO that had hoped to raise $5 billion to $7 billion to help fund OpenAI's Ohio campus. Tape: 70 confirms, 0 ticks, 0 NEW; sixteenth straight flat session.",
+  "updated": "2026-12-29",
+  "title": "Compute brief - 29 December 2026",
+  "description": "January 1 is when three bills come due: S.6088 becomes law without Trump's signature, Dominion's GS-5 minimum demand charges start for Virginia data centers after the state Supreme Court upheld them, and Micron's 2027 HBM pricing locks in. Taiwan's Economic Daily News reports TSMC has set 5% to 10% advanced-node price rises for 2027; TSMC declined to discuss prices. Fervo declares two more Utah geothermal blocks commercial; a $687 million, eight-building campus is filed in Hockley, Texas. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
+  "og_kicker": "January 1: chip law, Virginia take-or-pay, HBM reset.",
+  "lede": "Three cost resets land on the same day. From January 1, large Dominion Energy Virginia customers, most of them data centers, pay minimum charges on reserved capacity: a 100 MW reservation is generally billed on at least 85 MW for transmission and distribution and 60 MW for generation, after the Supreme Court of Virginia upheld the GS-5 rate class on December 23, The Center Square reported. New GS-5 customers commit for 14 years, and existing ones have until Thursday for a penalty-free cut before reductions generally need three years' notice; the court's opinion notes Dominion had signed agreements with data centers requesting more than 40 GW by July 2025. The same day S.6088 is set to become law without Trump's signature, starting its clocks for cloud-access and chipmaking equipment rules. Upstream, Taiwan's Economic Daily News reported on December 29 that TSMC has settled on 5% to 10% advanced-node price increases for 2027, varying by node and volume; TSMC declined to discuss specific prices. Tape: 70 confirms, 0 ticks, 0 NEW; seventeenth straight flat session.",
   "countries": [
     {
-      "id": "usa-trump-not-sign-s6088",
+      "id": "usa-virginia-gs5",
       "name": "United States",
       "slug": "united-states",
-      "note": "Trump says on December 27 he will not sign S.6088 but will let it become law without his signature; the bill becomes law automatically on January 1, 2027 if he neither signs nor vetoes it (Wire, 27 Dec)."
+      "note": "Dominion GS-5 minimum demand charges for Virginia data centers start January 1 after the Supreme Court of Virginia upheld the rate class on December 23; a 100 MW reservation is generally billed on at least 85 MW for delivery and 60 MW for generation (Wire, 28 Dec)."
+    },
+    {
+      "id": "twn-tsmc-2027-pricing",
+      "name": "Taiwan",
+      "slug": "taiwan",
+      "note": "Economic Daily News reports TSMC set 5% to 10% advanced-node price increases for 2027, varying by node and order volume; TSMC declined to discuss specific prices (Wire, 29 Dec, single-source)."
+    },
+    {
+      "id": "usa-texas-hockley-campus",
+      "name": "United States",
+      "slug": "united-states",
+      "note": "Anchor Twin Sisters files for an eight-building, 4.5 million square foot, $687 million data center campus in Hockley, Harris County, Texas, with completion targeted for April 2029 (Wire, 28 Dec)."
     },
     {
       "id": "chn-mao-ning-countermeasures",
       "name": "China",
       "slug": "china",
-      "note": "Foreign Ministry spokeswoman Mao Ning urges the US on December 28 not to implement S.6088, otherwise China will take resolute countermeasures, without specifying them (Wire, 28 Dec)."
+      "note": "Foreign Ministry spokeswoman Mao Ning urged the US on December 28 not to implement S.6088, otherwise China will take resolute countermeasures, without specifying them (Wire, 28 Dec)."
     },
     {
       "id": "sgp-megaspeed-charged",
       "name": "Singapore",
       "slug": "singapore",
-      "note": "Megaspeed International is charged on December 28 with conspiring to illegally transfer 576 Nvidia H800 servers worth about US$161.84 million; next hearing February 22, 2027 (Wire, 28 Dec)."
-    },
-    {
-      "id": "kor-sk-hynix-hbm4e",
-      "name": "South Korea",
-      "slug": "south-korea",
-      "note": "SK hynix starts mass production of 8-High 32GB HBM4E on December 27, pulled forward from around the first quarter of 2027, with volumes reportedly destined for Nvidia Rubin Ultra (Wire, 27 Dec)."
-    },
-    {
-      "id": "jpn-softbank-sb-energy-ipo",
-      "name": "Japan",
-      "slug": "japan",
-      "note": "SoftBank pauses the SB Energy IPO that targeted $5 billion to $7 billion for OpenAI's Ohio campus, Bloomberg reported December 25, with Malaysia cited as a backup capacity option (Wire, 25 Dec)."
+      "note": "Megaspeed International was charged on December 28 over 576 Nvidia H800 servers worth about US$161.84 million; next hearing February 22, 2027 (Wire, 28 Dec)."
     }
   ],
   "silicon": [
@@ -43,10 +43,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -54,10 +54,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "lambda-b300-od",
@@ -65,10 +65,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 9.5,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 9.5,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -76,10 +76,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print; node $64.56"
+      "note": "Confirm vs 28 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -87,10 +87,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print; node $115.04"
+      "note": "Confirm vs 28 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -98,10 +98,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -109,10 +109,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -120,10 +120,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -131,10 +131,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -142,10 +142,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -153,10 +153,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -164,10 +164,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -175,10 +175,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print"
+      "note": "Confirm vs 28 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -186,32 +186,37 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 25 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 28 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
       "id": "s6088-jan-1",
       "name": "S.6088 becomes law without signature, January 1, 2027",
-      "note": "Trump says he will not sign but will let the bill move forward; watch for any veto, the automatic enactment, and Beijing's countermeasures, which Mao Ning did not specify."
+      "note": "Watch for automatic enactment, the start of the bill's rulemaking clocks, and any Chinese countermeasures, which Beijing has not specified."
+    },
+    {
+      "id": "dominion-gs5-jan-1",
+      "name": "Dominion GS-5 minimum demand charges start, January 1, 2027",
+      "note": "Existing GS-5 customers get one penalty-free reservation cut before Friday; watch for disclosed reductions against the more than 40 GW Dominion had under agreement by July 2025."
     },
     {
       "id": "micron-hbm-reset",
       "name": "1 January 2027 HBM pricing reset",
-      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; SK hynix has now started 8-High HBM4E mass production."
+      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; SK hynix started 8-High HBM4E mass production on December 27."
     },
     {
       "id": "congress-jan-3",
       "name": "119th Congress ends, January 3, 2027",
-      "note": "CBS News noted lawmakers could vote to override a veto on January 3 before the new Congress convenes; Trump has said he will not veto."
+      "note": "CBS News noted lawmakers could vote to override a veto on January 3; Trump has said he will not veto."
     },
     {
       "id": "ces-2027",
       "name": "CES 2027, January 6 to 9, 2027",
-      "note": "TrendForce reports Jensen Huang may discuss Nvidia's proposed AI server leasing model, under which Nvidia would retain ownership of infrastructure used by third-party cloud providers."
+      "note": "TrendForce reports Jensen Huang may discuss Nvidia's proposed AI server leasing model."
     },
     {
       "id": "aeso-byog",
@@ -219,79 +224,59 @@
       "note": "First bring-your-own-generation window under Alberta's 20 MW large data centre threshold."
     },
     {
-      "id": "ny-geis-moratorium",
-      "name": "New York GEIS environmental review and chapter amendments, January 2027",
-      "note": "The Responsible Data Center Development Act extends the 36 MW+ hyperscale moratorium by six months after New York completes its GEIS; chapter amendments are expected when lawmakers return in January."
+      "id": "tsmc-q4-jan",
+      "name": "TSMC fourth-quarter results, January 2027",
+      "note": "First chance for TSMC to address the reported 5% to 10% 2027 advanced-node increases on the record."
     },
     {
       "id": "sb-energy-wetlands",
       "name": "SB Energy Ohio wetlands permit decision, January 29, 2027",
-      "note": "The decision slipped 37 days; SB Energy says the first Ohio phase still opens in 2028 while its IPO is paused."
+      "note": "SB Energy says the first Ohio phase still opens in 2028 while its IPO is paused."
     },
     {
       "id": "megaspeed-feb-22",
       "name": "Megaspeed next hearing, February 22, 2027",
       "note": "Adjourned from December 28 so the defence can study the two charges."
-    },
-    {
-      "id": "china-truce-expiry",
-      "name": "US-China Busan trade truce expiry, 10 July 2027",
-      "note": "Extended to July 10, 2027; Beijing says S.6088 departs from the leaders' consensus and the consultation arrangements."
     }
   ],
   "sources": [
     {
-      "name": "NBC News: In a reversal, Trump says he will not sign export control bill but will allow it to become law, 27 Dec 2026",
-      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
-      "note": "Lead and Wire: December 27 Truth Social post, transmitted December 21, sign or veto by January 1."
+      "name": "The Center Square: Virginia data centers face new power charges Friday, 28 Dec 2026",
+      "url": "https://www.thecentersquare.com/virginia/article_ec0ff3bb-fcdb-469c-acf4-98e60057f0a7.html",
+      "note": "Lead and Wire: GS-5 85 MW / 60 MW minimums on a 100 MW reservation, Supreme Court of Virginia ruling, 14-year commitments, 139 customers, 40 GW."
     },
     {
-      "name": "CBS News: Trump says he won't sign chip export control bill, but will allow it to move forward, 27 Dec 2026",
-      "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
-      "note": "Lead: farm purchase pledge described as dead, override vote possible January 3."
+      "name": "Grid Innovation Daily Brief, 29 Dec 2026",
+      "url": "https://www.gridinnovationhub.com/p/grid-innovation-daily-brief-tuesday-december-29-2026",
+      "note": "Lead: Supreme Court of Virginia upheld GS-5 on December 23; Fervo GeoBlocks 2 and 3."
     },
     {
-      "name": "CNBC: Trump says he will let export control bill become law without his signature, 27 Dec 2026",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "note": "Lead: bill provisions on location verification, penalties, Blackwell ban."
+      "name": "SemiMedia: TSMC reportedly plans 5 to 10% advanced-node hikes in 2027, 29 Dec 2026",
+      "url": "https://www.semimedia.cc/tsmc-reportedly-plans-5-10-advanced-node-hikes-in-2027/",
+      "note": "Lead and Wire: Economic Daily News report, TSMC declined to discuss specific prices."
     },
     {
-      "name": "Lianhe Zaobao: China's foreign ministry urges US to stop politicising economic, trade and technology issues, 28 Dec 2026",
-      "url": "https://www.zaobao.com.sg/en/news/china/chinas-foreign-ministry-urges-us-stop-politicising-economic-trade-and-technology-issues",
-      "note": "Signal and Wire: Mao Ning December 28 briefing, resolute countermeasures."
+      "name": "Alpha Economy: TSMC 2027 advanced-node price increase report, 29 Dec 2026",
+      "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=205929",
+      "note": "Wire: relays Economic Daily News; TSMC no comment on pricing."
     },
     {
-      "name": "Fortune via Yahoo Finance: Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature, 28 Dec 2026",
-      "url": "https://finance.yahoo.com/technology/articles/asian-chip-stocks-slide-trump-094832999.html",
-      "note": "Signal: SMIC -5.6%, SK hynix -2.4%, Samsung -2.7%, KOSPI -2%, Nikkei -0.5%; Taiwan foreign ministry response."
+      "name": "The Real Deal: $687M data center project planned in Harris County, 28 Dec 2026",
+      "url": "https://therealdeal.com/texas/2026/12/28/687m-data-center-project-planned-in-harris-count/",
+      "note": "Wire: Anchor Twin Sisters, eight buildings, 4.5 million sq ft, TDLR filings."
     },
     {
-      "name": "The Business Times: Megaspeed charged with conspiring to illegally transfer Nvidia-chip servers, 28 Dec 2026",
-      "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers",
-      "note": "Signal and Wire: 512 Dell and 64 Asus H800 servers, US$161.84 million, adjourned to February 22, 2027."
+      "name": "Fervo Energy: commercial operation of GeoBlocks 2 and 3, 28 Dec 2026",
+      "url": "https://fervoenergy.com/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule/",
+      "note": "Signal: COD December 23, PPA revenue from January 1, 400 MW more under construction for 2028, $11.9 billion contracted."
     },
     {
-      "name": "SK hynix Newsroom: SK hynix Completes Development and Begins Mass Production of HBM4E, 27 Dec 2026",
-      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
-      "note": "Signal and Wire: 8-High 32GB HBM4E, over 16Gbps per pin, over 20% better power efficiency than HBM4."
+      "name": "Business Insider: Nvidia reshuffles chip-testing team as GPU designs get more complex, Dec 2026",
+      "url": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
+      "note": "Signal: Liang Xue's role expanded."
     },
     {
-      "name": "Seoul Economic Daily: SK hynix Starts World's First HBM4E Mass Production, Beginning With 8-Layer, 27 Dec 2026",
-      "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-8-layer-first",
-      "note": "Signal: pulled forward from around Q1 2027, volumes known to be destined for Rubin Ultra."
-    },
-    {
-      "name": "The Next Web (Bloomberg): SoftBank pauses IPO of its $500bn data centre builder, 25 Dec 2026",
-      "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
-      "note": "Signal and Wire: $5bn to $7bn IPO paused, $176bn contracted project cost, Malaysia backup, wetlands decision January 29."
-    },
-    {
-      "name": "TrendForce: CES 2027 Preview, 28 Dec 2026",
-      "url": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/",
-      "note": "Watchlist: CES January 6 to 9, possible Nvidia server leasing model discussion."
-    },
-    {
-      "name": "Lambda Cloud pricing (live re-read 28 Dec 2026)",
+      "name": "Lambda Cloud pricing (live re-read 29 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 / B300 $9.50 confirm."
     },
@@ -303,7 +288,7 @@
     {
       "name": "Crusoe Cloud pricing",
       "url": "https://www.crusoe.ai/cloud/pricing",
-      "note": "H100 $4.50, H200 $5.40, B200 $8.50, B300 $9.90 confirm; single On-demand column, no scheduled step-up shown."
+      "note": "H100 $4.50, H200 $5.40, B200 $8.50, B300 $9.90 confirm."
     },
     {
       "name": "DigitalOcean GPU Droplets pricing",

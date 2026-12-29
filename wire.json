@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "id": "usa-virginia-dominion-gs5-minimum-demand-charges-start-jan-1-supreme-court-upholds-2026-12-28",
+      "date": "2026-12-28",
+      "title": "United States: Dominion GS-5 minimum demand charges for Virginia data centers start January 1 after the Supreme Court of Virginia upholds the rate class",
+      "summary": "The Center Square reported on December 28 that from Friday, January 1, large Dominion Energy Virginia customers, most of them data centers, will face minimum charges based on reserved capacity: a site reserving 100 MW is generally billed on at least 85 MW for transmission and distribution and 60 MW for generation. The Supreme Court of Virginia on December 23 upheld the GS-5 billing rules the State Corporation Commission approved in November 2025, rejecting the Retail Energy Advancement League's competition challenge. GS-5 generally covers sites with at least 25 MW of demand; new customers commit for 14 years with exit fees, existing customers get one penalty-free reservation cut before January 1 and then generally need three years' notice. Dominion testified 139 customers met the criteria, and by July 2025 it had signed agreements with data centers requesting more than 40 GW, more than twice its entire system need at the time, per the court's opinion.",
+      "url": "https://www.thecentersquare.com/virginia/article_ec0ff3bb-fcdb-469c-acf4-98e60057f0a7.html",
+      "source": "The Center Square / Supreme Court of Virginia (via Grid Innovation Hub)",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Power",
+        "Tariffs",
+        "Policy"
+      ],
+      "score": 38
+    },
+    {
+      "id": "twn-tsmc-2027-advanced-node-price-hikes-5-10-pct-economic-daily-news-2026-12-29",
+      "date": "2026-12-29",
+      "title": "Taiwan: TSMC reportedly sets 5% to 10% advanced-node price increases for 2027; TSMC declines to discuss specific prices",
+      "summary": "Taiwan's Economic Daily News reported on December 29, citing industry sources, that TSMC has settled on 2027 price increases of 5% to 10% for its advanced processes, varying by node and order volume, SemiMedia and Alpha Economy relayed. SemiMedia adds that earlier reports said HPC orders above original volume commitments could carry a further 10% to 15% charge, that 12nm, 16nm and 28nm could rise by up to 10%, and that demand for 2nm, 3nm and 5nm exceeds capacity at roughly 97% utilization (industry estimate). TSMC declined to discuss specific prices on December 29, saying pricing follows its long-term strategy. Single-source: all coverage traces to the Economic Daily News report; not confirmed by TSMC.",
+      "url": "https://www.semimedia.cc/tsmc-reportedly-plans-5-10-advanced-node-hikes-in-2027/",
+      "source": "Economic Daily News via SemiMedia / Alpha Economy",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "TWN"
+      ],
+      "flags": "🇹🇼",
+      "tags": [
+        "Foundry",
+        "Pricing",
+        "Silicon"
+      ],
+      "score": 32
+    },
+    {
+      "id": "usa-texas-anchor-twin-sisters-hockley-687m-eight-building-data-center-campus-tdlr-2026-12-28",
+      "date": "2026-12-28",
+      "title": "United States: Anchor Twin Sisters files for an eight-building, $687 million data center campus in Hockley, northwest Harris County, Texas",
+      "summary": "The Real Deal reported on December 28, citing the Houston Chronicle and Texas Department of Licensing and Regulation filings, that the Anchor Twin Sisters project in Hockley would comprise eight buildings spanning more than 4.5 million square feet at an initial combined cost of $687 million, with construction set to begin in August and conclude in April 2029. Power capacity and tenant were not disclosed. The filing lands as Houston council member Mario Castillo proposes a High-Impact Computing Facilities Ordinance requiring acoustic studies, water resource plans and limits on backup generator testing for large data centers.",
+      "url": "https://therealdeal.com/texas/2026/12/28/687m-data-center-project-planned-in-harris-count/",
+      "source": "The Real Deal / Houston Chronicle / TDLR filings",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Data centers",
+        "Campus",
+        "Permitting"
+      ],
+      "score": 28
+    },
+    {
       "id": "usa-china-trump-will-not-sign-s6088-allows-law-without-signature-jan-1-2026-12-27",
       "date": "2026-12-27",
       "title": "United States and China: Trump reverses course and says he will not sign S.6088 but will let the chip export bill become law without his signature",
@@ -8174,6 +8234,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-28",
-  "note": "Wire refresh 2026-12-28: added usa-china-trump-will-not-sign-s6088-allows-law-without-signature-jan-1-2026-12-27, chn-foreign-ministry-mao-ning-urges-us-not-implement-s6088-resolute-countermeasures-2026-12-28, sgp-megaspeed-charged-conspiring-transfer-576-nvidia-h800-servers-161-84m-adjourned-feb-22-2027-2026-12-28, kor-sk-hynix-hbm4e-8-high-32gb-mass-production-pulled-forward-nvidia-rubin-ultra-2026-12-27, usa-jpn-softbank-pauses-sb-energy-ipo-5bn-7bn-ohio-openai-campus-malaysia-backup-2026-12-25. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-29",
+  "note": "Wire refresh 2026-12-29: added usa-virginia-dominion-gs5-minimum-demand-charges-start-jan-1-supreme-court-upholds-2026-12-28, twn-tsmc-2027-advanced-node-price-hikes-5-10-pct-economic-daily-news-2026-12-29, usa-texas-anchor-twin-sisters-hockley-687m-eight-building-data-center-campus-tdlr-2026-12-28. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }
