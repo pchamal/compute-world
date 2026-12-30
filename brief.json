@@ -1,39 +1,51 @@
 {
-  "updated": "2026-12-29",
-  "title": "Compute brief - 29 December 2026",
-  "description": "January 1 is when three bills come due: S.6088 becomes law without Trump's signature, Dominion's GS-5 minimum demand charges start for Virginia data centers after the state Supreme Court upheld them, and Micron's 2027 HBM pricing locks in. Taiwan's Economic Daily News reports TSMC has set 5% to 10% advanced-node price rises for 2027; TSMC declined to discuss prices. Fervo declares two more Utah geothermal blocks commercial; a $687 million, eight-building campus is filed in Hockley, Texas. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
-  "og_kicker": "January 1: chip law, Virginia take-or-pay, HBM reset.",
-  "lede": "Three cost resets land on the same day. From January 1, large Dominion Energy Virginia customers, most of them data centers, pay minimum charges on reserved capacity: a 100 MW reservation is generally billed on at least 85 MW for transmission and distribution and 60 MW for generation, after the Supreme Court of Virginia upheld the GS-5 rate class on December 23, The Center Square reported. New GS-5 customers commit for 14 years, and existing ones have until Thursday for a penalty-free cut before reductions generally need three years' notice; the court's opinion notes Dominion had signed agreements with data centers requesting more than 40 GW by July 2025. The same day S.6088 is set to become law without Trump's signature, starting its clocks for cloud-access and chipmaking equipment rules. Upstream, Taiwan's Economic Daily News reported on December 29 that TSMC has settled on 5% to 10% advanced-node price increases for 2027, varying by node and volume; TSMC declined to discuss specific prices. Tape: 70 confirms, 0 ticks, 0 NEW; seventeenth straight flat session.",
+  "updated": "2026-12-30",
+  "title": "Compute brief - 30 December 2026",
+  "description": "NRG signs a 15-year power deal with an unnamed hyperscaler for a 1.2 GW, $3.2 billion gas plant in Texas. The Information reports Broadcom will lend Oracle up to $15.7 billion for OpenAI's custom chips, and Bloomberg reports Italy will not bid for an EU AI gigafactory. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
+  "og_kicker": "Texas gets dedicated gas power; Italy reportedly drops its EU AI bid.",
+  "lede": "New capacity is being committed where power and financing are secured. NRG Energy announced on December 30 a 15-year power purchase agreement with an unnamed global cloud and AI hyperscaler, backed by a planned 1.2 GW, $3.2 billion natural gas plant near Donie, Texas; the first unit is expected in late 2029. In the US, The Information reports Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom Jalapeno chips. Europe lost a prospective site: Bloomberg reports Italy will not bid for an EU AI gigafactory because the group behind the bid doubts customer demand. Tape: 70 confirms, 0 ticks, 0 NEW; eighteenth straight flat session. AWS has scheduled a P6-B200 Capacity Blocks increase to $15.629 per accelerator-hour from January 7, 2027, in all available regions except Mumbai and Hyderabad.",
   "countries": [
     {
-      "id": "usa-virginia-gs5",
+      "id": "usa-texas-nrg-donie",
       "name": "United States",
       "slug": "united-states",
-      "note": "Dominion GS-5 minimum demand charges for Virginia data centers start January 1 after the Supreme Court of Virginia upheld the rate class on December 23; a 100 MW reservation is generally billed on at least 85 MW for delivery and 60 MW for generation (Wire, 28 Dec)."
+      "note": "NRG signs a 15-year power deal to serve about 1 GW of hyperscaler data center load with a 1.2 GW, $3.2 billion gas plant near Donie, Texas; first unit expected late 2029 (Wire, 30 Dec)."
     },
     {
-      "id": "twn-tsmc-2027-pricing",
+      "id": "usa-oracle-broadcom-financing",
+      "name": "United States",
+      "slug": "united-states",
+      "note": "The Information reports Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom Jalapeno chips (Wire, 29 Dec, single-source)."
+    },
+    {
+      "id": "ita-eu-gigafactory-dropped",
+      "name": "Italy",
+      "slug": "italy",
+      "note": "Bloomberg reports Italy will not bid for an EU AI gigafactory over doubts about customer demand; no official announcement yet (Wire, 29 Dec, single-source)."
+    },
+    {
+      "id": "twn-google-tpu-foundry",
       "name": "Taiwan",
       "slug": "taiwan",
-      "note": "Economic Daily News reports TSMC set 5% to 10% advanced-node price increases for 2027, varying by node and order volume; TSMC declined to discuss specific prices (Wire, 29 Dec, single-source)."
+      "note": "Reuters reports Google expects its 2027 production at contract chipmakers such as TSMC to roughly match Nvidia's (Wire, 29 Dec, single-source)."
     },
     {
-      "id": "usa-texas-hockley-campus",
-      "name": "United States",
-      "slug": "united-states",
-      "note": "Anchor Twin Sisters files for an eight-building, 4.5 million square foot, $687 million data center campus in Hockley, Harris County, Texas, with completion targeted for April 2029 (Wire, 28 Dec)."
-    },
-    {
-      "id": "chn-mao-ning-countermeasures",
+      "id": "chn-memory-server-procurement",
       "name": "China",
       "slug": "china",
-      "note": "Foreign Ministry spokeswoman Mao Ning urged the US on December 28 not to implement S.6088, otherwise China will take resolute countermeasures, without specifying them (Wire, 28 Dec)."
+      "note": "TrendForce says Chinese cloud providers and overseas neoclouds significantly scaled back server procurement after tighter US export controls (Wire, 29 Dec)."
     },
     {
-      "id": "sgp-megaspeed-charged",
-      "name": "Singapore",
-      "slug": "singapore",
-      "note": "Megaspeed International was charged on December 28 over 576 Nvidia H800 servers worth about US$161.84 million; next hearing February 22, 2027 (Wire, 28 Dec)."
+      "id": "chn-moore-threads-s6000",
+      "name": "China",
+      "slug": "china",
+      "note": "Moore Threads unveils the MTT S6000 and T1000 AI GPUs and the C256 super-node in Beijing (Wire, 29 Dec)."
+    },
+    {
+      "id": "ind-ltn-compute-nvidia",
+      "name": "India",
+      "slug": "india",
+      "note": "L&T's Vyoma.AI launches LTN Compute with Nvidia as a founding investor and plans a gigawatt-scale AI factory (Wire, 28 Dec)."
     }
   ],
   "silicon": [
@@ -43,10 +55,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -54,10 +66,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "lambda-b300-od",
@@ -65,10 +77,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 9.5,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 9.5,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -76,10 +88,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print; node $64.56"
+      "note": "Confirm vs 29 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -87,10 +99,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print; node $115.04"
+      "note": "Confirm vs 29 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -98,10 +110,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -109,10 +121,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -120,10 +132,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -131,10 +143,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -142,10 +154,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -153,10 +165,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -164,10 +176,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -175,10 +187,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print"
+      "note": "Confirm vs 29 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -186,13 +198,18 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 28 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 29 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
+    {
+      "id": "eu-gigafactory-dec-30",
+      "name": "EU AI gigafactory bids for the largest sites, December 30, 2026",
+      "note": "Deadline is 5pm in Brussels; watch for official word on Italy and for bids from Germany and the Nordic countries. Bids for smaller sites close February 4, 2027."
+    },
     {
       "id": "s6088-jan-1",
       "name": "S.6088 becomes law without signature, January 1, 2027",
@@ -224,6 +241,11 @@
       "note": "First bring-your-own-generation window under Alberta's 20 MW large data centre threshold."
     },
     {
+      "id": "aws-b200-cb-jan-7",
+      "name": "AWS P6-B200 Capacity Blocks price change, January 7, 2027",
+      "note": "AWS lists a scheduled rate of $15.629 per accelerator-hour in all available regions except Mumbai and Hyderabad; the current standard rate is $14.208. Record only when the new rate is live."
+    },
+    {
       "id": "tsmc-q4-jan",
       "name": "TSMC fourth-quarter results, January 2027",
       "note": "First chance for TSMC to address the reported 5% to 10% 2027 advanced-node increases on the record."
@@ -237,46 +259,56 @@
       "id": "megaspeed-feb-22",
       "name": "Megaspeed next hearing, February 22, 2027",
       "note": "Adjourned from December 28 so the defence can study the two charges."
+    },
+    {
+      "id": "nrg-donie-community-jan",
+      "name": "NRG Donie community details, January 2027",
+      "note": "NRG and its unnamed customer expect to announce community details; the additional 2.4 GW under discussion is not a signed commitment."
     }
   ],
   "sources": [
     {
-      "name": "The Center Square: Virginia data centers face new power charges Friday, 28 Dec 2026",
-      "url": "https://www.thecentersquare.com/virginia/article_ec0ff3bb-fcdb-469c-acf4-98e60057f0a7.html",
-      "note": "Lead and Wire: GS-5 85 MW / 60 MW minimums on a 100 MW reservation, Supreme Court of Virginia ruling, 14-year commitments, 139 customers, 40 GW."
+      "name": "NRG Energy: power purchase agreement and 1.2 GW natural gas generation in Texas, 30 Dec 2026",
+      "url": "https://www.businesswire.com/news/home/20261229666816/en/NRG-Announces-Power-Purchase-Agreement-and-Development-of-1.2-GW-of-New-Natural-Gas-Generation-in-Texas",
+      "note": "Lead and Wire: NRG signs 15-year power deal with an unnamed hyperscaler for a 1.2 GW, $3.2 billion gas plant in Texas."
     },
     {
-      "name": "Grid Innovation Daily Brief, 29 Dec 2026",
-      "url": "https://www.gridinnovationhub.com/p/grid-innovation-daily-brief-tuesday-december-29-2026",
-      "note": "Lead: Supreme Court of Virginia upheld GS-5 on December 23; Fervo GeoBlocks 2 and 3."
+      "name": "The Next Web: Broadcom to lend Oracle $15.7B for OpenAI's chips, 30 Dec 2026",
+      "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+      "note": "Lead and Wire: The Information reports Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom AI chips."
     },
     {
-      "name": "SemiMedia: TSMC reportedly plans 5 to 10% advanced-node hikes in 2027, 29 Dec 2026",
-      "url": "https://www.semimedia.cc/tsmc-reportedly-plans-5-10-advanced-node-hikes-in-2027/",
-      "note": "Lead and Wire: Economic Daily News report, TSMC declined to discuss specific prices."
+      "name": "The Next Web: Italy won't bid for an EU AI gigafactory, 29 Dec 2026",
+      "url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped",
+      "note": "Lead and Wire: Government, Telecom Italia and Leonardo group reportedly will not bid for an EU AI gigafactory over demand concerns."
     },
     {
-      "name": "Alpha Economy: TSMC 2027 advanced-node price increase report, 29 Dec 2026",
-      "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=205929",
-      "note": "Wire: relays Economic Daily News; TSMC no comment on pricing."
+      "name": "Reuters: Nvidia's grip on AI market loosens, 29 Dec 2026",
+      "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+      "note": "Wire: Reuters reports Google expects its 2027 contract chip production to roughly match Nvidia's."
     },
     {
-      "name": "The Real Deal: $687M data center project planned in Harris County, 28 Dec 2026",
-      "url": "https://therealdeal.com/texas/2026/12/28/687m-data-center-project-planned-in-harris-count/",
-      "note": "Wire: Anchor Twin Sisters, eight buildings, 4.5 million sq ft, TDLR filings."
+      "name": "TrendForce: DRAM and NAND contract price outlook for 1Q27, 29 Dec 2026",
+      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "note": "Wire: TrendForce says Chinese clouds and overseas neoclouds cut server procurement after US export curbs; memory shifts to North America."
     },
     {
-      "name": "Fervo Energy: commercial operation of GeoBlocks 2 and 3, 28 Dec 2026",
-      "url": "https://fervoenergy.com/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule/",
-      "note": "Signal: COD December 23, PPA revenue from January 1, 400 MW more under construction for 2028, $11.9 billion contracted."
+      "name": "The Hindu: L&T and NVIDIA join hands to build gigawatt-scale AI factory in India, 28 Dec 2026",
+      "url": "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece",
+      "note": "Wire: L&T's Vyoma.AI launches LTN Compute platform with Nvidia as founding investor, planning a gigawatt-scale AI factory."
     },
     {
-      "name": "Business Insider: Nvidia reshuffles chip-testing team as GPU designs get more complex, Dec 2026",
-      "url": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
-      "note": "Signal: Liang Xue's role expanded."
+      "name": "Global Times: Moore Threads unveils new AI chips and super-node system, 29 Dec 2026",
+      "url": "https://www.globaltimes.cn/page/202612/1377140.shtml",
+      "note": "Wire: Moore Threads unveils MTT S6000 and T1000 AI GPUs and C256 super-node ahead of tighter US chip rules."
     },
     {
-      "name": "Lambda Cloud pricing (live re-read 29 Dec 2026)",
+      "name": "Munters: record orders for data center equipment worth about SEK 4.7 billion, 28 Dec 2026",
+      "url": "https://news.cision.com/munters-group-ab/r/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4-7,c4441356",
+      "note": "Signal: US colocation customer; production in Texas and Virginia; deliveries from Q1 2028 through Q2 2029."
+    },
+    {
+      "name": "Lambda Cloud pricing (live re-read 30 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 / B300 $9.50 confirm."
     },
@@ -303,7 +335,7 @@
     {
       "name": "AWS Capacity Blocks pricing",
       "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-      "note": "P6-B300 and Vera Rubin NVL72 confirm."
+      "note": "P6-B300 and Vera Rubin NVL72 confirm. P6-B200 rate change scheduled for January 7, 2027; not yet recorded as a print."
     }
   ]
 }

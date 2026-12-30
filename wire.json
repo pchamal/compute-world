@@ -1,6 +1,154 @@
 {
   "items": [
     {
+      "id": "usa-texas-nrg-1-2gw-gas-plant-15yr-hyperscaler-ppa-donie-3-2bn-2026-12-30",
+      "date": "2026-12-30",
+      "title": "United States: NRG signs 15-year power deal with an unnamed hyperscaler for a 1.2 GW, $3.2 billion gas plant in Texas",
+      "summary": "NRG Energy announced on December 30 that it signed a power purchase agreement with an unnamed investment-grade global cloud and AI hyperscaler to serve approximately 1 GW of new data center load. NRG plans to develop, own and operate a co-located 1.2 GW natural gas plant near Donie, Texas, at an expected cost of about $3.2 billion, with 200 MW of excess capacity available to the ERCOT grid. The first unit is expected online in late 2029 and full contracted capacity in early 2030. NRG is discussing an additional 2.4 GW of potential projects with the same customer at a separate Texas site. Country conversion: hyperscale load in Texas is converting to committed demand by bringing dedicated onsite generation, with power delivery still about three years away.",
+      "url": "https://www.businesswire.com/news/home/20261229666816/en/NRG-Announces-Power-Purchase-Agreement-and-Development-of-1.2-GW-of-New-Natural-Gas-Generation-in-Texas",
+      "source": "NRG Energy press release via Business Wire, 30 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Power",
+        "Grid",
+        "Hyperscaler",
+        "Build"
+      ],
+      "score": 38
+    },
+    {
+      "id": "usa-oracle-broadcom-15-7bn-loan-openai-jalapeno-chips-information-2026-12-29",
+      "date": "2026-12-29",
+      "title": "United States: The Information reports Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom AI chips",
+      "summary": "The Information reported on December 29, citing two people familiar with the deal, that Broadcom agreed to lend Oracle up to $15.7 billion to purchase OpenAI's custom Jalapeno chips, which Broadcom built with OpenAI; Oracle could own the chips and lease them to OpenAI. Oracle and Broadcom each disclosed a $15.7 billion facility this month without naming the other party; Oracle's terms are a fixed 5.5% interest rate, draws until March 29, 2029, and five-year repayment, and Oracle had drawn nothing by November 30. Caveat: the identification comes from The Information; Semafor reported on December 15 that the lender was Nvidia. Country conversion: US hyperscale and lab capacity is increasingly financed by the chip suppliers themselves.",
+      "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+      "source": "The Information via The Next Web / Reuters",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Capital",
+        "Finance",
+        "Hyperscaler",
+        "Silicon"
+      ],
+      "score": 36
+    },
+    {
+      "id": "ita-italy-reportedly-drops-eu-ai-gigafactory-bid-tim-leonardo-2026-12-29",
+      "date": "2026-12-29",
+      "title": "Italy: Government, Telecom Italia and Leonardo group reportedly will not bid for an EU AI gigafactory over demand concerns",
+      "summary": "Bloomberg reported on December 29 that Italy will not bid to host one of the EU's AI gigafactories, because the group behind the bid, which included the Italian government, Telecom Italia and Leonardo, doubts there would be enough customers to justify the cost. Italy had targeted one of the three largest sites, each requiring at least 100,000 AI chips and eligible for up to 1 billion euros from the EU. Telecom Italia had cancelled a board meeting on the bid on December 28, Reuters reported. Caveat: none of the parties has announced the decision officially; all declined to comment to Bloomberg. Bids for the largest sites are due December 30. Country conversion: customer demand and financing, rather than public subsidy alone, are limiting conversion of announced EU AI capacity.",
+      "url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped",
+      "source": "Bloomberg and Reuters via The Next Web",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "ITA"
+      ],
+      "flags": "🇮🇹",
+      "tags": [
+        "Sovereign",
+        "Stall",
+        "Policy",
+        "Demand"
+      ],
+      "score": 38
+    },
+    {
+      "id": "usa-twn-google-tpu-production-match-nvidia-2027-meta-crux-ai-reuters-2026-12-29",
+      "date": "2026-12-29",
+      "title": "United States and Taiwan: Reuters reports Google expects its 2027 contract chip production to roughly match Nvidia's",
+      "summary": "Reuters reported on December 29 that Google, which is expanding sales of its AI chips beyond its own data centers, expects its production volumes at contract chipmakers such as TSMC to roughly match Nvidia's in 2027, according to two people familiar with its plans. Another person told Reuters that Meta recently agreed to lease most of the 2027 capacity for Google TPU chips held by Crux AI, a Google- and Blackstone-backed joint venture; a December 2 Wire item had reported that Meta neared a lease of about 375 MW. Google and Crux AI declined to comment; Nvidia and Meta did not respond. Caveat: based on anonymous sources; no volumes disclosed. Country conversion: competition for Taiwanese advanced foundry capacity is widening as US customers diversify away from Nvidia.",
+      "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+      "source": "Reuters, 29 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "USA",
+        "TWN"
+      ],
+      "flags": "🇺🇸🇹🇼",
+      "tags": [
+        "Silicon",
+        "Foundry",
+        "Hyperscaler"
+      ],
+      "score": 36
+    },
+    {
+      "id": "chn-usa-trendforce-1q27-memory-prices-chinese-csps-neoclouds-cut-server-procurement-2026-12-29",
+      "date": "2026-12-29",
+      "title": "China and United States: TrendForce says Chinese clouds and overseas neoclouds cut server procurement after US export curbs; memory shifts to North America",
+      "summary": "TrendForce said on December 29 that tighter US Bureau of Industry and Security export controls prompted Chinese cloud providers and overseas neoclouds to significantly scale back server procurement. It expects DRAM suppliers to redirect allocations originally meant for Greater China to North America or hold them in inventory in the first quarter of 2027. TrendForce forecasts conventional DRAM contract prices to rise 3% to 8% quarter on quarter in 1Q27 and overall NAND flash contract prices to fall 3% to 8%, with enterprise SSD prices flat. Caveat: these are analyst forecasts. Country conversion: export controls are already changing where memory and servers are bought, before S.6088 takes effect.",
+      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "source": "TrendForce, 29 Dec 2026",
+      "tier": 1,
+      "corroboration": "Single-source",
+      "countries": [
+        "CHN",
+        "USA"
+      ],
+      "flags": "🇨🇳🇺🇸",
+      "tags": [
+        "Memory",
+        "Export controls",
+        "Supply chain",
+        "Demand"
+      ],
+      "score": 34
+    },
+    {
+      "id": "india-lt-vyoma-ltn-compute-nvidia-founding-investor-gigawatt-ai-factory-2026-12-28",
+      "date": "2026-12-28",
+      "title": "India: L&T's Vyoma.AI launches LTN Compute platform with Nvidia as founding investor, planning a gigawatt-scale AI factory",
+      "summary": "The Hindu reported on December 28 that Vyoma.AI, the digital infrastructure arm of Larsen & Toubro, partnered with Nvidia to launch LTN Compute and establish a gigawatt-scale AI factory in India, with Nvidia as a founding investor. The planned factory will align with Nvidia's DSX platform and serve AI training and inference, and LTN Compute will combine power, infrastructure, cloud, software and managed services. L&T links the initiative to the IndiaAI Mission and India's sovereign AI capabilities. Prior Wire items covered the Chennai groundbreaking and a November B300 order. Caveat: no capacity figure, investment amount, timeline or Nvidia stake was given in The Hindu's report. Country conversion: Nvidia is taking an equity role in India's domestic AI cloud build-out.",
+      "url": "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece",
+      "source": "Larsen & Toubro statement via The Hindu",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "IND",
+        "USA"
+      ],
+      "flags": "🇮🇳🇺🇸",
+      "tags": [
+        "Neocloud",
+        "Sovereign",
+        "Build",
+        "Silicon"
+      ],
+      "score": 32
+    },
+    {
+      "id": "chn-moore-threads-mtt-s6000-t1000-c256-musa-conference-2026-12-29",
+      "date": "2026-12-29",
+      "title": "China: Moore Threads unveils MTT S6000 and T1000 AI GPUs and C256 super-node ahead of tighter US chip rules",
+      "summary": "Moore Threads unveiled a new GPU architecture at its MUSA Developer Conference in Beijing on December 29, including the MTT S6000 for cloud training and inference, the MTT T1000 data center inference GPU, the MTT SGX6000H server and the MTT C256 super-node system, Global Times reported. The company described the launch as supporting China's technological self-reliance. Caveat: performance claims are the company's own, and the report does not give shipping dates or production volumes. Country conversion: Chinese accelerator vendors are expanding domestic alternatives as US restrictions on advanced chips tighten.",
+      "url": "https://www.globaltimes.cn/page/202612/1377140.shtml",
+      "source": "Global Times, citing Moore Threads, 29 Dec 2026",
+      "tier": 2,
+      "corroboration": "Confirmed",
+      "countries": [
+        "CHN"
+      ],
+      "flags": "🇨🇳",
+      "tags": [
+        "Silicon",
+        "Sovereign",
+        "Export controls"
+      ],
+      "score": 28
+    },
+    {
       "id": "usa-virginia-dominion-gs5-minimum-demand-charges-start-jan-1-supreme-court-upholds-2026-12-28",
       "date": "2026-12-28",
       "title": "United States: Dominion GS-5 minimum demand charges for Virginia data centers start January 1 after the Supreme Court of Virginia upholds the rate class",
@@ -8234,6 +8382,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-29",
-  "note": "Wire refresh 2026-12-29: added usa-virginia-dominion-gs5-minimum-demand-charges-start-jan-1-supreme-court-upholds-2026-12-28, twn-tsmc-2027-advanced-node-price-hikes-5-10-pct-economic-daily-news-2026-12-29, usa-texas-anchor-twin-sisters-hockley-687m-eight-building-data-center-campus-tdlr-2026-12-28. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-30",
+  "note": "Wire refresh 2026-12-30: added usa-texas-nrg-1-2gw-gas-plant-15yr-hyperscaler-ppa-donie-3-2bn-2026-12-30, usa-oracle-broadcom-15-7bn-loan-openai-jalapeno-chips-information-2026-12-29, ita-italy-reportedly-drops-eu-ai-gigafactory-bid-tim-leonardo-2026-12-29, usa-twn-google-tpu-production-match-nvidia-2027-meta-crux-ai-reuters-2026-12-29, chn-usa-trendforce-1q27-memory-prices-chinese-csps-neoclouds-cut-server-procurement-2026-12-29, india-lt-vyoma-ltn-compute-nvidia-founding-investor-gigawatt-ai-factory-2026-12-28, chn-moore-threads-mtt-s6000-t1000-c256-musa-conference-2026-12-29. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }
