@@ -14,6 +14,7 @@ from datetime import datetime as _dt
 from urllib.parse import quote
 
 from gdc_data import GDC_GW
+from tape_print import refresh_availability
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -464,7 +465,7 @@ def chips_payload(silicon, history_points):
             },
             "first": first_print(c, history_points),
             "spark": spark_pts(c),
-            "avail": c.get("availability") or "",
+            "avail": refresh_availability(c, history_points),
             "scar": c.get("scarcity_label") or c.get("scarcity") or "",
             "cannot": c.get("cannot_show") or [],
         })

@@ -1075,6 +1075,91 @@ def apply_history_confirms(silicon, history):
     return stamped_box[0]
 
 
+_MONTHS_SHORT = ("Jan", "Feb", "Mar", "Apr", "May", "Jun",
+                 "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+# Price tokens like $3.99 contain periods, so a sentence ends only at ". " + capital.
+_HEADLINE_SENT = re.compile(r"Today's headline is (?:(?!\.\s+[A-Z]).)*\.")
+_LAMBDA_PATH_SENT = re.compile(r"Sourced Lambda path: (?:(?!\.\s+[A-Z]).)*\.")
+
+
+def _short_day(iso):
+    d = parse_date(iso)
+    if not d:
+        return ""
+    return f"{d.day} {_MONTHS_SHORT[d.month - 1]} {d.year}"
+
+
+def _usd_label(px):
+    return f"${float(px):.2f}"
+
+
+def headline_availability_sentence(chip):
+    """Buy-now headline clause, taken from the same display print the page leads with."""
+    disp = chip.get("display") or {}
+    px = disp.get("usd_per_gpu_hr")
+    if not isinstance(px, (int, float)):
+        return None
+    label = (disp.get("label") or "").strip()
+    if not label:
+        venue = (disp.get("venue") or "").strip()
+        term = (disp.get("term") or "").strip()
+        label = " ".join(x for x in (venue, term) if x)
+    if not label:
+        return None
+    cfg = (disp.get("config") or "").lower().replace("×", "x")
+    cfg_bit = " (8×)" if cfg.startswith("8x") else ""
+    return f"Today's headline is {label} {_usd_label(px)}{cfg_bit}."
+
+
+def lambda_od_path_sentence(chip_id, points):
+    """First dated Lambda on-demand print of each new dollar, from history only."""
+    rows = []
+    for p in points or []:
+        if p.get("chip") != chip_id:
+            continue
+        if (p.get("venue") or "") != "Lambda":
+            continue
+        if "on-demand" not in (p.get("term") or "").lower():
+            continue
+        if p.get("price") is None:
+            continue
+        day = str(p.get("date") or p.get("as_of") or "")
+        if len(day) != 10:
+            continue
+        rows.append((day, p.get("price")))
+    rows.sort(key=lambda r: r[0])
+    steps = []
+    prev = object()
+    for day, px in rows:
+        if px != prev:
+            steps.append((day, px))
+            prev = px
+    if not steps:
+        return None
+    bits = [f"{_usd_label(px)} ({_short_day(day)})" for day, px in steps]
+    return "Sourced Lambda path: " + " → ".join(bits) + "."
+
+
+def refresh_availability(chip, points):
+    """Keep frozen availability prose aligned with display and dated Lambda prints.
+
+    Only rewrites sentences that already use the "Today's headline is" or
+    "Sourced Lambda path:" pattern. Other availability copy is left alone.
+    """
+    text = chip.get("availability") or ""
+    if not text:
+        return text
+    if "Today's headline is " in text:
+        sent = headline_availability_sentence(chip)
+        if sent:
+            text = _HEADLINE_SENT.sub(sent, text, count=1)
+    if "Sourced Lambda path:" in text:
+        path = lambda_od_path_sentence(chip.get("id"), points)
+        if path:
+            text = _LAMBDA_PATH_SENT.sub(path, text, count=1)
+    return text
+
+
 def enrich_silicon(silicon, history):
     apply_history_confirms(silicon, history)
     now = parse_date(silicon.get("updated") or history.get("as_of")) or AS_OF
@@ -1085,6 +1170,8 @@ def enrich_silicon(silicon, history):
     for c in silicon.get("chips") or []:
         enrich_chip(c, points, now)
         attach_terms(c, sources)
+        if c.get("availability"):
+            c["availability"] = refresh_availability(c, points)
     silicon["weather"] = weather_items(silicon.get("chips") or [])
     return silicon, history, appended
 
@@ -1354,6 +1441,21 @@ if __name__ == "__main__":
         sys.exit(f"H100 display {h100}")
     if b200.get("usd_per_gpu_hr") != 7.69 or b200.get("as_of") != day:
         sys.exit(f"B200 display {b200}")
+    h100_avail = (by.get("nvidia-h100-sxm-80gb") or {}).get("availability") or ""
+    if "Today's headline is Lambda OD $4.59" not in h100_avail:
+        sys.exit(f"H100 availability headline drifted from display: {h100_avail}")
+    if "$4.59 (6 Nov 2026)" not in h100_avail:
+        sys.exit(f"H100 availability path missing first $4.59 print: {h100_avail}")
+    if "Today's headline is Lambda OD $3.99" in h100_avail:
+        sys.exit(f"H100 availability still cites the old $3.99 headline: {h100_avail}")
+    for chip in silicon.get("chips") or []:
+        avail = chip.get("availability") or ""
+        if "Today's headline is " not in avail:
+            continue
+        disp = chip.get("display") or {}
+        px = disp.get("usd_per_gpu_hr")
+        if isinstance(px, (int, float)) and _usd_label(px) not in avail:
+            sys.exit(f"{chip.get('id')} availability headline disagrees with display {px}: {avail}")
     sa = next(q for q in by["nvidia-h100-sxm-80gb"]["quotes"] if q.get("term") == "1y contract")
     if sa.get("as_of") != "2026-03" or sa.get("usd_per_gpu_hr") != 2.35:
         sys.exit(f"SA 1y must stay March 2026 STALE: {sa}")
