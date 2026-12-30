@@ -415,6 +415,64 @@ class SitemapLastmod(unittest.TestCase):
             self.assertEqual(urls[path]["lastmod"], day, path)
 
 
+class AvailabilityHeadline(unittest.TestCase):
+    def test_h100_availability_matches_display_and_history(self):
+        import json
+        from tape_print import refresh_availability
+
+        with open(os.path.join(ROOT, "silicon.json"), encoding="utf-8") as fh:
+            silicon = json.load(fh)
+        with open(os.path.join(ROOT, "silicon-history.json"), encoding="utf-8") as fh:
+            history = json.load(fh)
+        chip = next(c for c in silicon.get("chips") or [] if c.get("id") == "nvidia-h100-sxm-80gb")
+        disp = chip.get("display") or {}
+        self.assertEqual(disp.get("usd_per_gpu_hr"), 4.59)
+        self.assertEqual(disp.get("venue"), "Lambda")
+        avail = refresh_availability(chip, history.get("points") or [])
+        self.assertIn("Today's headline is Lambda OD $4.59 (8×).", avail)
+        self.assertIn("Sourced Lambda path: $2.99 (12 Aug 2025) → $3.99 (21 May 2026) → $4.59 (6 Nov 2026).", avail)
+        self.assertNotIn("Today's headline is Lambda OD $3.99", avail)
+        self.assertNotIn("still the 18 Aug 2026 list", avail)
+        self.assertNotIn("\u2014", avail)
+
+        stale = dict(chip)
+        stale["availability"] = (
+            "Widely listed as 1x on-demand. Today's headline is Lambda OD $3.99 (8×). "
+            "Sourced Lambda path: $2.99 (12 Aug 2025) → $3.99 (21 May 2026, still the 18 Aug 2026 list)."
+        )
+        fixed = refresh_availability(stale, history.get("points") or [])
+        self.assertIn("Today's headline is Lambda OD $4.59 (8×).", fixed)
+        self.assertIn("$4.59 (6 Nov 2026).", fixed)
+        self.assertNotIn("$3.99 (8×)", fixed)
+
+        with open(os.path.join(ROOT, "silicon", "h100-sxm-80gb", "index.html"), encoding="utf-8") as fh:
+            html = fh.read()
+        self.assertIn("Today's headline is Lambda OD $4.59", html)
+        self.assertIn("$4.59 (6 Nov 2026)", html)
+        self.assertNotIn("Today's headline is Lambda OD $3.99", html)
+
+    def test_headline_pattern_cards_match_display(self):
+        import json
+        from tape_print import refresh_availability
+
+        with open(os.path.join(ROOT, "silicon.json"), encoding="utf-8") as fh:
+            silicon = json.load(fh)
+        with open(os.path.join(ROOT, "silicon-history.json"), encoding="utf-8") as fh:
+            history = json.load(fh)
+        points = history.get("points") or []
+        found = 0
+        for chip in silicon.get("chips") or []:
+            raw = chip.get("availability") or ""
+            if "Today's headline is " not in raw:
+                continue
+            found += 1
+            avail = refresh_availability(chip, points)
+            px = (chip.get("display") or {}).get("usd_per_gpu_hr")
+            self.assertIsInstance(px, (int, float), chip.get("id"))
+            self.assertIn(f"${px:.2f}", avail, chip.get("id"))
+        self.assertGreaterEqual(found, 1)
+
+
 class Trainium2AwsQuote(unittest.TestCase):
     def test_quote_slot_is_stamped_and_page_has_one_aws_row(self):
         import json

@@ -842,7 +842,7 @@
         "text": "DO OD $4.41 · 12m $3.26 · CoreWeave $8.07 · SA 1y $2.35 Mar 2026 STALE · Apr p25–p75 $2.10–$2.70",
         "as_of": "2026-12-30"
       },
-      "availability": "Widely listed as 1x on-demand. Committed H100 clusters remain scarce on the Apr 2026 SemiAnalysis read. Today's headline is Lambda OD $3.99 (8×). DigitalOcean prints OD $4.41 and 12-month reserved $3.26 (effective 1 Aug 2026). SA 1y $2.35 (Mar 2026) is a stale second quote — last public period April 2026. Sourced Lambda path: $2.99 (12 Aug 2025) → $3.99 (21 May 2026, still the 18 Aug 2026 list).",
+      "availability": "Widely listed as 1x on-demand. Committed H100 clusters remain scarce on the Apr 2026 SemiAnalysis read. Today's headline is Lambda OD $4.59 (8×). DigitalOcean prints OD $4.41 and 12-month reserved $3.26 (effective 1 Aug 2026). SA 1y $2.35 (Mar 2026) is a stale second quote, last public period April 2026. Sourced Lambda path: $2.99 (12 Aug 2025) → $3.99 (21 May 2026) → $4.59 (6 Nov 2026).",
       "cannot_show": [
         "$8 as a 2023 1y peak (not on the current public dashboard)",
         "Vast $1.33 as a headline number (single listing, not an SLA)",
