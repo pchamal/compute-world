@@ -1140,11 +1140,150 @@ def lambda_od_path_sentence(chip_id, points):
     return "Sourced Lambda path: " + " → ".join(bits) + "."
 
 
-def refresh_availability(chip, points):
-    """Keep frozen availability prose aligned with display and dated Lambda prints.
+_LIVE_LIST_PAREN = re.compile(
+    r" \(live list re-read \d{4}-\d{2}-\d{2}; was \$[0-9]+(?:\.[0-9]+)? on \d{4}-\d{2}-\d{2}\)"
+)
+def display_path_label(chip):
+    disp = chip.get("display") or {}
+    venue = (disp.get("venue") or "").strip()
+    term = (disp.get("term") or "").strip()
+    if not venue or not term:
+        return None
+    return f"Sourced {venue} {term} path:"
 
-    Only rewrites sentences that already use the "Today's headline is" or
-    "Sourced Lambda path:" pattern. Other availability copy is left alone.
+
+def display_series_steps(chip, points):
+    """First dated display-series print of each new dollar.
+
+    Same-day duplicate history rows keep the first print of that day, which is
+    the first observation recorded for the date. Consecutive identical dollars
+    collapse. Dates and prices come from history only.
+    """
+    disp = chip.get("display") or {}
+    venue = disp.get("venue")
+    term = disp.get("term")
+    if not chip.get("id") or not venue or not term:
+        return []
+    rows = series_for(points, chip.get("id"), venue, term, config_of(disp))
+    by_day = []
+    seen_days = set()
+    for dt, px, _p in rows:
+        day = fmt_date(dt)
+        if not day or day in seen_days:
+            continue
+        seen_days.add(day)
+        by_day.append((day, px))
+    steps = []
+    prev = object()
+    for day, px in by_day:
+        if px != prev:
+            steps.append((day, px))
+            prev = px
+    last_px = disp.get("usd_per_gpu_hr")
+    last_day = disp.get("as_of")
+    if (
+        steps
+        and isinstance(last_px, (int, float))
+        and last_day
+        and parse_date(last_day)
+        and not _same_price(steps[-1][1], last_px)
+    ):
+        steps.append((str(last_day), float(last_px)))
+    return steps
+
+
+def display_series_path_sentence(chip, points):
+    """Dated path of the same venue/term/config as the display print."""
+    label = display_path_label(chip)
+    steps = display_series_steps(chip, points)
+    if not label or not steps:
+        return None
+    bits = [f"{_usd_label(px)} ({_short_day(day)})" for day, px in steps]
+    return f"{label} " + " → ".join(bits) + "."
+
+
+def _display_print_sentence(chip, sent):
+    """True when this availability sentence is quoting the current display print."""
+    disp = chip.get("display") or {}
+    venue = (disp.get("venue") or "").strip()
+    fam = term_family(disp.get("term"))
+    if not venue or venue not in sent or fam not in ("spot", "on-demand"):
+        return False
+    if fam == "spot":
+        return "interruptible spot" in sent or "Display is" in sent
+    return "on-demand" in sent or "Today's headline is" in sent
+
+
+def align_display_availability(chip, points, text):
+    """Rewrite current display spot/OD dollars and the dated display path.
+
+    A second-venue quote, such as B300 DigitalOcean spot beside a CoreWeave
+    display, is left alone. Historical dollars in a sourced path stay as prints.
+    """
+    disp = chip.get("display") or {}
+    px = disp.get("usd_per_gpu_hr")
+    venue = (disp.get("venue") or "").strip()
+    fam = term_family(disp.get("term"))
+    if not text or not isinstance(px, (int, float)) or not venue or fam not in ("spot", "on-demand"):
+        return text
+    label = _usd_label(px)
+    path_label = display_path_label(chip)
+    path_sent = display_series_path_sentence(chip, points)
+    had_path = bool(path_label and path_label in text)
+    parts = re.split(r"(?<=\.)\s+", text)
+    out = []
+    inserted_path = False
+    for sent in parts:
+        if path_label and sent.startswith(path_label) and path_sent:
+            out.append(path_sent)
+            inserted_path = True
+            continue
+        if _display_print_sentence(chip, sent):
+            if fam == "spot":
+                sent = re.sub(
+                    r"(interruptible spot )\$[0-9]+(?:\.[0-9]+)?",
+                    rf"\g<1>{label}",
+                    sent,
+                    count=1,
+                )
+                sent = re.sub(
+                    r"(Display is .+? )\$[0-9]+(?:\.[0-9]+)?",
+                    rf"\g<1>{label}",
+                    sent,
+                    count=1,
+                )
+            else:
+                sent = re.sub(
+                    rf"({re.escape(venue)} on-demand )\$[0-9]+(?:\.[0-9]+)?",
+                    rf"\g<1>{label}",
+                    sent,
+                    count=1,
+                )
+            if _LIVE_LIST_PAREN.search(sent):
+                sent = _LIVE_LIST_PAREN.sub("", sent, count=1)
+                out.append(sent)
+                if path_sent and not had_path and not inserted_path:
+                    out.append(path_sent)
+                    inserted_path = True
+                continue
+        out.append(sent)
+    text = " ".join(s for s in out if s)
+    if path_sent and path_label and path_label in text:
+        text = re.sub(
+            re.escape(path_label) + r" (?:(?!\.\s+[A-Z]).)*\.",
+            path_sent,
+            text,
+            count=1,
+        )
+    return text
+
+
+def refresh_availability(chip, points):
+    """Keep frozen availability prose aligned with display and dated prints.
+
+    Rewrites "Today's headline is", "Sourced Lambda path:", current display
+    spot/OD dollars, and a sourced display-series path. Other availability
+    copy is left alone.
     """
     text = chip.get("availability") or ""
     if not text:
@@ -1157,7 +1296,7 @@ def refresh_availability(chip, points):
         path = lambda_od_path_sentence(chip.get("id"), points)
         if path:
             text = _LAMBDA_PATH_SENT.sub(path, text, count=1)
-    return text
+    return align_display_availability(chip, points, text)
 
 
 def enrich_silicon(silicon, history):
@@ -1456,6 +1595,22 @@ if __name__ == "__main__":
         px = disp.get("usd_per_gpu_hr")
         if isinstance(px, (int, float)) and _usd_label(px) not in avail:
             sys.exit(f"{chip.get('id')} availability headline disagrees with display {px}: {avail}")
+    mi355_avail = (by.get("amd-mi355x") or {}).get("availability") or ""
+    mi350_avail = (by.get("amd-mi350x") or {}).get("availability") or ""
+    if "Display is DigitalOcean interruptible spot $4.50." not in mi355_avail:
+        sys.exit(f"MI355X availability display drifted: {mi355_avail}")
+    if "interruptible spot $2.97" in mi355_avail:
+        sys.exit(f"MI355X availability still cites the old $2.97 spot: {mi355_avail}")
+    if "$4.50 (28 Oct 2026)" not in mi355_avail:
+        sys.exit(f"MI355X availability path missing the 28 Oct $4.50 print: {mi355_avail}")
+    if "interruptible spot $3.00" not in mi350_avail:
+        sys.exit(f"MI350X availability display drifted: {mi350_avail}")
+    if "interruptible spot $2.46" in mi350_avail:
+        sys.exit(f"MI350X availability still cites the old $2.46 spot: {mi350_avail}")
+    if "contractual 12-month reserved $4.76 (pricing effective 1 Aug 2026)" not in mi350_avail:
+        sys.exit(f"MI350X availability lost the 12m reserved sentence: {mi350_avail}")
+    if "$3.00 (28 Oct 2026)" not in mi350_avail:
+        sys.exit(f"MI350X availability path missing the 28 Oct $3.00 print: {mi350_avail}")
     sa = next(q for q in by["nvidia-h100-sxm-80gb"]["quotes"] if q.get("term") == "1y contract")
     if sa.get("as_of") != "2026-03" or sa.get("usd_per_gpu_hr") != 2.35:
         sys.exit(f"SA 1y must stay March 2026 STALE: {sa}")

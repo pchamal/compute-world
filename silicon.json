@@ -3223,7 +3223,7 @@
         "text": "No public OD · Crusoe listed, no number",
         "as_of": "2026-12-31"
       },
-      "availability": "No public on-demand list. Display is DigitalOcean interruptible spot $2.97 (live list re-read 2026-10-05; was $4.50 on 2026-08-18). Crusoe lists the SKU without a number. TensorWave is not treated as a public list. No 12-month reserved card on the DO page.",
+      "availability": "No public on-demand list. Display is DigitalOcean interruptible spot $4.50. Sourced DigitalOcean spot path: $4.50 (18 Aug 2026) → $2.97 (25 Sep 2026) → $5.50 (9 Oct 2026) → $2.97 (26 Oct 2026) → $4.50 (28 Oct 2026). Crusoe lists the SKU without a number. TensorWave is not treated as a public list. No 12-month reserved card on the DO page.",
       "cannot_show": [
         "TensorWave from $2.95 as a public list",
         "A buy-now on-demand dollar print",
@@ -4024,7 +4024,7 @@
         "text": "DO 12m reserved $4.76 · no public OD",
         "as_of": "2026-12-31"
       },
-      "availability": "DigitalOcean is the public primary: interruptible spot $2.46 (live list re-read 2026-10-05; was $4.00 on 2026-08-18) and contractual 12-month reserved $4.76 (pricing effective 1 Aug 2026). No on-demand card on the DO page. No other sourced public list in this snapshot.",
+      "availability": "DigitalOcean is the public primary: interruptible spot $3.00 and contractual 12-month reserved $4.76 (pricing effective 1 Aug 2026). Sourced DigitalOcean spot path: $4.00 (18 Aug 2026) → $3.00 (23 Sep 2026) → $2.46 (25 Sep 2026) → $3.50 (9 Oct 2026) → $2.46 (26 Oct 2026) → $3.00 (28 Oct 2026). No on-demand card on the DO page. No other sourced public list in this snapshot.",
       "cannot_show": [
         "A public on-demand dollar print",
         "TensorWave as a public list",
