@@ -472,6 +472,139 @@ class AvailabilityHeadline(unittest.TestCase):
             self.assertIn(f"${px:.2f}", avail, chip.get("id"))
         self.assertGreaterEqual(found, 1)
 
+    def test_mi_spot_availability_matches_display_and_history(self):
+        import json
+        from tape_print import refresh_availability
+
+        with open(os.path.join(ROOT, "silicon.json"), encoding="utf-8") as fh:
+            silicon = json.load(fh)
+        with open(os.path.join(ROOT, "silicon-history.json"), encoding="utf-8") as fh:
+            history = json.load(fh)
+        points = history.get("points") or []
+        by = {c.get("id"): c for c in silicon.get("chips") or []}
+
+        mi355 = by["amd-mi355x"]
+        self.assertEqual((mi355.get("display") or {}).get("usd_per_gpu_hr"), 4.5)
+        avail355 = refresh_availability(mi355, points)
+        self.assertIn("Display is DigitalOcean interruptible spot $4.50.", avail355)
+        self.assertIn(
+            "Sourced DigitalOcean spot path: $4.50 (18 Aug 2026) → $2.97 (25 Sep 2026) → "
+            "$5.50 (9 Oct 2026) → $2.97 (26 Oct 2026) → $4.50 (28 Oct 2026).",
+            avail355,
+        )
+        self.assertIn("Crusoe lists the SKU without a number.", avail355)
+        self.assertIn("TensorWave is not treated as a public list.", avail355)
+        self.assertIn("No 12-month reserved card on the DO page.", avail355)
+        self.assertNotIn("interruptible spot $2.97", avail355)
+        self.assertNotIn("live list re-read 2026-10-05", avail355)
+        self.assertNotIn("\u2014", avail355)
+
+        stale355 = dict(mi355)
+        stale355["availability"] = (
+            "No public on-demand list. Display is DigitalOcean interruptible spot $2.97 "
+            "(live list re-read 2026-10-05; was $4.50 on 2026-08-18). "
+            "Crusoe lists the SKU without a number. TensorWave is not treated as a public list. "
+            "No 12-month reserved card on the DO page."
+        )
+        fixed355 = refresh_availability(stale355, points)
+        self.assertIn("Display is DigitalOcean interruptible spot $4.50.", fixed355)
+        self.assertNotIn("interruptible spot $2.97", fixed355)
+
+        mi350 = by["amd-mi350x"]
+        self.assertEqual((mi350.get("display") or {}).get("usd_per_gpu_hr"), 3.0)
+        avail350 = refresh_availability(mi350, points)
+        self.assertIn("interruptible spot $3.00", avail350)
+        self.assertIn(
+            "Sourced DigitalOcean spot path: $4.00 (18 Aug 2026) → $3.00 (23 Sep 2026) → "
+            "$2.46 (25 Sep 2026) → $3.50 (9 Oct 2026) → $2.46 (26 Oct 2026) → $3.00 (28 Oct 2026).",
+            avail350,
+        )
+        self.assertIn("contractual 12-month reserved $4.76 (pricing effective 1 Aug 2026)", avail350)
+        self.assertIn("No on-demand card on the DO page.", avail350)
+        self.assertNotIn("interruptible spot $2.46", avail350)
+        self.assertNotIn("live list re-read 2026-10-05", avail350)
+        self.assertNotIn("\u2014", avail350)
+
+        stale350 = dict(mi350)
+        stale350["availability"] = (
+            "DigitalOcean is the public primary: interruptible spot $2.46 "
+            "(live list re-read 2026-10-05; was $4.00 on 2026-08-18) and contractual "
+            "12-month reserved $4.76 (pricing effective 1 Aug 2026). "
+            "No on-demand card on the DO page. No other sourced public list in this snapshot."
+        )
+        fixed350 = refresh_availability(stale350, points)
+        self.assertIn("interruptible spot $3.00", fixed350)
+        self.assertIn("contractual 12-month reserved $4.76 (pricing effective 1 Aug 2026)", fixed350)
+        self.assertNotIn("interruptible spot $2.46", fixed350)
+
+        with open(os.path.join(ROOT, "silicon", "mi355x", "index.html"), encoding="utf-8") as fh:
+            html355 = fh.read()
+        self.assertIn("Display is DigitalOcean interruptible spot $4.50", html355)
+        self.assertIn("$4.50 (28 Oct 2026)", html355)
+        self.assertNotIn("interruptible spot $2.97 (live list re-read 2026-10-05", html355)
+
+        with open(os.path.join(ROOT, "silicon", "mi350x", "index.html"), encoding="utf-8") as fh:
+            html350 = fh.read()
+        self.assertIn("interruptible spot $3.00", html350)
+        self.assertIn("$3.00 (28 Oct 2026)", html350)
+        self.assertIn("contractual 12-month reserved $4.76 (pricing effective 1 Aug 2026)", html350)
+        self.assertNotIn("interruptible spot $2.46 (live list re-read 2026-10-05", html350)
+
+    def test_availability_display_spot_or_od_matches_print(self):
+        """No card may quote a current display-venue spot/OD dollar that disagrees with display."""
+        import json
+        import re
+        from tape_print import refresh_availability, term_family
+
+        with open(os.path.join(ROOT, "silicon.json"), encoding="utf-8") as fh:
+            silicon = json.load(fh)
+        with open(os.path.join(ROOT, "silicon-history.json"), encoding="utf-8") as fh:
+            history = json.load(fh)
+        points = history.get("points") or []
+        checked = 0
+        for chip in silicon.get("chips") or []:
+            disp = chip.get("display") or {}
+            px = disp.get("usd_per_gpu_hr")
+            venue = (disp.get("venue") or "").strip()
+            fam = term_family(disp.get("term"))
+            if not isinstance(px, (int, float)) or not venue or fam not in ("spot", "on-demand"):
+                continue
+            avail = refresh_availability(chip, points)
+            if not avail:
+                continue
+            want = f"${px:.2f}"
+            for sent in re.split(r"(?<=\.)\s+", avail):
+                if venue not in sent:
+                    continue
+                claims = []
+                claims += re.findall(r"Display is [^$]*\$([0-9]+(?:\.[0-9]+)?)", sent)
+                if fam == "spot":
+                    claims += re.findall(
+                        r"(?<!was )interruptible spot \$([0-9]+(?:\.[0-9]+)?)",
+                        sent,
+                    )
+                    claims += re.findall(
+                        r"(?<!was )(?<!NA )(?<!EU )spot \$([0-9]+(?:\.[0-9]+)?)",
+                        sent,
+                    )
+                if fam == "on-demand":
+                    claims += re.findall(
+                        rf"{re.escape(venue)} on-demand \$([0-9]+(?:\.[0-9]+)?)",
+                        sent,
+                    )
+                    claims += re.findall(
+                        r"Today's headline is [^$]*\$([0-9]+(?:\.[0-9]+)?)",
+                        sent,
+                    )
+                for raw in claims:
+                    checked += 1
+                    self.assertEqual(
+                        f"${float(raw):.2f}",
+                        want,
+                        f"{chip.get('id')} availability claims ${raw} against display {want}: {sent}",
+                    )
+        self.assertGreaterEqual(checked, 2)
+
 
 class Trainium2AwsQuote(unittest.TestCase):
     def test_quote_slot_is_stamped_and_page_has_one_aws_row(self):
