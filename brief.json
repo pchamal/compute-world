@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-30",
-  "title": "Compute brief - 30 December 2026",
-  "description": "NRG signs a 15-year power deal with an unnamed hyperscaler for a 1.2 GW, $3.2 billion gas plant in Texas. The Information reports Broadcom will lend Oracle up to $15.7 billion for OpenAI's custom chips, and Bloomberg reports Italy will not bid for an EU AI gigafactory. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
-  "og_kicker": "Texas gets dedicated gas power; Italy reportedly drops its EU AI bid.",
-  "lede": "New capacity is being committed where power and financing are secured. NRG Energy announced on December 30 a 15-year power purchase agreement with an unnamed global cloud and AI hyperscaler, backed by a planned 1.2 GW, $3.2 billion natural gas plant near Donie, Texas; the first unit is expected in late 2029. In the US, The Information reports Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom Jalapeno chips. Europe lost a prospective site: Bloomberg reports Italy will not bid for an EU AI gigafactory because the group behind the bid doubts customer demand. Tape: 70 confirms, 0 ticks, 0 NEW; eighteenth straight flat session. AWS has scheduled a P6-B200 Capacity Blocks increase to $15.629 per accelerator-hour from January 7, 2027, in all available regions except Mumbai and Hyderabad.",
+  "updated": "2026-12-31",
+  "title": "Compute brief - 31 December 2026",
+  "description": "Xcel Energy signs a 20-year power deal with an unnamed hyperscaler, backed by about 4,400 MW of new generation and $8 billion of capital. The EU says five bids arrived for its largest AI gigafactory sites, including one from Italy, and Huawei expects record 2026 revenue above 1 trillion yuan. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
+  "og_kicker": "A second utility signs a hyperscaler to new generation; Italy stays in the EU race.",
+  "lede": "For the second day in a row, a US utility has turned hyperscale demand into a long-term contract tied to new power plants. Xcel Energy disclosed in a Form 8-K that it signed a 20-year electric service agreement with an unnamed hyperscaler for a data center backed by about 4,400 MW of new generation (3,000 MW company-owned, 1,400 MW through power purchase agreements) and about $8 billion of incremental capital, with the customer paying the incremental cost of serving its load. The filing names no customer, state or load figure, and regulatory approval filings are expected in 2027. In Europe, the Commission says five bids arrived for the largest AI gigafactory sites, two from Germany and one each from Italy, Spain and Portugal; Reuters and Bloomberg report the Italian bid is led by Domyn after the TIM and Poste group stepped back. Huawei expects record 2026 revenue above 1 trillion yuan, with Ascend shipments past 1 million units, as S.6088 is due to take effect on January 1. Tape: 70 confirms, 0 ticks, 0 NEW; nineteenth straight flat session. AWS still lists a P6-B200 Capacity Blocks rate change to $15.629 per accelerator-hour from January 7, 2027.",
   "countries": [
+    {
+      "id": "usa-xcel-hyperscaler-esa",
+      "name": "United States",
+      "slug": "united-states",
+      "note": "Xcel Energy signs a 20-year electric service agreement with an unnamed hyperscaler, backed by about 4,400 MW of new generation and about $8 billion of capital; approval filings expected in 2027 (Wire, 31 Dec)."
+    },
     {
       "id": "usa-texas-nrg-donie",
       "name": "United States",
       "slug": "united-states",
-      "note": "NRG signs a 15-year power deal to serve about 1 GW of hyperscaler data center load with a 1.2 GW, $3.2 billion gas plant near Donie, Texas; first unit expected late 2029 (Wire, 30 Dec)."
+      "note": "NRG signs a 15-year power deal to serve about 1 GW of hyperscaler load with a 1.2 GW, $3.2 billion gas plant near Donie, Texas (Wire, 30 Dec)."
     },
     {
-      "id": "usa-oracle-broadcom-financing",
-      "name": "United States",
-      "slug": "united-states",
-      "note": "The Information reports Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom Jalapeno chips (Wire, 29 Dec, single-source)."
-    },
-    {
-      "id": "ita-eu-gigafactory-dropped",
+      "id": "ita-eu-gigafactory-domyn",
       "name": "Italy",
       "slug": "italy",
-      "note": "Bloomberg reports Italy will not bid for an EU AI gigafactory over doubts about customer demand; no official announcement yet (Wire, 29 Dec, single-source)."
+      "note": "The European Commission confirms an Italian bid among five for the largest EU AI gigafactory sites; Reuters and Bloomberg report Domyn leads it after TIM and Poste stepped back (Wire, 30 Dec). This supersedes the 29 Dec report that Italy would not bid."
     },
     {
-      "id": "twn-google-tpu-foundry",
-      "name": "Taiwan",
-      "slug": "taiwan",
-      "note": "Reuters reports Google expects its 2027 production at contract chipmakers such as TSMC to roughly match Nvidia's (Wire, 29 Dec, single-source)."
+      "id": "deu-eu-gigafactory-bids",
+      "name": "Germany",
+      "slug": "germany",
+      "note": "Two of the five bids for the largest EU AI gigafactory sites came from Germany, the Commission says (Wire, 30 Dec)."
     },
     {
-      "id": "chn-memory-server-procurement",
+      "id": "esp-eu-gigafactory-bid",
+      "name": "Spain",
+      "slug": "spain",
+      "note": "Spain has one of the five bids for the largest EU AI gigafactory sites (Wire, 30 Dec)."
+    },
+    {
+      "id": "prt-eu-gigafactory-bid",
+      "name": "Portugal",
+      "slug": "portugal",
+      "note": "Portugal has one of the five bids for the largest EU AI gigafactory sites (Wire, 30 Dec)."
+    },
+    {
+      "id": "chn-huawei-ascend-1m",
       "name": "China",
       "slug": "china",
-      "note": "TrendForce says Chinese cloud providers and overseas neoclouds significantly scaled back server procurement after tighter US export controls (Wire, 29 Dec)."
-    },
-    {
-      "id": "chn-moore-threads-s6000",
-      "name": "China",
-      "slug": "china",
-      "note": "Moore Threads unveils the MTT S6000 and T1000 AI GPUs and the C256 super-node in Beijing (Wire, 29 Dec)."
-    },
-    {
-      "id": "ind-ltn-compute-nvidia",
-      "name": "India",
-      "slug": "india",
-      "note": "L&T's Vyoma.AI launches LTN Compute with Nvidia as a founding investor and plans a gigawatt-scale AI factory (Wire, 28 Dec)."
+      "note": "Huawei expects record 2026 revenue above 1 trillion yuan; Global Times reports Ascend shipments passed 1 million units in 2026 (Wire, 30 Dec)."
     }
   ],
   "silicon": [
@@ -55,10 +55,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -66,10 +66,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "lambda-b300-od",
@@ -77,10 +77,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 9.5,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 9.5,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -88,10 +88,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print; node $64.56"
+      "note": "Confirm vs 30 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -99,10 +99,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print; node $115.04"
+      "note": "Confirm vs 30 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -110,10 +110,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -121,10 +121,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -132,10 +132,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -143,10 +143,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -154,10 +154,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -165,10 +165,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -176,10 +176,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -187,10 +187,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print"
+      "note": "Confirm vs 30 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -198,17 +198,17 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 29 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 30 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
     {
-      "id": "eu-gigafactory-dec-30",
-      "name": "EU AI gigafactory bids for the largest sites, December 30, 2026",
-      "note": "Deadline is 5pm in Brussels; watch for official word on Italy and for bids from Germany and the Nordic countries. Bids for smaller sites close February 4, 2027."
+      "id": "eu-gigafactory-bids-open",
+      "name": "EU AI gigafactory bids for the largest sites opened, January 7, 2027",
+      "note": "Five bids arrived: two from Germany and one each from Italy, Spain and Portugal. CASRAI reports the bids are due to be opened on January 7; watch for official confirmation of Domyn's role in the Italian bid."
     },
     {
       "id": "s6088-jan-1",
@@ -264,51 +264,46 @@
       "id": "nrg-donie-community-jan",
       "name": "NRG Donie community details, January 2027",
       "note": "NRG and its unnamed customer expect to announce community details; the additional 2.4 GW under discussion is not a signed commitment."
+    },
+    {
+      "id": "xcel-esa-filings-2027",
+      "name": "Xcel hyperscaler agreement regulatory filings, 2027",
+      "note": "Xcel expects to file for approval of the 20-year agreement and about 4,400 MW of generation in 2027; the state, site and customer are not yet disclosed."
     }
   ],
   "sources": [
     {
-      "name": "NRG Energy: power purchase agreement and 1.2 GW natural gas generation in Texas, 30 Dec 2026",
-      "url": "https://www.businesswire.com/news/home/20261229666816/en/NRG-Announces-Power-Purchase-Agreement-and-Development-of-1.2-GW-of-New-Natural-Gas-Generation-in-Texas",
-      "note": "Lead and Wire: NRG signs 15-year power deal with an unnamed hyperscaler for a 1.2 GW, $3.2 billion gas plant in Texas."
+      "name": "Xcel Energy Form 8-K, Item 7.01, filed 31 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+      "note": "Lead and Wire: 20-year electric service agreement with a hyperscaler; about 4,400 MW of new generation (3,000 MW owned, 1,400 MW PPAs); about $8 billion incremental capital; approval filings expected in 2027."
     },
     {
-      "name": "The Next Web: Broadcom to lend Oracle $15.7B for OpenAI's chips, 30 Dec 2026",
-      "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
-      "note": "Lead and Wire: The Information reports Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom AI chips."
+      "name": "Reuters: Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion, 31 Dec 2026",
+      "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+      "note": "Corroborates the 8-K; Xcel did not name the hyperscaler."
     },
     {
-      "name": "The Next Web: Italy won't bid for an EU AI gigafactory, 29 Dec 2026",
-      "url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped",
-      "note": "Lead and Wire: Government, Telecom Italia and Leonardo group reportedly will not bid for an EU AI gigafactory over demand concerns."
+      "name": "Corriere della Sera: Italy stays in the EU AI gigafactory race, 30 Dec 2026",
+      "url": "https://www.corriere.it/economia/finanza/26_dicembre_30/gigafactory-dell-intelligenza-artificiale-l-italia-resta-in-gara-dopo-il-ritiro-di-tim-e-poste-spunta-domyn-047802c8-359e-4809-af53-b4cc00bd1xlk.shtml",
+      "note": "Lead and Wire: Commission spokesperson Thomas Regnier told ANSA five bids arrived: two from Germany, one each from Italy, Spain and Portugal; Domyn reportedly leads the Italian bid."
     },
     {
-      "name": "Reuters: Nvidia's grip on AI market loosens, 29 Dec 2026",
-      "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
-      "note": "Wire: Reuters reports Google expects its 2027 contract chip production to roughly match Nvidia's."
+      "name": "Reuters: Domyn leads Italy's bid to host EU AI gigafactory, 30 Dec 2026",
+      "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
+      "note": "Wire: Domyn submitted the Italian bid, according to a person familiar with the matter."
     },
     {
-      "name": "TrendForce: DRAM and NAND contract price outlook for 1Q27, 29 Dec 2026",
-      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
-      "note": "Wire: TrendForce says Chinese clouds and overseas neoclouds cut server procurement after US export curbs; memory shifts to North America."
+      "name": "Global Times: Huawei expects record revenue exceeding 1 trillion yuan, 31 Dec 2026",
+      "url": "https://www.globaltimes.cn/page/202612/1377241.shtml",
+      "note": "Wire: Huawei New Year message; Ascend shipments surpassed 1 million units in 2026, per company figures released earlier in December."
     },
     {
-      "name": "The Hindu: L&T and NVIDIA join hands to build gigawatt-scale AI factory in India, 28 Dec 2026",
-      "url": "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece",
-      "note": "Wire: L&T's Vyoma.AI launches LTN Compute platform with Nvidia as founding investor, planning a gigawatt-scale AI factory."
+      "name": "Fortune via Yahoo Finance: Moore Threads debuts a new AI training chip days before US export controls take effect, 30 Dec 2026",
+      "url": "https://finance.yahoo.com/technology/ai/articles/one-china-budding-nvidia-challengers-094349572.html",
+      "note": "Signal: MTT S6000 has no production timeline; S.6088 controls take effect January 1."
     },
     {
-      "name": "Global Times: Moore Threads unveils new AI chips and super-node system, 29 Dec 2026",
-      "url": "https://www.globaltimes.cn/page/202612/1377140.shtml",
-      "note": "Wire: Moore Threads unveils MTT S6000 and T1000 AI GPUs and C256 super-node ahead of tighter US chip rules."
-    },
-    {
-      "name": "Munters: record orders for data center equipment worth about SEK 4.7 billion, 28 Dec 2026",
-      "url": "https://news.cision.com/munters-group-ab/r/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4-7,c4441356",
-      "note": "Signal: US colocation customer; production in Texas and Virginia; deliveries from Q1 2028 through Q2 2029."
-    },
-    {
-      "name": "Lambda Cloud pricing (live re-read 30 Dec 2026)",
+      "name": "Lambda Cloud pricing (live re-read 31 Dec 2026)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 / B300 $9.50 confirm."
     },

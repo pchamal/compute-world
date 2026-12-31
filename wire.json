@@ -1,6 +1,72 @@
 {
   "items": [
     {
+      "id": "usa-xcel-20yr-esa-hyperscaler-4-4gw-new-generation-8bn-8k-2026-12-31",
+      "date": "2026-12-31",
+      "title": "United States: Xcel Energy signs 20-year power deal with an unnamed hyperscaler, backed by about 4,400 MW of new generation and $8 billion of capital",
+      "summary": "Xcel Energy disclosed in a Form 8-K (accepted by the SEC on the evening of December 30, made public December 31) that in December 2026 it entered a 20-year electric service agreement with an unnamed hyperscaler for a data center supported by approximately 4,400 MW of new generation resources: 3,000 MW company-owned and 1,400 MW from power purchase agreements, with incremental capital investment of approximately $8 billion. The customer will be responsible for the incremental costs of serving its new load for the life of the agreement, with credit protections. Regulatory filings seeking approval of the agreement and the generation are expected in 2027. The filing does not name the customer, the state or the site's load in MW. Country conversion: a second US utility in two days has turned hyperscale demand into a signed long-term contract tied to new generation, with the customer carrying the incremental cost; regulatory approval is still ahead.",
+      "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+      "source": "Xcel Energy Form 8-K, SEC EDGAR, 31 Dec 2026; also Reuters",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "USA"
+      ],
+      "flags": "🇺🇸",
+      "tags": [
+        "Power",
+        "Grid",
+        "Hyperscaler",
+        "Build"
+      ],
+      "score": 40
+    },
+    {
+      "id": "eu-ai-gigafactory-five-large-site-bids-domyn-italy-deu-esp-prt-2026-12-30",
+      "date": "2026-12-30",
+      "title": "EU: Five bids arrive for the largest AI gigafactory sites, including an Italian bid led by Domyn after TIM and Poste pulled out",
+      "summary": "European Commission spokesperson Thomas Regnier told ANSA that five bids arrived by the December 30 deadline for the EU's largest AI gigafactory sites: two from Germany and one each from Italy, Spain and Portugal, Corriere della Sera reported. Reuters and Bloomberg, citing a person familiar with the matter, reported that AI company Domyn submitted the Italian bid. This follows reports on December 29 that the consortium built around Telecom Italia and Poste Italiane would not bid over doubts about returns and customer demand. Caveat: Domyn's lead role rests on unnamed sources, and some outlets reported before the Commission's statement that no Italian bid had arrived. Country conversion: Italy remains in the race through a private AI company rather than its incumbent telecom group, and Germany, Spain and Portugal have live bids.",
+      "url": "https://www.corriere.it/economia/finanza/26_dicembre_30/gigafactory-dell-intelligenza-artificiale-l-italia-resta-in-gara-dopo-il-ritiro-di-tim-e-poste-spunta-domyn-047802c8-359e-4809-af53-b4cc00bd1xlk.shtml",
+      "source": "European Commission via ANSA, reported by Corriere della Sera; Reuters; Bloomberg",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "ITA",
+        "DEU",
+        "ESP",
+        "PRT"
+      ],
+      "flags": "🇮🇹🇩🇪🇪🇸🇵🇹",
+      "tags": [
+        "Sovereign",
+        "Public funding",
+        "Policy",
+        "Capacity"
+      ],
+      "score": 38
+    },
+    {
+      "id": "chn-huawei-2026-revenue-over-1-trillion-yuan-ascend-1m-units-2026-12-30",
+      "date": "2026-12-30",
+      "title": "China: Huawei expects record 2026 revenue above 1 trillion yuan as Ascend AI chip shipments pass 1 million units",
+      "summary": "Huawei said in its New Year message on December 30 that it expects 2026 sales revenue to exceed 1 trillion yuan (about $150 billion), a record, rotating chairman Xu Zhijun said, according to Global Times and Shenzhen Daily. Global Times reported that Huawei's Ascend shipments passed 1 million units in 2026, citing company figures released earlier in December. Bloomberg reported Huawei committed to keep investing to overcome supply bottlenecks. The message comes two days before the US S.6088 export control package is due to take effect on January 1. Country conversion: Chinese AI compute demand is converting to domestic silicon at million-unit scale, while advanced process supply remains the stated constraint.",
+      "url": "https://www.globaltimes.cn/page/202612/1377241.shtml",
+      "source": "Huawei New Year message via Global Times; also Bloomberg, Shenzhen Daily",
+      "tier": 2,
+      "corroboration": "Corroborated",
+      "countries": [
+        "CHN"
+      ],
+      "flags": "🇨🇳",
+      "tags": [
+        "Silicon",
+        "Sovereign compute",
+        "Export controls",
+        "Supply chain"
+      ],
+      "score": 36
+    },
+    {
       "id": "usa-texas-nrg-1-2gw-gas-plant-15yr-hyperscaler-ppa-donie-3-2bn-2026-12-30",
       "date": "2026-12-30",
       "title": "United States: NRG signs 15-year power deal with an unnamed hyperscaler for a 1.2 GW, $3.2 billion gas plant in Texas",
@@ -8382,6 +8448,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-30",
-  "note": "Wire refresh 2026-12-30: added usa-texas-nrg-1-2gw-gas-plant-15yr-hyperscaler-ppa-donie-3-2bn-2026-12-30, usa-oracle-broadcom-15-7bn-loan-openai-jalapeno-chips-information-2026-12-29, ita-italy-reportedly-drops-eu-ai-gigafactory-bid-tim-leonardo-2026-12-29, usa-twn-google-tpu-production-match-nvidia-2027-meta-crux-ai-reuters-2026-12-29, chn-usa-trendforce-1q27-memory-prices-chinese-csps-neoclouds-cut-server-procurement-2026-12-29, india-lt-vyoma-ltn-compute-nvidia-founding-investor-gigawatt-ai-factory-2026-12-28, chn-moore-threads-mtt-s6000-t1000-c256-musa-conference-2026-12-29. Tape: 70 confirms, 0 ticks, 0 NEW across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2026-12-31",
+  "note": "Wire refresh 2026-12-31: added usa-xcel-20yr-esa-hyperscaler-4-4gw-new-generation-8bn-8k-2026-12-31, eu-ai-gigafactory-five-large-site-bids-domyn-italy-deu-esp-prt-2026-12-30, chn-huawei-2026-revenue-over-1-trillion-yuan-ascend-1m-units-2026-12-30. Tape: 70 confirms, 0 ticks, 0 NEW (nineteenth flat session) across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }
