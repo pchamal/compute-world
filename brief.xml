@@ -2,111 +2,111 @@
 <rss version="2.0"><channel>
   <title>The daily tape · compute.world</title>
   <link>https://compute.world/brief</link>
-  <description>For the second day in a row, a US utility has turned hyperscale demand into a long-term contract tied to new power plants. Xcel Energy disclosed in a Form 8-K that it signed a 20-year electric service agreement with an unnamed hyperscaler for a data center backed by about 4,400 MW of new generation (3,000 MW company-owned, 1,400 MW through power purchase agreements) and about $8 billion of incremental capital, with the customer paying the incremental cost of serving its load. The filing names no customer, state or load figure, and regulatory approval filings are expected in 2027. In Europe, the Commission says five bids arrived for the largest AI gigafactory sites, two from Germany and one each from Italy, Spain and Portugal; Reuters and Bloomberg report the Italian bid is led by Domyn after the TIM and Poste group stepped back. Huawei expects record 2026 revenue above 1 trillion yuan, with Ascend shipments past 1 million units, as S.6088 is due to take effect on January 1. Tape: 70 confirms, 0 ticks, 0 NEW; nineteenth straight flat session. AWS still lists a P6-B200 Capacity Blocks rate change to $15.629 per accelerator-hour from January 7, 2027.</description>
+  <description>January 1 is the day S.6088 is expected to become law without President Trump&#x27;s signature; he said on December 27 that he would neither sign nor veto it. This morning the GovInfo record still showed only the December 21 presentation, and the White House lists of bills signed or vetoed through December 30 do not include S.6088. Reuters reported on December 31 that Chinese chipmakers, including SMIC, still depend on foreign equipment and servicing, while China&#x27;s threatened countermeasures remain unspecified. Dominion&#x27;s GS-5 rate class for large Virginia customers also starts today. In Europe, IONOS said it skipped the EU AI gigafactory tender because of its fixed-price public capacity terms, and South Korea reported record December semiconductor exports of $74.45 billion. Tape: 70 confirms, 0 ticks, 0 NEW; twentieth straight flat session. AWS still lists a P6-B200 Capacity Blocks rate change to $15.629 per accelerator-hour from January 7, 2027.</description>
   <language>en</language>
   <item>
-    <title>Compute brief - 31 December 2026</title>
+    <title>Compute brief - 1 January 2027</title>
     <link>https://compute.world/brief</link>
-    <guid isPermaLink="true">https://compute.world/brief#2026-12-31</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>For the second day in a row, a US utility has turned hyperscale demand into a long-term contract tied to new power plants. Xcel Energy disclosed in a Form 8-K that it signed a 20-year electric service agreement with an unnamed hyperscaler for a data center backed by about 4,400 MW of new generation (3,000 MW company-owned, 1,400 MW through power purchase agreements) and about $8 billion of incremental capital, with the customer paying the incremental cost of serving its load. The filing names no customer, state or load figure, and regulatory approval filings are expected in 2027. In Europe, the Commission says five bids arrived for the largest AI gigafactory sites, two from Germany and one each from Italy, Spain and Portugal; Reuters and Bloomberg report the Italian bid is led by Domyn after the TIM and Poste group stepped back. Huawei expects record 2026 revenue above 1 trillion yuan, with Ascend shipments past 1 million units, as S.6088 is due to take effect on January 1. Tape: 70 confirms, 0 ticks, 0 NEW; nineteenth straight flat session. AWS still lists a P6-B200 Capacity Blocks rate change to $15.629 per accelerator-hour from January 7, 2027. Countries: United States: Xcel Energy signs a 20-year electric service agreement with an unnamed hyperscaler, backed by about 4,400 MW of new generation and about $8 billion of capital; approval filings expected in 2027 (Wire, 31 Dec). United States: NRG signs a 15-year power deal to serve about 1 GW of hyperscaler load with a 1.2 GW, $3.2 billion gas plant near Donie, Texas (Wire, 30 Dec). Italy: The European Commission confirms an Italian bid among five for the largest EU AI gigafactory sites; Reuters and Bloomberg report Domyn leads it after TIM and Poste stepped back (Wire, 30 Dec). This supersedes the 29 Dec report that Italy would not bid. Germany: Two of the five bids for the largest EU AI gigafactory sites came from Germany, the Commission says (Wire, 30 Dec). Spain: Spain has one of the five bids for the largest EU AI gigafactory sites (Wire, 30 Dec). Portugal: Portugal has one of the five bids for the largest EU AI gigafactory sites (Wire, 30 Dec). China: Huawei expects record 2026 revenue above 1 trillion yuan; Global Times reports Ascend shipments passed 1 million units in 2026 (Wire, 30 Dec).</description>
+    <guid isPermaLink="true">https://compute.world/brief#2027-01-01</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>January 1 is the day S.6088 is expected to become law without President Trump&#x27;s signature; he said on December 27 that he would neither sign nor veto it. This morning the GovInfo record still showed only the December 21 presentation, and the White House lists of bills signed or vetoed through December 30 do not include S.6088. Reuters reported on December 31 that Chinese chipmakers, including SMIC, still depend on foreign equipment and servicing, while China&#x27;s threatened countermeasures remain unspecified. Dominion&#x27;s GS-5 rate class for large Virginia customers also starts today. In Europe, IONOS said it skipped the EU AI gigafactory tender because of its fixed-price public capacity terms, and South Korea reported record December semiconductor exports of $74.45 billion. Tape: 70 confirms, 0 ticks, 0 NEW; twentieth straight flat session. AWS still lists a P6-B200 Capacity Blocks rate change to $15.629 per accelerator-hour from January 7, 2027. Countries: United States: S.6088 reaches January 1, the date it is expected to become law without Trump&#x27;s signature; the official GovInfo record had not yet logged enactment this morning. United States: Dominion Energy&#x27;s GS-5 rate class for large Virginia customers takes effect January 1, with minimum demand charges (Wire, 28 Dec). China: Reuters reports Chinese chipmakers still depend on foreign machines and servicing from suppliers such as ASML (Wire, 31 Dec). China: Huawei&#x27;s New Year message puts AI computing infrastructure first in 2027 and warns that advanced semiconductor supply will stay tight (Wire, 30 Dec). Germany: IONOS did not bid for the EU AI gigafactories, citing multi-year public capacity reservations at fixed prices; two other bids came from Germany (Wire, 31 Dec). South Korea: December semiconductor exports reached a record $74.45 billion, up 258.5% year over year (Wire, 1 Jan). United States: Xcel Energy&#x27;s 20-year electric service agreement with an unnamed hyperscaler is backed by about 4,400 MW of new generation; approval filings are expected in 2027 (Wire, 31 Dec).</description>
   </item>
   <item>
     <title>H100 SXM · $4.59 on-demand</title>
     <link>https://compute.world/brief#lambda-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/lambda-h100-od</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 SXM: display $4.59 on-demand at Lambda as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/lambda-h100-od</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>H100 SXM: display $4.59 on-demand at Lambda as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>B200 SXM6 · $7.69 on-demand</title>
     <link>https://compute.world/brief#lambda-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/lambda-b200-od</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/lambda-b200-od</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>B200 SXM6: display $7.69 on-demand at Lambda as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>B300 SXM6 · $9.50 on-demand</title>
     <link>https://compute.world/brief#lambda-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/lambda-b300-od</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/lambda-b300-od</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>B300 SXM6: display $9.50 on-demand at Lambda as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>H100 HGX · $8.07 on-demand</title>
     <link>https://compute.world/brief#coreweave-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/coreweave-h100-od</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 31 Dec 2026. Confirm vs 30 Dec print; node $64.56</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/coreweave-h100-od</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $8.07 on-demand at CoreWeave as of 01 Jan 2027. Confirm vs 31 Dec print; node $64.56</description>
   </item>
   <item>
     <title>B200 HGX · $14.38 on-demand</title>
     <link>https://compute.world/brief#coreweave-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/coreweave-b200-od</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 31 Dec 2026. Confirm vs 30 Dec print; node $115.04</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/coreweave-b200-od</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $14.38 on-demand at CoreWeave as of 01 Jan 2027. Confirm vs 31 Dec print; node $115.04</description>
   </item>
   <item>
     <title>H100 HGX · $4.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-h100-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/crusoe-h100-od</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/crusoe-h100-od</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>H100 HGX: display $4.50 on-demand at Crusoe as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>H200 HGX · $5.40 on-demand</title>
     <link>https://compute.world/brief#crusoe-h200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/crusoe-h200-od</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/crusoe-h200-od</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>H200 HGX: display $5.40 on-demand at Crusoe as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>B200 HGX · $8.50 on-demand</title>
     <link>https://compute.world/brief#crusoe-b200-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/crusoe-b200-od</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/crusoe-b200-od</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>B200 HGX: display $8.50 on-demand at Crusoe as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $9.90 on-demand</title>
     <link>https://compute.world/brief#crusoe-b300-od</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/crusoe-b300-od</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/crusoe-b300-od</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $9.90 on-demand at Crusoe as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $6.17 spot</title>
     <link>https://compute.world/brief#do-b300-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/do-b300-spot</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/do-b300-spot</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $6.17 spot at DigitalOcean as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>MI355X · $4.50 spot</title>
     <link>https://compute.world/brief#do-mi355x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/do-mi355x-spot</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI355X: display $4.50 spot at DigitalOcean as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/do-mi355x-spot</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>MI355X: display $4.50 spot at DigitalOcean as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>MI350X · $3.00 spot</title>
     <link>https://compute.world/brief#do-mi350x-spot</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/do-mi350x-spot</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>MI350X: display $3.00 spot at DigitalOcean as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/do-mi350x-spot</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>MI350X: display $3.00 spot at DigitalOcean as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>B300 HGX · $16.146 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-b300</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/aws-cb-b300</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 31 Dec 2026. Confirm vs 30 Dec print</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/aws-cb-b300</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>B300 HGX: display $16.146 Capacity Blocks at AWS as of 01 Jan 2027. Confirm vs 31 Dec print</description>
   </item>
   <item>
     <title>Vera Rubin NVL72 · $28.93 Capacity Blocks</title>
     <link>https://compute.world/brief#aws-cb-vera-rubin</link>
-    <guid isPermaLink="false">compute.world/brief/2026-12-31/aws-cb-vera-rubin</guid>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 31 Dec 2026. Confirm vs 30 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
+    <guid isPermaLink="false">compute.world/brief/2027-01-01/aws-cb-vera-rubin</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+    <description>Vera Rubin NVL72: display $28.93 Capacity Blocks at AWS as of 01 Jan 2027. Confirm vs 31 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)</description>
   </item>
 </channel></rss>
