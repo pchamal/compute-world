@@ -997,7 +997,7 @@
    "rf": 0.85,
    "rz": 66,
    "dl": 1,
-   "rw": "China: Huawei expects record 2026 revenue above 1 trillion yuan as Ascend AI…"
+   "rw": "South Korea: December semiconductor exports hit a record $74.45 billion as t…"
   },
   {
    "n": "Japan",
@@ -1047,7 +1047,7 @@
    "rf": 0.85,
    "rz": 65,
    "dl": 1,
-   "rw": "United States and Japan: SoftBank pauses SB Energy IPO that targeted $5 bill…"
+   "rw": "China: Reuters finds Chinese chipmakers still depend on foreign machines and…"
   },
   {
    "n": "South Korea",
@@ -1097,7 +1097,7 @@
    "rf": 0.95,
    "rz": 74,
    "dl": 1,
-   "rw": "South Korea: SK hynix completes development and starts mass production of 8-…"
+   "rw": "South Korea: December semiconductor exports hit a record $74.45 billion as t…"
   },
   {
    "n": "Taiwan",
@@ -3797,7 +3797,7 @@
    "rf": 1.0,
    "rz": 90,
    "dl": 1,
-   "rw": "EU: Five bids arrive for the largest AI gigafactory sites, including an Ital…"
+   "rw": "Germany: IONOS skips the EU AI gigafactory tender over fixed-price public ca…"
   },
   {
    "n": "Spain",
@@ -4045,9 +4045,9 @@
    "pue": "~1.1-1.25",
    "note": "AMS hub; grid congestion for new large loads",
    "rf": 1.0,
-   "rz": 74,
+   "rz": 75,
    "dl": 1,
-   "rw": "United States: House passes S.6088 Export Controls Modernization Act 331-0 u…"
+   "rw": "China: Reuters finds Chinese chipmakers still depend on foreign machines and…"
   },
   {
    "n": "Poland",
@@ -4647,7 +4647,7 @@
    "rf": 0.95,
    "rz": 71,
    "dl": 1,
-   "rw": "United States: Xcel Energy signs 20-year power deal with an unnamed hypersca…"
+   "rw": "South Korea: December semiconductor exports hit a record $74.45 billion as t…"
   },
   {
    "n": "Canada",
