@@ -168,7 +168,7 @@
       "id": "cerebras",
       "name": "Cerebras pricing",
       "url": "https://inference-docs.cerebras.ai/models/openai-oss",
-      "note": "Token / enterprise. Fetched 2026-11-13. gpt-oss-120b $0.35 / $0.75 per 1M tok. No public accelerator-hour."
+      "note": "Token / enterprise. Fetched 2027-01-01. gpt-oss-120b $0.35 / $0.75 per 1M tok. No public accelerator-hour."
     },
     {
       "id": "groq",
@@ -4778,7 +4778,7 @@
         "usd_per_gpu_hr": null,
         "term": "token / enterprise",
         "venue": "Cerebras",
-        "as_of": "2026-11-13",
+        "as_of": "2027-01-01",
         "source_id": "cerebras",
         "label": "token / enterprise",
         "note": "Cerebras Cloud is inference-token and enterprise. No public accelerator-hour. Do not use aggregator $0.75–$12.50.",
@@ -4786,13 +4786,12 @@
       },
       "also": {
         "text": "gpt-oss-120b $0.35 / $0.75 per 1M tok",
-        "as_of": "2026-11-13"
+        "as_of": "2027-01-01"
       },
       "availability": "Cerebras publishes token (developer) and enterprise tiers. There is no sourced public accelerator-hour in this snapshot. Aggregator chip-hour ranges are omitted on purpose.",
       "cannot_show": [
         "A public $/accelerator-hr",
         "Aggregator $0.75–$12.50 as a Cerebras hour",
-        "1h / 24h / 7d ticks (US lists do not tick daily)",
         "1h / 24h / 7d ticks (US lists do not tick daily)",
         "An invented 30d / 90d / 1y without two dated prints"
       ],
@@ -4801,7 +4800,7 @@
           "venue": "Cerebras",
           "term": "token / enterprise",
           "usd_per_gpu_hr": null,
-          "as_of": "2026-11-13",
+          "as_of": "2027-01-01",
           "source_id": "cerebras",
           "config": "token",
           "note": "No public accelerator-hour. Do not use aggregator $0.75–$12.50."
@@ -4813,7 +4812,7 @@
           "in_per_mtok": 0.35,
           "out_per_mtok": 0.75,
           "unit": "1M tok",
-          "as_of": "2026-11-13",
+          "as_of": "2027-01-01",
           "source_id": "cerebras",
           "config": "token",
           "note": "gpt-oss-120b. Not a chip-hour."

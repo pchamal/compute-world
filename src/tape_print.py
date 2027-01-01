@@ -1701,7 +1701,7 @@ if __name__ == "__main__":
     for sid in ("lambda", "coreweave", "crusoe", "aws-cb", "gcp-tpu", "digitalocean"):
         if f"List page fetched {day}" not in fetched.get(sid, ""):
             sys.exit(f"{sid} fetched note: {fetched.get(sid)}")
-    if "Fetched 2026-11-13" not in fetched.get("cerebras", ""):
+    if "Fetched 2027-01-01" not in fetched.get("cerebras", ""):
         sys.exit(f"cerebras note moved: {fetched.get('cerebras')}")
     # GroqCloud model card, fetched 2026-12-18. Token API only; no chip-hour.
     groq_src = next(s for s in silicon.get("sources") or [] if s.get("id") == "groq")
@@ -1713,8 +1713,8 @@ if __name__ == "__main__":
     cere_disp = cere.get("display") or {}
     cere_also = cere.get("also") or {}
     if (
-        cere_disp.get("as_of") != "2026-11-13"
-        or cere_also.get("as_of") != "2026-11-13"
+        cere_disp.get("as_of") != "2027-01-01"
+        or cere_also.get("as_of") != "2027-01-01"
         or cere_also.get("text") != "gpt-oss-120b $0.35 / $0.75 per 1M tok"
     ):
         sys.exit(f"cerebras-wse3 token confirm {cere_disp.get('as_of')} {cere_also}")
