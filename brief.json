@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-31",
-  "title": "Compute brief - 31 December 2026",
-  "description": "Xcel Energy signs a 20-year power deal with an unnamed hyperscaler, backed by about 4,400 MW of new generation and $8 billion of capital. The EU says five bids arrived for its largest AI gigafactory sites, including one from Italy, and Huawei expects record 2026 revenue above 1 trillion yuan. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
-  "og_kicker": "A second utility signs a hyperscaler to new generation; Italy stays in the EU race.",
-  "lede": "For the second day in a row, a US utility has turned hyperscale demand into a long-term contract tied to new power plants. Xcel Energy disclosed in a Form 8-K that it signed a 20-year electric service agreement with an unnamed hyperscaler for a data center backed by about 4,400 MW of new generation (3,000 MW company-owned, 1,400 MW through power purchase agreements) and about $8 billion of incremental capital, with the customer paying the incremental cost of serving its load. The filing names no customer, state or load figure, and regulatory approval filings are expected in 2027. In Europe, the Commission says five bids arrived for the largest AI gigafactory sites, two from Germany and one each from Italy, Spain and Portugal; Reuters and Bloomberg report the Italian bid is led by Domyn after the TIM and Poste group stepped back. Huawei expects record 2026 revenue above 1 trillion yuan, with Ascend shipments past 1 million units, as S.6088 is due to take effect on January 1. Tape: 70 confirms, 0 ticks, 0 NEW; nineteenth straight flat session. AWS still lists a P6-B200 Capacity Blocks rate change to $15.629 per accelerator-hour from January 7, 2027.",
+  "updated": "2027-01-01",
+  "title": "Compute brief - 1 January 2027",
+  "description": "S.6088 is expected to become law today without President Trump's signature, and Dominion's GS-5 minimum charges begin in Virginia. Reuters finds Chinese chipmakers still depend on foreign equipment servicing, IONOS explains why it skipped the EU AI gigafactory tender, and South Korea reports record chip exports. Tape: 70 confirms, 0 ticks, 0 NEW; no list price moved.",
+  "og_kicker": "New Year's Day brings the S.6088 deadline and Dominion's new large-load minimums.",
+  "lede": "January 1 is the day S.6088 is expected to become law without President Trump's signature; he said on December 27 that he would neither sign nor veto it. This morning the GovInfo record still showed only the December 21 presentation, and the White House lists of bills signed or vetoed through December 30 do not include S.6088. Reuters reported on December 31 that Chinese chipmakers, including SMIC, still depend on foreign equipment and servicing, while China's threatened countermeasures remain unspecified. Dominion's GS-5 rate class for large Virginia customers also starts today. In Europe, IONOS said it skipped the EU AI gigafactory tender because of its fixed-price public capacity terms, and South Korea reported record December semiconductor exports of $74.45 billion. Tape: 70 confirms, 0 ticks, 0 NEW; twentieth straight flat session. AWS still lists a P6-B200 Capacity Blocks rate change to $15.629 per accelerator-hour from January 7, 2027.",
   "countries": [
     {
-      "id": "usa-xcel-hyperscaler-esa",
+      "id": "usa-s6088-jan1",
       "name": "United States",
       "slug": "united-states",
-      "note": "Xcel Energy signs a 20-year electric service agreement with an unnamed hyperscaler, backed by about 4,400 MW of new generation and about $8 billion of capital; approval filings expected in 2027 (Wire, 31 Dec)."
+      "note": "S.6088 reaches January 1, the date it is expected to become law without Trump's signature; the official GovInfo record had not yet logged enactment this morning."
     },
     {
-      "id": "usa-texas-nrg-donie",
+      "id": "usa-virginia-dominion-gs5",
       "name": "United States",
       "slug": "united-states",
-      "note": "NRG signs a 15-year power deal to serve about 1 GW of hyperscaler load with a 1.2 GW, $3.2 billion gas plant near Donie, Texas (Wire, 30 Dec)."
+      "note": "Dominion Energy's GS-5 rate class for large Virginia customers takes effect January 1, with minimum demand charges (Wire, 28 Dec)."
     },
     {
-      "id": "ita-eu-gigafactory-domyn",
-      "name": "Italy",
-      "slug": "italy",
-      "note": "The European Commission confirms an Italian bid among five for the largest EU AI gigafactory sites; Reuters and Bloomberg report Domyn leads it after TIM and Poste stepped back (Wire, 30 Dec). This supersedes the 29 Dec report that Italy would not bid."
-    },
-    {
-      "id": "deu-eu-gigafactory-bids",
-      "name": "Germany",
-      "slug": "germany",
-      "note": "Two of the five bids for the largest EU AI gigafactory sites came from Germany, the Commission says (Wire, 30 Dec)."
-    },
-    {
-      "id": "esp-eu-gigafactory-bid",
-      "name": "Spain",
-      "slug": "spain",
-      "note": "Spain has one of the five bids for the largest EU AI gigafactory sites (Wire, 30 Dec)."
-    },
-    {
-      "id": "prt-eu-gigafactory-bid",
-      "name": "Portugal",
-      "slug": "portugal",
-      "note": "Portugal has one of the five bids for the largest EU AI gigafactory sites (Wire, 30 Dec)."
+      "id": "chn-foreign-chip-equipment",
+      "name": "China",
+      "slug": "china",
+      "note": "Reuters reports Chinese chipmakers still depend on foreign machines and servicing from suppliers such as ASML (Wire, 31 Dec)."
     },
     {
       "id": "chn-huawei-ascend-1m",
       "name": "China",
       "slug": "china",
-      "note": "Huawei expects record 2026 revenue above 1 trillion yuan; Global Times reports Ascend shipments passed 1 million units in 2026 (Wire, 30 Dec)."
+      "note": "Huawei's New Year message puts AI computing infrastructure first in 2027 and warns that advanced semiconductor supply will stay tight (Wire, 30 Dec)."
+    },
+    {
+      "id": "deu-ionos-eu-gigafactory",
+      "name": "Germany",
+      "slug": "germany",
+      "note": "IONOS did not bid for the EU AI gigafactories, citing multi-year public capacity reservations at fixed prices; two other bids came from Germany (Wire, 31 Dec)."
+    },
+    {
+      "id": "kor-december-chip-exports",
+      "name": "South Korea",
+      "slug": "south-korea",
+      "note": "December semiconductor exports reached a record $74.45 billion, up 258.5% year over year (Wire, 1 Jan)."
+    },
+    {
+      "id": "usa-xcel-hyperscaler-esa",
+      "name": "United States",
+      "slug": "united-states",
+      "note": "Xcel Energy's 20-year electric service agreement with an unnamed hyperscaler is backed by about 4,400 MW of new generation; approval filings are expected in 2027 (Wire, 31 Dec)."
     }
   ],
   "silicon": [
@@ -55,10 +55,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 4.59,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 4.59,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "lambda-b200-od",
@@ -66,10 +66,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 7.69,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 7.69,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "lambda-b300-od",
@@ -77,10 +77,10 @@
       "venue": "Lambda",
       "term": "on-demand",
       "display_usd": 9.5,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 9.5,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "coreweave-h100-od",
@@ -88,10 +88,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 8.07,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 8.07,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print; node $64.56"
+      "note": "Confirm vs 31 Dec print; node $64.56"
     },
     {
       "id": "coreweave-b200-od",
@@ -99,10 +99,10 @@
       "venue": "CoreWeave",
       "term": "on-demand",
       "display_usd": 14.38,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 14.38,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print; node $115.04"
+      "note": "Confirm vs 31 Dec print; node $115.04"
     },
     {
       "id": "crusoe-h100-od",
@@ -110,10 +110,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 4.5,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "crusoe-h200-od",
@@ -121,10 +121,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 5.4,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 5.4,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "crusoe-b200-od",
@@ -132,10 +132,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 8.5,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 8.5,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "crusoe-b300-od",
@@ -143,10 +143,10 @@
       "venue": "Crusoe",
       "term": "on-demand",
       "display_usd": 9.9,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 9.9,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "do-b300-spot",
@@ -154,10 +154,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 6.17,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 6.17,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "do-mi355x-spot",
@@ -165,10 +165,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 4.5,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 4.5,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "do-mi350x-spot",
@@ -176,10 +176,10 @@
       "venue": "DigitalOcean",
       "term": "spot",
       "display_usd": 3.0,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 3.0,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "aws-cb-b300",
@@ -187,10 +187,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 16.146,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 16.146,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print"
+      "note": "Confirm vs 31 Dec print"
     },
     {
       "id": "aws-cb-vera-rubin",
@@ -198,10 +198,10 @@
       "venue": "AWS",
       "term": "Capacity Blocks",
       "display_usd": 28.93,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "prev_usd": 28.93,
       "delta": 0.0,
-      "note": "Confirm vs 30 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
+      "note": "Confirm vs 31 Dec print; $2,082.96 per 72-GPU UltraServer-hour, US East (N. Virginia)"
     }
   ],
   "watch": [
@@ -212,18 +212,18 @@
     },
     {
       "id": "s6088-jan-1",
-      "name": "S.6088 becomes law without signature, January 1, 2027",
-      "note": "Watch for automatic enactment, the start of the bill's rulemaking clocks, and any Chinese countermeasures, which Beijing has not specified."
+      "name": "S.6088 enactment record and Chinese response, January 2027",
+      "note": "January 1 is the expected date for enactment without signature. Watch for the official record in Congress and for any Chinese countermeasures, which Beijing has not specified."
     },
     {
       "id": "dominion-gs5-jan-1",
-      "name": "Dominion GS-5 minimum demand charges start, January 1, 2027",
-      "note": "Existing GS-5 customers get one penalty-free reservation cut before Friday; watch for disclosed reductions against the more than 40 GW Dominion had under agreement by July 2025."
+      "name": "Dominion GS-5 reservation reductions, January 2027",
+      "note": "GS-5 starts January 1. Existing customers had one penalty-free reservation cut before today; watch for disclosed reductions against the more than 40 GW Dominion had under agreement by July 2025."
     },
     {
       "id": "micron-hbm-reset",
-      "name": "1 January 2027 HBM pricing reset",
-      "note": "Micron's calendar 2027 HBM volumes and higher prices lock in on 1 January; SK hynix started 8-High HBM4E mass production on December 27."
+      "name": "Micron HBM pricing after the 1 January 2027 reset",
+      "note": "Micron said calendar 2027 HBM volumes are sold out and prices reset significantly higher on 1 January. Watch for further detail on realized pricing; SK hynix started 8-High HBM4E mass production on December 27."
     },
     {
       "id": "congress-jan-3",
@@ -269,41 +269,51 @@
       "id": "xcel-esa-filings-2027",
       "name": "Xcel hyperscaler agreement regulatory filings, 2027",
       "note": "Xcel expects to file for approval of the 20-year agreement and about 4,400 MW of generation in 2027; the state, site and customer are not yet disclosed."
+    },
+    {
+      "id": "s6088-equipment-clocks",
+      "name": "S.6088 equipment review and controls, 90 and 150 days after enactment",
+      "note": "The enrolled text gives Commerce and State 90 days for the chokepoint equipment review and Commerce 150 days to issue countrywide controls on key US chipmaking equipment."
     }
   ],
   "sources": [
     {
-      "name": "Xcel Energy Form 8-K, Item 7.01, filed 31 Dec 2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
-      "note": "Lead and Wire: 20-year electric service agreement with a hyperscaler; about 4,400 MW of new generation (3,000 MW owned, 1,400 MW PPAs); about $8 billion incremental capital; approval filings expected in 2027."
+      "name": "GovInfo: S.6088 enrolled bill text",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "note": "Lead: licensing from enactment, penalties and equipment control timelines."
     },
     {
-      "name": "Reuters: Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion, 31 Dec 2026",
-      "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
-      "note": "Corroborates the 8-K; Xcel did not name the hyperscaler."
+      "name": "GovInfo: S.6088 bill status",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+      "note": "Lead: latest recorded action is presentation to the President on December 21, 2026; record last updated December 30."
     },
     {
-      "name": "Corriere della Sera: Italy stays in the EU AI gigafactory race, 30 Dec 2026",
-      "url": "https://www.corriere.it/economia/finanza/26_dicembre_30/gigafactory-dell-intelligenza-artificiale-l-italia-resta-in-gara-dopo-il-ritiro-di-tim-e-poste-spunta-domyn-047802c8-359e-4809-af53-b4cc00bd1xlk.shtml",
-      "note": "Lead and Wire: Commission spokesperson Thomas Regnier told ANSA five bids arrived: two from Germany, one each from Italy, Spain and Portugal; Domyn reportedly leads the Italian bid."
+      "name": "Reuters: China reliant on foreign chipmaking gear as US curbs loom, records show, 31 Dec 2026",
+      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "note": "Wire: review of more than 50 Chinese company records."
     },
     {
-      "name": "Reuters: Domyn leads Italy's bid to host EU AI gigafactory, 30 Dec 2026",
-      "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
-      "note": "Wire: Domyn submitted the Italian bid, according to a person familiar with the matter."
+      "name": "Virginia State Corporation Commission order, Case PUR-2025-00058, 25 Aug 2026",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8%237v01%21.PDF",
+      "note": "Signal: Dominion GS-5 rate class effective January 1, 2027."
     },
     {
-      "name": "Global Times: Huawei expects record revenue exceeding 1 trillion yuan, 31 Dec 2026",
-      "url": "https://www.globaltimes.cn/page/202612/1377241.shtml",
-      "note": "Wire: Huawei New Year message; Ascend shipments surpassed 1 million units in 2026, per company figures released earlier in December."
+      "name": "IONOS: no participation in the EU tender for AI Gigafactories, 31 Dec 2026",
+      "url": "https://www.ionos-group.com/investor-relations/publications/announcements/ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories.html",
+      "note": "Wire: IONOS cites the tender's economic terms."
     },
     {
-      "name": "Fortune via Yahoo Finance: Moore Threads debuts a new AI training chip days before US export controls take effect, 30 Dec 2026",
-      "url": "https://finance.yahoo.com/technology/ai/articles/one-china-budding-nvidia-challengers-094349572.html",
-      "note": "Signal: MTT S6000 has no production timeline; S.6088 controls take effect January 1."
+      "name": "Korea Ministry of Trade, Industry and Energy: December and annual 2026 export and import trends, 1 Jan 2027",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796295",
+      "note": "Wire: record December semiconductor exports."
     },
     {
-      "name": "Lambda Cloud pricing (live re-read 31 Dec 2026)",
+      "name": "Huawei New Year message 2027",
+      "url": "https://www.huawei.com/en/special-release/new-year-message-2027",
+      "note": "Signal: focus on AI factories and supply bottlenecks; advanced semiconductor supply expected to remain tight."
+    },
+    {
+      "name": "Lambda Cloud pricing (live re-read 1 Jan 2027)",
       "url": "https://lambda.ai/pricing",
       "note": "H100 $4.59 / B200 $7.69 / B300 $9.50 confirm."
     },

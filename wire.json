@@ -1,6 +1,74 @@
 {
   "items": [
     {
+      "id": "chn-reuters-chipmakers-dependent-foreign-equipment-servicing-asml-smic-2026-12-31",
+      "date": "2026-12-31",
+      "title": "China: Reuters finds Chinese chipmakers still depend on foreign machines and servicing from ASML, KLA and others as US equipment controls approach",
+      "summary": "Reuters reported on December 31, after reviewing more than 50 previously unreported Chinese company records, that Chinese chipmakers remain dependent on foreign chipmaking equipment and on engineers to service it. ASML confirmed to Reuters that its expertise was needed to install its complex machines. An SMIC filing showed an ASML immersion lithography machine in Beijing with an original book cost of 516 million yuan and an estimated replacement cost of 821 million yuan as of August 2025. Reuters cited a Center for Technology & Statecraft estimate that Chinese-owned factories imported about 343 ASML immersion machines between 2012 and early 2026. China's commerce ministry did not answer questions from Reuters on the report. Country conversion: US controls on equipment and servicing, due within 150 days of S.6088 enactment, would reach an installed base that China cannot yet fully maintain on its own.",
+      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "source": "Reuters, 31 Dec 2026",
+      "tier": 2,
+      "corroboration": "Single-source",
+      "countries": [
+        "CHN",
+        "USA",
+        "NLD",
+        "JPN"
+      ],
+      "flags": "🇨🇳🇺🇸🇳🇱🇯🇵",
+      "tags": [
+        "Export controls",
+        "Equipment",
+        "Silicon",
+        "Supply chain"
+      ],
+      "score": 38
+    },
+    {
+      "id": "deu-ionos-declines-eu-ai-gigafactory-tender-fixed-price-public-capacity-2026-12-31",
+      "date": "2026-12-31",
+      "title": "Germany: IONOS skips the EU AI gigafactory tender over fixed-price public capacity terms and expands its own capacity based on demand",
+      "summary": "IONOS said on December 31 that it did not submit a bid in the EU procurement procedure for AI Gigafactories because of the tender's economic terms. Under those terms, IONOS said, substantial capacity must be kept available for the public sector over several years at prices fixed in advance, without the scope and timing of actual usage being reliably predictable, and IONOS would bear most of the associated economic risks. The company said it is continuing to expand AI computing capacity in Germany and Europe step by step, based on existing demand. Country conversion: a major European cloud provider is building EU capacity outside the EU's joint gigafactory program, echoing the demand concerns behind TIM and Poste's withdrawal from Italy's original bid.",
+      "url": "https://www.ionos-group.com/investor-relations/publications/announcements/ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories.html",
+      "source": "IONOS Group SE press release, 31 Dec 2026",
+      "tier": 1,
+      "corroboration": "Confirmed",
+      "countries": [
+        "DEU"
+      ],
+      "flags": "🇩🇪",
+      "tags": [
+        "Sovereign",
+        "Public funding",
+        "Policy",
+        "Capacity"
+      ],
+      "score": 32
+    },
+    {
+      "id": "kor-december-2026-semiconductor-exports-record-74-45bn-total-141-3bn-2027-01-01",
+      "date": "2027-01-01",
+      "title": "South Korea: December semiconductor exports hit a record $74.45 billion as total exports reach a record $141.3 billion",
+      "summary": "South Korea's Ministry of Trade, Industry and Energy reported on January 1 that December 2026 exports rose 103.3% year over year to a record $141.3 billion. Semiconductor exports rose 258.5% to $74.45 billion, the first time a single product category exceeded $70 billion in a month. Total exports to the United States were $32.44 billion and to China $31.98 billion. Country conversion: demand for AI infrastructure is converting into record export revenue for South Korea's chip industry as memory suppliers remain tight heading into 2027.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796295",
+      "source": "Ministry of Trade, Industry and Energy via Korea.kr; The Asia Business Daily; Yonhap Infomax, 1 Jan 2027",
+      "tier": 1,
+      "corroboration": "Corroborated",
+      "countries": [
+        "KOR",
+        "USA",
+        "CHN"
+      ],
+      "flags": "🇰🇷🇺🇸🇨🇳",
+      "tags": [
+        "Memory",
+        "Silicon",
+        "Trade",
+        "Demand"
+      ],
+      "score": 34
+    },
+    {
       "id": "usa-xcel-20yr-esa-hyperscaler-4-4gw-new-generation-8bn-8k-2026-12-31",
       "date": "2026-12-31",
       "title": "United States: Xcel Energy signs 20-year power deal with an unnamed hyperscaler, backed by about 4,400 MW of new generation and $8 billion of capital",
@@ -8448,6 +8516,6 @@
       "score": 57
     }
   ],
-  "updated": "2026-12-31",
-  "note": "Wire refresh 2026-12-31: added usa-xcel-20yr-esa-hyperscaler-4-4gw-new-generation-8bn-8k-2026-12-31, eu-ai-gigafactory-five-large-site-bids-domyn-italy-deu-esp-prt-2026-12-30, chn-huawei-2026-revenue-over-1-trillion-yuan-ascend-1m-units-2026-12-30. Tape: 70 confirms, 0 ticks, 0 NEW (nineteenth flat session) across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
+  "updated": "2027-01-01",
+  "note": "Wire refresh 2027-01-01: added chn-reuters-chipmakers-dependent-foreign-equipment-servicing-asml-smic-2026-12-31, deu-ionos-declines-eu-ai-gigafactory-tender-fixed-price-public-capacity-2026-12-31, kor-december-2026-semiconductor-exports-record-74-45bn-total-141-3bn-2027-01-01. Tape: 70 confirms, 0 ticks, 0 NEW (twentieth flat session) across Lambda, CoreWeave, Crusoe, DigitalOcean, GCP TPU and AWS Capacity Blocks; no list price moved."
 }
